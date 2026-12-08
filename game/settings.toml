@@ -1,0 +1,111 @@
+# Every feature can be switched on or off by itself, and three presets set them all at once.
+# Texts: set.<id> and set.<id>_d (its description); set.preset_<name> and set.preset_<name>_d.
+# `reduced_motion`: the value the toggle takes when the system asks for reduced motion (unless the
+# player chose). `group` orders the settings screen.
+
+default_preset = "realistic"
+groups = ["story", "help", "screen", "sound"]
+
+[[toggle]]
+id = "ad_chrome"
+group = "story"
+default = true
+
+[[toggle]]
+id = "fake_fail"
+group = "story"
+default = true
+
+[[toggle]]
+id = "store_pages"
+group = "story"
+default = true
+
+[[toggle]]
+id = "real_games"
+group = "story"
+default = true
+
+[[toggle]]
+id = "all_popups"
+group = "story"
+default = true
+
+[[toggle]]
+id = "commentary"
+group = "story"
+default = true
+
+[[toggle]]
+id = "bestiary"
+group = "help"
+default = true
+
+[[toggle]]
+id = "bestiary_long"
+group = "help"
+default = false
+
+[[toggle]]
+id = "hints"
+group = "help"
+default = false
+
+[[toggle]]
+id = "patient_timers"
+group = "help"
+default = false
+
+[[toggle]]
+id = "big_close"
+group = "help"
+default = false
+
+[[toggle]]
+id = "shake"
+group = "screen"
+default = true
+reduced_motion = false
+
+[[toggle]]
+id = "reduced_motion"
+group = "screen"
+default = false
+reduced_motion = true
+
+[[toggle]]
+id = "colorblind"
+group = "screen"
+default = false
+
+[[toggle]]
+id = "large_text"
+group = "screen"
+default = false
+
+[[toggle]]
+id = "fast_sim"
+group = "screen"
+default = false
+
+[[toggle]]
+id = "sound"
+group = "sound"
+default = true
+
+[[toggle]]
+id = "music"
+group = "sound"
+default = true
+
+# Gentle: few pop-ups (the optional ones stay away), unhurried timers, hints, a big real close button.
+[preset.gentle]
+set = { all_popups = false, hints = true, patient_timers = true, big_close = true }
+
+# Realistic: every trick in the book.
+[preset.realistic]
+set = {}
+
+# Honest: the ad puzzles only. No ads around them, no store, no fake apps.
+[preset.honest]
+set = { ad_chrome = false, fake_fail = false, store_pages = false, real_games = false }

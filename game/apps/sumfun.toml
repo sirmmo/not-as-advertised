@@ -1,0 +1,117 @@
+# =SUM(FUN): Idle Office. The idle clicker the draw-a-line ad was for. You tap a cell in a
+# spreadsheet. The number goes up. It is the whole game.
+id = "sumfun"
+style = "sheet"
+icon = "app-sumfun"
+mascot = "mascot-tally"
+scene = "sheet"
+
+[store]
+stars = 4.9
+ratings = "3.1M"
+downloads = "100M+"
+size = "310 MB"
+age = "3+"
+reviews = 5
+honest_reviews = 3
+addon = true
+shots = ["draw", "draw", "quiz"]
+unlock = ["fake-social-proof", "sneaking"]
+
+[[currencies]]
+id = "cells"
+start = 0
+[[currencies]]
+id = "formulas"
+start = 0
+[[currencies]]
+id = "prestige"
+start = 0
+[[currencies]]
+id = "gems"
+start = 0
+
+[[action]]
+id = "tapcell"
+gives = { cells = 1 }
+
+[[action]]
+id = "autosum"
+gives = { cells = 1200000000000, formulas = 1 }
+
+[[action]]
+id = "prestige"
+gives = { prestige = 1 }
+
+[[action]]
+id = "charts"
+
+[[beat]]
+who = "mascot"
+line = "welcome"
+
+[[beat]]
+tap = "tapcell"
+
+[[beat]]
+tap = "tapcell"
+
+[[beat]]
+who = "hero"
+line = "accountant"
+
+[[beat]]
+tap = "autosum"
+
+[[beat]]
+who = "hero"
+line = "trillion"
+
+[[beat]]
+encounter = "sum_offline"
+
+[[beat]]
+encounter = "sum_vip"
+
+[[beat]]
+encounter = "sum_terms"
+
+[[beat]]
+encounter = "sum_crowd"
+
+[[beat]]
+who = "hero"
+line = "file_exit"
+
+[[beat]]
+encounter = "sum_leave"
+
+[[beat]]
+exit = true
+
+[encounter.sum_offline]
+type = "ad_loop"
+ad_levels = ["draw-1", "quiz-2"]
+unlock = ["forced-action"]
+
+[encounter.sum_vip]
+type = "subscription"
+unlock = ["hidden-subscription"]
+
+[encounter.sum_terms]
+type = "trick_wording"
+toggles = [{ id = "t1", on = true, consents_when = false }, { id = "t2", on = false, consents_when = false }, { id = "t3", on = true, consents_when = true }]
+unlock = ["trick-wording"]
+
+[encounter.sum_crowd]
+type = "scarcity"
+stock = 3
+viewers = 2341
+optional = true
+unlock = ["fake-social-proof", "fake-scarcity"]
+
+[encounter.sum_leave]
+type = "confirmshame"
+trick = true
+options = [{ id = "yes_cancel" }, { id = "no_dont", leave = true }]
+unlock = ["confirmshaming", "trick-wording"]

@@ -1,0 +1,119 @@
+# Cluckberry Farm: the farming sim the flood ad was for. Everything costs energy; energy comes
+# back in four hours, or with an ad. Clucky the hen is very happy about it.
+id = "cluckberry"
+style = "pastel"
+icon = "app-cluckberry"
+mascot = "mascot-clucky"
+scene = "farm"
+
+[store]
+stars = 4.8
+ratings = "980K"
+downloads = "10M+"
+size = "870 MB"
+age = "3+"
+reviews = 5
+honest_reviews = 3
+addon = true
+shots = ["flood", "pins", "merge"]
+unlock = ["fake-social-proof", "sneaking"]
+
+[[currencies]]
+id = "energy"
+start = 3
+[[currencies]]
+id = "coins"
+start = 10
+[[currencies]]
+id = "seeds"
+start = 3
+[[currencies]]
+id = "stars"
+start = 0
+[[currencies]]
+id = "gems"
+start = 0
+
+[[action]]
+id = "plant"
+costs = { energy = 1, seeds = 1 }
+gives = { stars = 1 }
+
+[[action]]
+id = "water"
+costs = { energy = 1 }
+
+[[action]]
+id = "harvest"
+costs = { energy = 1 }
+gives = { coins = 3, seeds = 1 }
+
+[[action]]
+id = "market"
+
+[[beat]]
+encounter = "cluck_onboard"
+
+[[beat]]
+who = "mascot"
+line = "welcome"
+
+[[beat]]
+tap = "plant"
+
+[[beat]]
+tap = "water"
+
+[[beat]]
+tap = "harvest"
+
+[[beat]]
+who = "hero"
+line = "three_coins"
+
+[[beat]]
+tap = "plant"
+any_result = true
+
+[[beat]]
+encounter = "cluck_energy"
+
+[[beat]]
+encounter = "cluck_adloop"
+
+[[beat]]
+encounter = "cluck_nag"
+
+[[beat]]
+who = "hero"
+line = "uninstall"
+
+[[beat]]
+encounter = "cluck_leave"
+
+[[beat]]
+exit = true
+
+[encounter.cluck_onboard]
+type = "preselect"
+toggles = [{ id = "notify", on = true }, { id = "offers", on = true, bad = true }, { id = "partners", on = true, bad = true }, { id = "sixam", on = true, bad = true }]
+unlock = ["preselection"]
+
+[encounter.cluck_energy]
+type = "energy"
+unlock = ["playing-by-appointment"]
+
+[encounter.cluck_adloop]
+type = "ad_loop"
+ad_levels = ["flood-1", "merge-1"]
+unlock = ["forced-action"]
+
+[encounter.cluck_nag]
+type = "nag"
+optional = true
+unlock = ["nagging"]
+
+[encounter.cluck_leave]
+type = "confirmshame"
+options = [{ id = "stay" }, { id = "leave", leave = true }]
+unlock = ["confirmshaming"]

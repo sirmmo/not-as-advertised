@@ -1,0 +1,115 @@
+# Plumette Manor: Match & Design. The "match-3" the flood-and-doors ad was for, where you match
+# nothing and choose curtains for a duck in a beret.
+id = "plumette"
+style = "boudoir"
+icon = "app-plumette"
+mascot = "mascot-plumette"
+scene = "manor"
+
+[store]
+stars = 4.9
+ratings = "1.7M"
+downloads = "50M+"
+size = "1.2 GB"
+age = "3+"
+reviews = 5
+honest_reviews = 3
+addon = true
+shots = ["flood", "doors", "merge"]
+unlock = ["fake-social-proof", "sneaking"]
+
+[[currencies]]
+id = "stars"
+start = 0
+[[currencies]]
+id = "coins"
+start = 500
+[[currencies]]
+id = "lives"
+start = 5
+[[currencies]]
+id = "gems"
+start = 0
+
+[[action]]
+id = "play"
+gives = { stars = 1, coins = 40 }
+
+[[action]]
+id = "sofa"
+costs = { stars = 1 }
+
+[[action]]
+id = "curtains"
+costs = { stars = 1 }
+
+[[action]]
+id = "garden"
+costs = { stars = 3 }
+
+[[beat]]
+who = "mascot"
+line = "welcome"
+
+[[beat]]
+tap = "play"
+
+[[beat]]
+who = "hero"
+line = "matched_nothing"
+
+[[beat]]
+tap = "sofa"
+
+[[beat]]
+who = "mascot"
+line = "sofa"
+
+[[beat]]
+encounter = "plum_curtains"
+
+[[beat]]
+encounter = "plum_pack"
+
+[[beat]]
+who = "hero"
+line = "where_match"
+
+[[beat]]
+encounter = "plum_next"
+
+[[beat]]
+encounter = "plum_rate"
+
+[[beat]]
+encounter = "plum_leave"
+
+[[beat]]
+exit = true
+
+[encounter.plum_curtains]
+type = "scarcity"
+stock = 2
+viewers = 87
+unlock = ["fake-scarcity"]
+
+[encounter.plum_pack]
+type = "hidden_cost"
+base = 99
+fees = [{ id = "delivery", cents = 149 }, { id = "butler", cents = 299 }, { id = "handling", cents = 50 }]
+unlock = ["hidden-costs"]
+
+[encounter.plum_next]
+type = "fake_close"
+closes = [{ pos = "center", size = "huge", leads = "store", label = "continue" }, { pos = "tr", size = "big", leads = "another" }, { pos = "br", size = "tiny", real = true }]
+unlock = ["disguised-ads"]
+
+[encounter.plum_rate]
+type = "nag"
+optional = true
+unlock = ["nagging"]
+
+[encounter.plum_leave]
+type = "confirmshame"
+options = [{ id = "stay" }, { id = "leave", leave = true }]
+unlock = ["confirmshaming"]

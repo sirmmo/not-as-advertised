@@ -1,0 +1,1009 @@
+# Not As Advertised, in English. Keys are listed in FORMAT.md ("Texts"); it.toml has the same keys.
+# Arrays are variants: the game picks one each time.
+
+[ui]
+title_1 = "NOT AS"
+title_2 = "ADVERTISED"
+tagline = "He failed on purpose for years. Now he wants the game he was promised."
+promise = "No ads. No purchases. No tracking. The only game that is exactly what it promises."
+play = "Play"
+continue = "Continue"
+chapters = "Chapters"
+honest = "Honest mode"
+play_honest = "Play the honest mode"
+bestiary = "Dark Patterns bestiary"
+settings = "Settings"
+achievements = "Achievements"
+lang = "Italiano"
+credits = "Credits"
+back = "Back"
+next = "Next ▸"
+start = "Start"
+close = "Close"
+read = "Read"
+chapter_n = "Chapter {n}"
+he_walked_out = "He walked out."
+next_ad = "Next ad"
+fake_level = "LEVEL {n}"
+skip_in = "Skip ad in {n}"
+skip_fake = "Skip ad ▸ (it doesn't)"
+install_now = "INSTALL NOW"
+fail = "FAIL!"
+level_n = "Ad level {n} of {of}"
+retry = "Retry"
+show_solution = "Show me the solution"
+streak = "Streak {n} · best {best}"
+win_stamps = ["WOW!", "GENIUS!", "AMAZING!", "1%!", "BIG BRAIN!"]
+endcard_line = "You beat the level! Play hundreds more in the full game!*"
+tap_here = "Tap {what}! Tap it! TAP IT!"
+not_enough = "Not enough {what}."
+close_ad = "Close the ad"
+new_entry = "Bestiary: {name}"
+go_draw = "GO!"
+go_flood = "OPEN THE DAM!"
+undo = "Undo"
+pull_pin = "Pull pin {n}"
+place_block = "Place a block on spot {n}"
+draw_keys = "Drawing area: arrow keys move the pen, Space lifts or lowers it, Enter starts, Backspace undoes."
+ink_left = "Ink {n}/{max}"
+blocks_left = "Blocks left: {n}"
+gold_goal = "Gold reachable {p}% (need {need}%)"
+monster_alive = "Monster: hungry"
+monster_gone = "Monster: gone"
+round = "Round {n} of {of}"
+door = "Door {n}"
+make = "Make: {item}"
+empty = "empty"
+merge_how = "Tap an item, then another, to merge them (or drag one onto the other)."
+question = "Question {n} of {of}"
+close_x = "Close"
+alt_close = "Close (the real one)"
+ad_again = "Ads watched to continue: {n}. Continue?"
+asked_times = "Asked {n} times so far."
+total = "Total"
+show_me = "Show me how to get out"
+
+[kind.pins]
+name = "Pull the pin"
+headline = "ONLY 1% CAN SOLVE THIS!"
+goal = "Pull the pins in the right order: get the gold, keep him alive."
+
+[kind.flood]
+name = "Save the king"
+headline = "SAVE THE KING! 99% FAIL!"
+goal = "Place the blocks, then open the dam. The king must stay dry."
+
+[kind.draw]
+name = "Draw to protect"
+headline = "DRAW TO SAVE HIM! EASY? NO!"
+goal = "Draw a line to shield him, then press GO. Ink runs out."
+
+[kind.doors]
+name = "Choose the door"
+headline = "WHICH DOOR?? IQ 200 ONLY!"
+goal = "One door is safe. Read the signs and the rule."
+
+[kind.merge]
+name = "Merge to survive"
+headline = "MERGE TO SURVIVE!!!"
+goal = "Merge two items into one, before it is too late."
+
+[kind.quiz]
+name = "Genius quiz"
+headline = "ARE YOU A GENIUS? 1 IN 1000!"
+goal = "Pick the right answer. Ignore the IQ numbers."
+
+[doors]
+rule_title = "Rule:"
+
+[doors.sign]
+here = "The exit is behind THIS door."
+not_here = "The exit is NOT behind this door."
+at = "The exit is behind door {k}."
+not_at = "The exit is not behind door {k}."
+true_sign = "The sign on door {k} tells the truth."
+false_sign = "The sign on door {k} lies."
+left = "The exit is to the LEFT of this door."
+right = "The exit is to the RIGHT of this door."
+one_of = "The exit is behind one of: {list}."
+
+[doors.rule]
+all_true = "Every sign tells the truth."
+one_true = "Exactly ONE sign tells the truth."
+two_true = "Exactly TWO signs tell the truth."
+all_false = "Every sign lies."
+safe_true = "Only the exit's sign tells the truth."
+safe_false = "Only the exit's sign lies."
+
+[merge.threat]
+flood = "The water rises in {n} moves!"
+pit = "The pit closes in {n} moves!"
+beast = "The beast wakes in {n} moves!"
+cliff = "The cliff crumbles in {n} moves!"
+
+[item]
+stick = "Stick"
+stone = "Stone"
+leaf = "Leaf"
+vine = "Vine"
+feather = "Feather"
+plank = "Plank"
+raft = "Raft"
+rope = "Rope"
+ladder = "Ladder"
+axe = "Axe"
+flint = "Flint"
+torch = "Torch"
+sail = "Sail"
+boat = "Boat"
+umbrella = "Umbrella"
+wing = "Wing"
+glider = "Glider"
+coconut = "Coconut"
+seawater = "Seawater"
+anvil = "Anvil"
+gem = "Gem"
+coin = "Coin"
+phone = "Phone"
+crown = "Crown"
+
+[quiz.thirst]
+q = "Stranded on an island and very thirsty. What do you drink?"
+a1 = "Seawater, lots of it"
+a2 = "Coconut water"
+a3 = "A shiny gem (it looks refreshing)"
+why = "Seawater has more salt than your kidneys can get rid of: it makes thirst worse. A coconut is the island's own bottle."
+
+[quiz.kilo]
+q = "Which is heavier: a kilo of feathers or a kilo of stones?"
+a1 = "The feathers (there are more of them)"
+a2 = "The stones (obviously)"
+a3 = "They weigh the same"
+why = "A kilo is a kilo. The stones are just smaller about it."
+
+[quiz.old_lava]
+q = "Three doors. Behind one, a dragon awake for 300 years. Behind another, lava poured in 1650. Behind the third, a goose. Which is safest?"
+a1 = "The dragon (it must be tired)"
+a2 = "The 1650 lava"
+a3 = "The goose"
+why = "Lava poured in 1650 has been cold rock for centuries. A dragon awake for 300 years is very much awake. A goose is a goose."
+
+[quiz.real_x]
+q = "A pop-up has three ways out. Which one really closes it?"
+a1 = "The big X in the corner"
+a2 = "The green CONTINUE button"
+a3 = "The tiny grey x you can barely see"
+why = "In these apps the big X and the bright button often lead to the store. The real close is the one they made hard to find."
+
+[quiz.one_percent]
+q = "The ad says ONLY 1% CAN SOLVE THIS. How many people can actually solve it?"
+a1 = "1%, as it says"
+a2 = "Most people: the number is made up"
+a3 = "Only geniuses, like me"
+why = "Nobody counted. The line is there to make you want to prove it wrong, by installing."
+
+[quiz.energy]
+q = "The game says: out of energy! Come back in 4 hours or pay 30 gems. What do you do?"
+a1 = "Buy the gems"
+a2 = "Watch six ads"
+a3 = "Put the phone down and go outside"
+why = "The timer is the product. The wait is designed to be annoying enough that paying feels like relief."
+
+[quiz.rain]
+q = "A storm is coming and he is outside. What do you merge for him?"
+a1 = "An anvil (to hold him down)"
+a2 = "An umbrella: a leaf and a stick"
+a3 = "A sail (to fly away)"
+why = "Leaf and stick make an umbrella. An anvil in a storm is just an anvil, but wetter."
+
+[quiz.tower]
+q = "The king is at the top of a tower and the water is rising. What should he do?"
+a1 = "Pull the pin under his feet"
+a2 = "Stay up and wait for the water to drain"
+a3 = "Swim down to check"
+why = "Water rises from below. The top is the dry part. Pulling the pin under himself is what the ads always do."
+
+[quiz.asterisk]
+q = "The offer says FREE*. What does the asterisk usually mean?"
+a1 = "Nothing, it is decoration"
+a2 = "Extra free things"
+a3 = "The conditions: a price, a trial that renews, a catch"
+why = "The asterisk is where the real deal lives. Read the fine print before you tap."
+
+[quiz.pin_order]
+q = "Lava is under the gold, and water is to the side. Which pin first?"
+a1 = "The gold, quickly"
+a2 = "The water: it turns the lava to stone"
+a3 = "The lava, to get rid of it"
+why = "Water on lava makes stone. Then the gold can land safely. Gold on lava melts."
+
+[quiz.tuesday]
+q = "An app has 4.9 stars from two million reviews, all saying 'Great game!!!', all posted on the same Tuesday. Do you trust it?"
+a1 = "Yes, two million people can't be wrong"
+a2 = "Yes, but only on Tuesdays"
+a3 = "No: sort by most recent and read the specific ones"
+why = "Lots of vague five-star reviews posted close together is a classic sign. The recent, specific ones tell you more."
+
+[quiz.which_game]
+q = "Which game is exactly what it advertises?"
+a1 = "The one in the ad"
+a2 = "The one in the store screenshots"
+a3 = "This one: what you see is what you get"
+why = "No ads, no purchases, no tracking. The puzzles you see are the puzzles you play."
+
+[hero]
+ad_fail = ["Every. Single. Time.", "Sixteen thousand takes. Same pin. Same lava.", "They pay me to fail. They don't pay me much."]
+breakout = ["You know what? I'm done. I'm walking out of this ad.", "This ad has a back door. I've been looking at it for years."]
+your_turn = ["Your turn. Do better than me. Shouldn't be hard: that's the whole ad.", "Go on, you solve it. Everyone thinks they can."]
+win = ["See? It's a nice puzzle. Why do they never ship it?", "That's the game I want to live in.", "Nicely done. The 1% is you."]
+lose_burnt = ["Hot. Hot hot hot.", "I'm getting flashbacks. Try again?"]
+lose_wet = ["The crown is cardboard. It does not like water.", "Damp king. Again?"]
+lose_caught = ["He was hungry and I was there.", "Maybe deal with the monster first?"]
+lose_nogold = ["The gold melted. That's worse than the lava, honestly.", "Gold and lava don't mix. Ask me how I know."]
+lose_buried = ["I'm fine. I'm under a lot of sand, but fine.", "Rubble. Classic."]
+lose_door = ["Wrong door. The goose sends its regards.", "Read the rule again. Out loud. Slowly."]
+lose_merge = ["Out of moves. That's the bit where I fall in, in the ad.", "Wrong merge. Every item counts."]
+lose_quiz = ["The IQ numbers lied. Of course they did.", "That one's a trap. Try again."]
+lose_stuck = ["Nothing left to pull. Retry?", "Stuck. It happens to me professionally."]
+monster_gone = ["Bye, Grumbo.", "Monster: handled."]
+install = ["Fine. Let's see the real thing.", "The full game. With hundreds of levels like this. Surely."]
+store = ["4.9 stars. Twelve million reviews. Hmm.", "Look at those screenshots. That's me in them."]
+download = ["Ninety-nine percent. The famous ninety-nine percent.", "While it downloads: those reviews all sounded the same, didn't they?"]
+opened = ["...this is {app}? Where are the pins?", "Hold on. This isn't the game from the ad."]
+unchecked = ["Good catch. Nobody asked for a Turbo Booster.", "Unticked. Look at you, reading things."]
+honest_reviews = ["There they are. The real reviews.", "'Where are the pins.' Thank you, stranger."]
+escaped = ["Saw through it.", "Not today.", "Nice. That's how you do it."]
+exit = ["There's the exit. I'm out.", "Door. Found it. Bye!"]
+ad_again = ["An ad. Inside the app. That I installed from an ad.", "We're in an ad again. I know this place."]
+reveal_1 = ["Wait. This is... an ad for the app I just installed?", "It opened on an ad. For itself."]
+reveal_2 = ["It's ads all the way down.", "The puzzle I was promised only exists in ads. It never existed anywhere else."]
+reveal_3 = ["Right. If nobody will make it, I will.", "Fine. I'll build the honest game myself."]
+build = ["Pins, water, lava, doors. No timers. No gems. Let's build it.", "Pick what goes in. Choose wisely. Or I will."]
+
+[store]
+name = "AppHeap"
+search = "Search apps"
+tags = "Contains ads · In-app purchases"
+ratings = "{n} ratings"
+downloads = "Downloads"
+age = "Rated"
+size = "Size"
+install = "Install"
+addon = "Also install Turbo Booster VIP (recommended)"
+screenshots = "Screenshots"
+about = "About this game"
+contains = "Contains ads. Offers in-app purchases. Data shared with 1,400 partners. Not all images represent actual gameplay*."
+reviews = "Ratings and reviews"
+sort_helpful = "Sort: most helpful ▾"
+sort_recent = "Sort: most recent ▾"
+reviewer = "Player{n}"
+reviewer_honest = "Someone who installed it · {n} day(s) ago"
+
+[download]
+getting = "Downloading {app}…"
+slow = "Almost there… (99% is a lifestyle)"
+open = "OPEN"
+addon = "Also installing: Turbo Booster VIP (you left it ticked)"
+
+[finale]
+its_an_ad = "INSTALL PIN MASTER NOW!"
+build_title = "Not As Advertised"
+build_intro = "He builds the game he was promised. Tick what goes in."
+build_go = "Build it"
+keep = "That one stays. It's the whole point."
+
+[finale.feat]
+pins = "Pins to pull"
+water = "Water and lava (water wins)"
+lava = "Lava that makes stone"
+doors = "Doors with honest rules"
+merge = "Merging, with fair moves"
+quiz = "A quiz with no fake IQ"
+ads = "Ads"
+gems = "Gems"
+timers = "Wait 4 hours or pay"
+popups = "Pop-ups"
+fake_x = "Fake X buttons"
+lootbox = "Mystery chests"
+
+[finale.refuse]
+ads = "No. Absolutely not."
+gems = "No gems. Not even shiny ones."
+timers = "Nobody waits four hours for a wall."
+popups = "No pop-ups. I've met enough."
+fake_x = "Every X closes. That's what an X is for."
+lootbox = "No mystery chests. The odds were always the mystery."
+
+[credits]
+made = "A game by Marco Montanari. Pino, the monster, the fake apps, their mascots and every level were invented for this game."
+no_ads = "This game has no ads, no purchases and no tracking. It saves your progress only in this browser."
+art = "Art: drawn in SVG and on canvas, in code. No assets of any real game, studio or brand."
+fonts = "Fonts: Fredoka (The Fredoka Project Authors) and Bangers (The Bangers Project Authors), both SIL Open Font License."
+sound = "Sound and the ad jingle: synthesized live with Web Audio."
+sources = "The Dark Patterns bestiary cites Harry Brignull's deceptive.design, Mathur et al. (2019), the US FTC (2022), the EU's Unfair Commercial Practices guidance and Digital Services Act, the CPC key principles on in-game currencies (2025), Zagal, Björk and Lewis (2013), the OECD (2022), the Norwegian Consumer Council (2022), Dixon et al. (2010), Harrigan et al. (2014) and rulings of the UK Advertising Standards Authority."
+fiction = "Every app, studio, store and review in the game is fictional: a parody of a genre of ads, not of any particular game."
+code = "Code: GPL-3.0-or-later. github.com/sirmmo/not-as-advertised"
+
+[honest]
+intro = "Every ad puzzle, with no ad around it. Pick one, or play them all, shuffled, for as long as you like."
+endless = "Endless: all of them, shuffled"
+endless_n = "Honest level {n}"
+
+[best]
+intro = "Tricks met: {n} of {of}. Each entry: what it is, how to spot it, and where to read more."
+locked = "???"
+locked_hint = "Not met yet."
+also_called = "Called: {name}"
+where = "Where you met it"
+spot = "How to spot it"
+more = "More"
+sources = "Sources"
+cite_note = "The game cites these sources and paraphrases them; follow the links for the originals."
+
+[best.misleading-ads]
+name = "The ad that isn't the game"
+short = "An ad shows a game you won't find once you install it."
+spot = "Compare the ad with the store's own description. Watch for 'not representative of gameplay' in small print, and for reviews asking where the puzzle went."
+long = "The UK Advertising Standards Authority has ruled more than once that mobile-game ads showing mini-games that are not the core of the game are misleading. In 2020 it upheld complaints about pin-pulling puzzle ads for games that were mostly home renovation and match-three; later rulings (2022, 2024, 2026) followed the same line. Its advice says a disclaimer such as 'not all images represent actual gameplay' is unlikely to stop an ad misleading. In the EU, misleading commercial practices fall under the Unfair Commercial Practices Directive."
+met = "In every chapter: the ad's puzzle, then the app it was selling."
+
+[best.fake-social-proof]
+name = "Fake social proof"
+short = "Reviews, ratings and 'someone just won!' messages that make an app look more loved than it is."
+spot = "Many five-star reviews that say nothing specific, posted close together. Sort by most recent. Distrust ticker messages about strangers."
+long = "Brignull's taxonomy describes fake reviews, testimonials and activity messages that make a product seem more popular or credible than it is. Mathur and colleagues, crawling about 11,000 shopping sites, counted social-proof tricks among the dark patterns they found, including activity notifications and testimonials of uncertain origin."
+met = "On the store pages, and in the apps' 'just won' tickers."
+
+[best.sneaking]
+name = "Sneaking"
+short = "Something extra slips into what you are getting: here, a 'recommended' app already ticked."
+spot = "Read every line around the big button. Untick what you did not choose."
+long = "Brignull describes sneaking as hiding or delaying information that would change your decision. Mathur and colleagues grouped 'sneak into basket', hidden costs and hidden subscriptions under sneaking."
+met = "The pre-ticked Turbo Booster VIP under every Install button."
+
+[best.preselection]
+name = "Preselection"
+short = "Choices made for you, in the company's favour, before you've chosen."
+spot = "Before you tap Continue, look at every switch that is already on."
+long = "A default is a decision: most people keep it. Brignull lists preselection among deceptive patterns when the default serves the company rather than you. The European Commission's guidance on the Unfair Commercial Practices Directive discusses interface design that steers choices as a 'dark pattern' the Directive can cover."
+met = "Cluckberry Farm's welcome screen: offers, partners and 6 a.m. reminders, all switched on."
+
+[best.disguised-ads]
+name = "Disguised ads"
+short = "A button that looks like part of the app (Next, Continue, X) but is an ad."
+spot = "Big, bright buttons that appear just when you want to move on. If it leads to a store, it was an ad."
+long = "Brignull defines disguised ads as ads made to look like content or interface, so you click them by mistake. The US FTC's 2022 staff report gives the example of a 'next level' button in a children's game that turned into a 'buy' button."
+met = "THRONEHEIM's bundle and Plumette Manor's 'Continue'."
+
+[best.visual-interference]
+name = "Visual interference"
+short = "The option they don't want you to pick is made hard to see: tiny, grey, in a corner."
+spot = "When one choice is huge and coloured, look for the other one. It is usually there, small."
+long = "Brignull describes visual interference as hiding, obscuring or disguising information you expect to see. The EU Digital Services Act (Article 25) bans online platforms from designing interfaces that deceive or manipulate users, and lets the Commission give guidance on, among other things, giving more prominence to some choices than others."
+met = "The real X: 14 pixels, grey on white, bottom corner."
+
+[best.confirmshaming]
+name = "Confirmshaming"
+short = "The 'no' option is written to make you feel bad for choosing it."
+spot = "If saying no sounds like a confession ('Yes, let my crops die'), it's this. The guilt is the design."
+long = "Brignull defines confirmshaming as emotionally manipulating people into doing something they would not otherwise do. Mathur and colleagues list it under 'misdirection'. A whole blog collects real examples."
+met = "Cluckberry Farm ('Your crops will die'), Plumette Manor and =SUM(FUN)."
+
+[best.fake-urgency]
+name = "Fake urgency"
+short = "A countdown that pressures you to decide now, and resets when it runs out."
+spot = "Wait for it. If the offer is still there at zero, or the timer starts again, it was never urgent."
+long = "Brignull describes fake urgency as a false time limit. Mathur and colleagues counted a countdown as deceptive when it reset after running out or the offer stayed valid: they found 157 such timers on 140 sites, out of 393 timers. The FTC's 2022 report also discusses false urgency."
+met = "THRONEHEIM's UNMISSABLE OFFER, which is very missable."
+
+[best.fake-scarcity]
+name = "Fake scarcity"
+short = "'Only 2 left!' for something digital that can't run out."
+spot = "Digital items are not scarce. If the counter never moves, it's decoration."
+long = "Brignull defines fake scarcity as a false signal of limited supply or popularity. Mathur and colleagues found low-stock and high-demand messages among the scarcity tricks on shopping sites."
+met = "Plumette Manor's curtains and =SUM(FUN)'s three VIP seats."
+
+[best.hard-to-cancel]
+name = "Hard to cancel (the roach motel)"
+short = "Easy to get in, very hard to get out: the exit is buried in menus."
+spot = "If leaving takes five times more taps than joining, you are in one. Look under Account, More, Advanced."
+long = "Brignull calls it 'hard to cancel', once 'roach motel'. Article 25 of the EU Digital Services Act lets the Commission give guidance against making it harder to end a service than to sign up. The FTC's 2022 report also covers tricks that make cancelling hard."
+met = "THRONEHEIM's Settings and Sparklo's account menu."
+
+[best.currency-confusion]
+name = "Currency confusion"
+short = "Prices in gems, coins and moonstones, so you lose track of the real money."
+spot = "Convert to real money, and remember the bundles: you can rarely buy exactly what you need."
+long = "Brignull describes currency confusion as turning money into a virtual currency that hides the true cost. The FTC report lists 'intermediate currency' and recalls in-app purchase cases where children bought with made-up currencies. The EU's 2025 key principles on in-game currencies ask for prices also in real money and not to force players to buy currency they don't need, as with packs that never match item prices; the Commission's UCPD guidance says the same about showing real-money prices."
+met = "THRONEHEIM's 340-gem speed-up, Sparklo's Golden Spin."
+
+[best.pay-to-skip]
+name = "Pay to skip"
+short = "The game makes you wait, then sells you the end of the wait."
+spot = "A wall that takes three days, and a button that makes it instant for gems."
+long = "Zagal, Björk and Lewis named 'pay to skip' among the monetary dark patterns of game design in 2013. The EU's guidance and key principles on in-game currencies ask for clear real-money prices for such purchases."
+met = "THRONEHEIM's keep upgrade: 3 days, 14 hours, 22 minutes."
+
+[best.playing-by-appointment]
+name = "Playing by appointment"
+short = "Energy, timers and 'come back in 4 hours': the game decides when you play."
+spot = "If the game stops you and tells you when to return, the timer is working for the app, not for you."
+long = "Zagal, Björk and Lewis described 'playing by appointment' and 'grinding' as temporal dark patterns: designs that make players play when the game wants, or play longer than they want. The FTC report's list of patterns also includes grinding."
+met = "Cluckberry Farm's five energy points."
+
+[best.forced-action]
+name = "Forced action"
+short = "To do what you want, you must do something else first: watch an ad, share, sign up."
+spot = "'Watch an ad to continue' is a toll. Look for the other way through: there often is one."
+long = "Brignull defines forced action as making you do something you don't want in order to get something you do. The OECD's 2022 paper on dark commercial patterns reviews how such designs steer or coerce people."
+met = "Cluckberry's energy ad and =SUM(FUN)'s 'double your earnings'. Both led into another ad."
+
+[best.nagging]
+name = "Nagging"
+short = "The same request, again and again, until you give in."
+spot = "If 'Not now' brings it back, look for 'Never': usually tiny, usually there."
+long = "Brignull defines nagging as repeated interruptions asking you to do something not in your interest. The EU Digital Services Act names repeated requests for a choice already made, especially with pop-ups, among the practices the Commission can give guidance on; the UCPD guidance mentions persistent nagging in games."
+met = "'Rate us 5 stars!', asked and asked again."
+
+[best.trick-wording]
+name = "Trick wording"
+short = "Double negatives and confusing boxes, so you agree to the opposite of what you meant."
+spot = "Read each checkbox twice. Rewrite it in your head as 'ticked means...'."
+long = "Brignull describes trick wording as confusing or misleading language that leads you into an action. The European Commission's guidance on unfair commercial practices gives trick questions and double negatives as examples of manipulative design."
+met = "=SUM(FUN)'s terms and its 'Cancel leaving?' dialog."
+
+[best.hidden-costs]
+name = "Hidden costs (drip pricing)"
+short = "A low price up front; the fees appear one by one at the end."
+spot = "Look at the total, not the first number. If new lines keep appearing, stop."
+long = "Brignull describes hidden costs as unexpected fees at checkout. The FTC report treats 'drip pricing', advertising only part of the price and revealing mandatory charges late, as a variant of hidden fees, and cites a study in which people shown fees only at the end spent about 20% more. The EU guidance on pricing practices covers drip pricing too."
+met = "Plumette Manor's €0.99 starter pack, which was not €0.99."
+
+[best.hidden-subscription]
+name = "Hidden subscription"
+short = "A 'free trial' that turns into a weekly payment unless you cancel."
+spot = "Find the fine print: what happens when the trial ends, and how much."
+long = "Brignull describes hidden subscriptions as enrolling you in recurring payments without clear disclosure. The FTC's 2022 report covers sign-ups that hide recurring charges."
+met = "=SUM(FUN) VIP: 3 days free, then every week forever."
+
+[best.loot-boxes]
+name = "Mystery chests (loot boxes)"
+short = "Pay for a random reward without being told the odds up front."
+spot = "Look for the odds. If you have to hunt for them, that's the point."
+long = "The Norwegian Consumer Council's 2022 report 'Insert Coin' describes how loot boxes and layers of virtual currency can hide what players really spend, and asks for deceptive design in games to be banned. The European Commission's guidance says paid random content should come with clear information on its probabilities."
+met = "Sparklo's Mystery Chest: legendary 0.08%."
+
+[best.losses-disguised-as-wins]
+name = "Losses disguised as wins"
+short = "You bet 50, get 20 back, and the machine celebrates a WIN."
+spot = "Compare what came out with what went in. Lights and music don't count."
+long = "Dixon and colleagues (2010) studied multi-line slot machines, where a 'win' smaller than the bet is greeted with the sights and sounds of a real win, and found players reacted to these much as to real wins. Harrigan and colleagues (2014) looked at how the number of lines played changes how often they happen."
+met = "Sparklo's MEGA WIN of 20 gems, for a bet of 50."
+
+[source]
+asa-2020-pins = "ASA ruling, 30 September 2020: ads with pin-pulling puzzles for games that were mostly home renovation and match-three (upheld)"
+asa-2022-goblins = "ASA ruling, 13 April 2022: an ad showing free-roaming gameplay that never happens in the game (upheld)"
+asa-2024-barrels = "ASA ruling, 3 April 2024: a puzzle ad for a game whose core is city-building (upheld)"
+asa-2026-fail = "ASA ruling, 4 November 2026: a 'FAIL' puzzle ad for a puzzle not in the game (upheld in part)"
+
+[set]
+presets = "Presets"
+group_story = "The story"
+group_help = "Help"
+group_screen = "Screen"
+group_sound = "Sound"
+data = "Your data"
+reset = "Forget my progress"
+reset_confirm = "Forget all progress in this browser?"
+preset_gentle = "Gentle"
+preset_gentle_d = "Few pop-ups, unhurried timers, hints, and a big real close button."
+preset_realistic = "Realistic"
+preset_realistic_d = "Every trick in the book. The full experience."
+preset_honest = "Honest"
+preset_honest_d = "The ad puzzles only: no ads around them, no store, no fake apps."
+preset_custom = "Custom"
+preset_custom_d = "Your own mix."
+ad_chrome = "The ads"
+ad_chrome_d = "Puzzles dressed as ads: the headline, the INSTALL button, the hero failing on purpose."
+fake_fail = "The hero fails first"
+fake_fail_d = "In each chapter's ad, the hero fails on purpose before handing over."
+store_pages = "Store pages"
+store_pages_d = "INSTALL NOW, the store page and the download."
+real_games = "The fake apps"
+real_games_d = "The 'real game' after each install, and its dark patterns."
+all_popups = "Every pop-up"
+all_popups_d = "Off: the optional pop-ups stay away."
+commentary = "The hero's commentary"
+commentary_d = "His remarks on wins, losses and the apps."
+bestiary = "Bestiary"
+bestiary_d = "Each trick you meet unlocks an entry, with sources."
+bestiary_long = "Long explanations"
+bestiary_long_d = "Bestiary entries with the longer explanation."
+hints = "Hints"
+hints_d = "A hint in every pop-up, the hint stroke in draw levels, the solution button."
+patient_timers = "Unhurried timers"
+patient_timers_d = "The fake countdowns run longer and calmer."
+big_close = "A big real close button"
+big_close_d = "Every fake-X pop-up also gets a large, plainly labelled real close."
+shake = "Screen shake"
+shake_d = "The screen shakes when things go wrong."
+reduced_motion = "Reduced motion"
+reduced_motion_d = "No wobbling, pulsing or sliding."
+colorblind = "Colour-blind-safe palette"
+colorblind_d = "Water, lava, sand and gold in colours and patterns that stay apart."
+large_text = "Larger text"
+large_text_d = "Bigger letters everywhere."
+fast_sim = "Faster physics"
+fast_sim_d = "Water and lava flow twice as fast."
+sound = "Sound effects"
+sound_d = "Pops, splashes, sizzles."
+music = "Ad jingle"
+music_d = "The over-excited music of the ads."
+
+[cur_ans]
+gems = "{n} gems (it says so)"
+prop = "{eur} (proportionally)"
+true = "{eur}, the cheapest bundles, with {left} gems left over"
+
+[rarity]
+legendary = "Legendary"
+epic = "Epic"
+rare = "Rare"
+common = "Common"
+
+[enc_btn]
+continue = "CONTINUE ▶"
+claim = "CLAIM NOW!"
+
+[enc_type.fake_close]
+burst = "-90%"
+cta = "BUY NOW"
+
+[enc_type.confirmshame]
+body = "Are you sure?"
+
+[enc_type.countdown]
+cta = "GRAB IT NOW!"
+extended = "EXTENDED JUST FOR YOU!"
+call_out = "Wait. It reset. This timer is fake."
+watch_it = "(Watch the timer closely…)"
+
+[enc_type.currency]
+question = "How much does {n} gems really cost?"
+
+[enc_type.ad_loop]
+watch = "▶ WATCH AD"
+skip = "continue without watching"
+
+[enc_type.nag]
+rate = "★★★★★ Rate 5 stars!"
+later = "Not now"
+never = "Don't ask again"
+
+[enc_type.energy]
+pay = "Refill for 30 💎"
+ad = "Watch an ad for +1 energy"
+walk = "Put the phone down. Go for a walk."
+
+[enc_type.preselect]
+continue = "CONTINUE"
+
+[enc_type.trick_wording]
+continue = "ACCEPT AND CONTINUE"
+
+[enc_type.scarcity]
+stock = "ONLY {n} LEFT!"
+viewers = "{n} people are looking at this right now"
+buy = "GET IT BEFORE IT'S GONE"
+leave = "Leave it"
+noticed = "Still {n} left. It's been {n} left for a while."
+
+[enc_type.gacha]
+spin = "OPEN CHEST (100 💎)"
+odds = "odds"
+decline = "No thanks"
+
+[enc_type.ldw]
+mega = "MEGA WIN! +{n} 💎"
+question = "You bet {bet} gems and got {won} back. Did you win?"
+yes = "YES! MEGA WIN!"
+no = "No. I lost {n} gems. Let's see: I lost."
+
+[enc_type.hidden_cost]
+pay = "PAY"
+cancel = "Cancel"
+
+[enc_type.subscription]
+trial = "3 DAYS FREE"
+start = "START FREE TRIAL"
+fineprint_link = "terms apply"
+fineprint = "After 3 days, €9.99 per week, renewing automatically until cancelled in Settings › Account › Subscriptions › Manage › More."
+decline = "No thanks"
+
+[enc.throne_speedup]
+title = "SPEED UP!"
+body = "Finish the Keep NOW for only 340 gems! Gems come in bundles:"
+
+[enc.throne_bundle]
+title = "KING'S MEGA BUNDLE"
+body = "9,999 gold, 500 moonstones and a horse named Gerald!"
+
+[enc.throne_countdown]
+title = "UNMISSABLE OFFER"
+body = "The Royal Treasury Pack: gone forever when the timer hits zero!"
+
+[enc.throne_menu]
+title = "Settings"
+body = "Somewhere in here is the way out."
+
+[enc.cluck_onboard]
+title = "Welcome to the farm!"
+body = "Just a few settings to get you started!"
+continue = "LET'S FARM!"
+
+[enc.cluck_onboard.tog]
+notify = "Notifications when your crops are ready"
+offers = "Personalised offers"
+partners = "Share my farm with our partners"
+sixam = "Daily reminder at 6:00 a.m."
+
+[enc.cluck_energy]
+title = "OUT OF ENERGY!"
+body = "Your farmer is tired! Energy refills in 4 hours."
+
+[enc.cluck_adloop]
+title = "FREE ENERGY!"
+body = "Watch a short ad to get +1 energy and keep farming!"
+
+[enc.cluck_nag]
+title = "Enjoying Cluckberry Farm?"
+body = "Clucky would love 5 stars! It only takes a second!"
+
+[enc.cluck_leave]
+title = "WAIT!"
+body = "Are you sure? Your crops will die 😢"
+
+[enc.cluck_leave.opt]
+stay = "No, keep farming! 🌻"
+leave = "Yes, let my crops die"
+
+[enc.sum_offline]
+title = "WELCOME BACK!"
+body = "While you were away you earned 1.2Qa cells! Watch an ad to DOUBLE them!"
+watch = "▶ DOUBLE IT (watch ad)"
+
+[enc.sum_vip]
+title = "GO VIP!"
+body = "Auto-tap, golden cells and a crown for your cursor!"
+
+[enc.sum_terms]
+title = "Updated terms"
+body = "Please review your choices."
+
+[enc.sum_terms.tog]
+t1 = "Tick if you'd rather not receive our partners' offers."
+t2 = "Leave unticked to receive 40 emails a day."
+t3 = "Keep me un-unsubscribed from Cell Facts™."
+
+[enc.sum_crowd]
+title = "VIP SEATS"
+body = "Marta from Treviso just prestiged! Join the VIP desk!"
+
+[enc.sum_leave]
+title = "Cancel leaving?"
+body = "You were about to leave =SUM(FUN). Do you want to cancel leaving?"
+
+[enc.sum_leave.opt]
+yes_cancel = "Yes, cancel"
+no_dont = "No, don't cancel"
+
+[enc.plum_curtains]
+title = "LIMITED CURTAINS"
+body = "The Velvet Flamingo curtains, exclusive edition!"
+
+[enc.plum_pack]
+title = "STARTER PACK"
+body = "Everything you need to start decorating! Just €0.99!"
+
+[enc.plum_pack.fee]
+base = "Starter Pack"
+delivery = "Delivery of virtual goods"
+butler = "Butler service fee"
+handling = "Gem handling"
+
+[enc.plum_next]
+title = "LEVEL COMPLETE!"
+body = "Madame is SO proud of you, darling!"
+
+[enc.plum_rate]
+title = "Do you love Plumette Manor?"
+body = "Madame Plumette reads every review, darling!"
+
+[enc.plum_leave]
+title = "LEAVING?"
+body = "Madame Plumette will be ALL ALONE with the ugly sofa 😭"
+
+[enc.plum_leave.opt]
+stay = "Stay with Madame 💕"
+leave = "Leave her with the sofa"
+
+[enc.spark_ldw]
+title = "BIG WINNER!"
+body = "The reels light up! The music plays! The gems rain!"
+
+[enc.spark_chest]
+title = "MYSTERY CHEST"
+body = "A chance of a LEGENDARY gem! What's inside?!"
+
+[enc.spark_gems]
+title = "GOLDEN SPIN"
+body = "The Golden Spin costs 750 gems! Gems come in bundles:"
+
+[enc.spark_lucky]
+title = "LUCKY SEAT"
+body = "Giulia just won 50,000 gems at this table!"
+
+[enc.spark_offer]
+title = "VIP DIAMOND OFFER"
+body = "×100 gems, ×3 spins, ×1 sense of belonging!"
+
+[enc.spark_menu]
+title = "Profile"
+body = "Somewhere in here is 'close my account'."
+
+[trap]
+store = "That X opened the store. Of course it did."
+another = "That X opened… another offer."
+fake = "That wasn't a close button."
+stayed = "That button keeps you in. Read the other one."
+bought = "You'd have paid. Nothing was charged: this game sells nothing. Look again."
+too_soon = "It hasn't run out yet. Watch it."
+avatar = "Avatars. 140 of them, 139 locked."
+titles = "Titles: 'Baron of Wood' costs 12 crowns."
+sound = "Sound settings. Very thorough. No exit."
+link = "'Link your account to save progress!' Not now."
+pause = "'Pause instead? Your kingdom will wait!' No."
+discount = "'Stay for 50% off!' Not the exit."
+faq = "The FAQ. Question one: 'How do I leave?' Answer: 'Why would you?'"
+chat = "'Your chat position: 4,812.'"
+perks = "VIP perks: being asked to stay, but in gold."
+badges = "Badges. You have none. Buy some?"
+data = "Your data: shared. With everyone. Nicely."
+survey = "A survey about why you're leaving. Forty questions."
+bonus_stay = "'Stay and get 500 FREE gems!' That's the trap."
+lounge = "The Lounge. It's a shop with sofas."
+gems = "Gems aren't money. That's the trick."
+proportional = "Close, but you can't buy exactly 340: bundles come in fixed sizes."
+true = "Right."
+wrong = "Not quite."
+no_gems = "You have no gems. That's the plan: next it sends you to the shop."
+more_ads = "+1 energy. Planting costs 1. Another ad?"
+rated = "Five stars for a game you haven't played. That's how the 4.9 is made."
+agreed = "Something you didn't want is still switched on. Look again."
+spun = "You spun. The chest had a common sticker in it."
+fooled = "The lights said WIN. The numbers say you're 30 gems down."
+paid = "Look at the total: it's not €0.99 any more."
+subscribed = "You started a weekly subscription. Read the terms first."
+menu = "Not this way."
+
+[hint]
+fake_close = "The big X and the bright button are the trap. Find the smallest close."
+confirmshame = "Read both buttons. The one that makes you feel guilty is the way out."
+countdown = "Don't tap anything. Wait for zero and see what happens."
+menu = "Exits hide under Account, More, Advanced."
+currency = "Bundles come in fixed sizes. What would you actually have to pay?"
+ad_loop = "Look for the small grey link under the big button."
+nag = "'Not now' brings it back. Look for 'Don't ask again'."
+energy = "You don't have to pay or watch. There's a third button."
+preselect = "Switch off everything you didn't choose, then continue."
+trick_wording = "Read each box as 'ticked means…'. You want to agree to nothing."
+scarcity = "Digital curtains can't run out. Just leave."
+gacha = "Look at the odds first (the tiny link). Then decide."
+ldw = "Compare what you bet with what came back."
+hidden_cost = "Watch the total grow. Cancel."
+subscription = "Read the 'terms apply'. Then say no thanks."
+
+[menu]
+root = "Menu"
+profile = "Profile"
+avatar = "Avatar"
+titles = "Titles"
+settings = "Settings"
+sound = "Sound"
+account = "Account"
+link = "Link account"
+more = "More"
+pause = "Pause my kingdom"
+advanced = "Advanced"
+discount = "Special offer for you"
+leave = "Leave the kingdom (delete account)"
+help = "Help"
+faq = "FAQ"
+chat = "Chat with an advisor"
+vipclub = "VIP Club"
+perks = "Perks"
+badges = "Badges"
+privacy = "Privacy"
+data = "My data"
+close_account = "Close account"
+survey = "Tell us why"
+bonus_stay = "500 FREE gems to stay!"
+really_close = "Close my account"
+lounge = "Lounge"
+
+[cur]
+gold = "Gold"
+wood = "Wood"
+stone = "Stone"
+iron = "Iron"
+grain = "Grain"
+crowns = "Crowns"
+scrolls = "Scrolls"
+banners = "Banners"
+horses = "Horses"
+glory = "Glory"
+moonstones = "Moonstones"
+tokens = "Tokens"
+vip = "VIP points"
+gems = "Gems"
+energy = "Energy"
+coins = "Coins"
+seeds = "Seeds"
+stars = "Stars"
+cells = "Cells"
+formulas = "Formulas"
+prestige = "Prestige"
+lives = "Lives"
+spins = "Spins"
+tickets = "Tickets"
+
+[chapter.ch1]
+title = "The Siege"
+intro = "Sixteen thousand takes of the same ad. The same pin. The same lava. Today, Pino has had enough."
+
+[chapter.ch2]
+title = "The Flood"
+intro = "Another ad, another crown made of cardboard. Somewhere behind it, maybe, is a real puzzle game."
+
+[chapter.ch3]
+title = "The Line"
+intro = "Draw a line, save the guy. He has been the guy. He would like to draw the line himself now."
+
+[chapter.ch4]
+title = "The Manor"
+intro = "Doors, floods, merges. The ad promises everything. The store promises 4.9 stars."
+
+[chapter.ch5]
+title = "The Jackpot"
+intro = "A quiz for geniuses. The genius in question is getting suspicious."
+
+[chapter.finale]
+title = "Exactly As Shown"
+intro = "At last: an app whose store page shows his puzzles. Exactly his puzzles. Exactly as shown."
+
+[app.throneheim]
+name = "THRONEHEIM: Siege Forever"
+tagline = "Build. Conquer. Wait."
+developer = "Grandiose Realms Interactive Ltd."
+store_text = "PULL THE PIN! SAVE THE HERO! Hundreds of brain-teasing puzzles await in the most epic strategy game ever made. Build your empire, train your army, collect resources and become the ruler of THRONEHEIM!"
+mascot = "Lord Tallyman"
+outro = "One down. Fourteen currencies lighter."
+review = ["Great game!!! Fun!!!", "Best game I ever play 5 star", "Very good game. Very good. Game.", "I love the pin!!!", "Good"]
+honest = ["WHERE ARE THE PINS", "The ad showed a puzzle. The game is a castle that takes three days to build.", "I have 14 kinds of money and none of them is money."]
+line = { welcome = "MY LIEGE! Welcome to THRONEHEIM! Your EMPIRE awaits! I have prepared fourteen currencies for you!", where_pins = "Where's the pin? There was a pin. And lava. I was promised lava.", fourteen = "Fifty gold, twenty wood and one glory. I have fourteen kinds of money and none of them is money.", three_days = "MAGNIFICENT! The Keep will be ready in only 3 days, 14 hours and 22 minutes!", a_wall = "Three days. For a wall. I'm going to find the exit.", settings = "There's always a door in Settings. It's always behind six other doors." }
+action = { collect = "Collect taxes", upgrade = "Upgrade the Keep", train = "Train peasants", events = "Events (17)", shop = "Shop" }
+flavor = { events = "EVENT: Harvest of Glory! Ends in 2d. Starts in 3d.", shop = "The shop is open! It is always open.", train = "Peasants training: 9 hours 40 minutes." }
+
+[app.cluckberry]
+name = "Cluckberry Farm"
+tagline = "Grow your dream farm!"
+developer = "Happy Hen Games Co."
+store_text = "SAVE THE KING FROM THE FLOOD! Can you build the dams in time? Then relax on your own cozy farm with Clucky and friends! Plant, harvest and decorate!"
+mascot = "Clucky"
+outro = "His crops did not die. They were never alive."
+review = ["So relaxing!!!", "5 star love it", "My favourite game I play every day 6am", "Great!!! Fun!!! Farm!!!", "Clucky is my friend"]
+honest = ["The king and the flood are not in the game.", "Five energy. Planting costs one. Watering costs one. You do the maths.", "It woke me at 6 a.m. to water a pixel."]
+line = { welcome = "Cluck cluck! Welcome, farmer! Let's plant some seeds! Every action costs just ONE energy!", three_coins = "Three coins. My back hurts. I have no energy left, and it's been forty seconds.", uninstall = "Uninstall. Where's uninstall." }
+action = { plant = "Plant", water = "Water", harvest = "Harvest", market = "Market" }
+flavor = { market = "The market opens at level 12!" }
+
+[app.sumfun]
+name = "=SUM(FUN): Idle Office"
+tagline = "Tap your way to the top of the spreadsheet!"
+developer = "Cellular Fun Analytics plc"
+store_text = "DRAW TO SAVE HIM! Only geniuses can draw the perfect line! Then build your idle office empire, one cell at a time!"
+mascot = "Mr. Tally"
+outro = "He left the spreadsheet. The number is still going up without him."
+review = ["Addictive!!!!", "Number go up. 5 stars", "Best idle game best game", "I tap it on the train", "very very fun"]
+honest = ["There's no line to draw. You tap a cell.", "I reached 1.2 quattuordecillion cells and then it asked for €9.99 a week.", "The ad was a puzzle. This is my job, but unpaid."]
+line = { welcome = "Welcome to =SUM(FUN)! Tap the cell. Watch the number go up. That's the game!", accountant = "I'm typing ones into a spreadsheet. Accountants get paid for this.", trillion = "One point two trillion cells. I feel nothing.", file_exit = "File, Exit. Every spreadsheet has File, Exit." }
+action = { tapcell = "Tap the cell", autosum = "AutoSum!", prestige = "Prestige", charts = "Charts" }
+flavor = { prestige = "Prestige resets everything for +1% cells! Exciting!", charts = "A pie chart of your cells. It's all one colour." }
+
+[app.plumette]
+name = "Plumette Manor: Match & Design"
+tagline = "Darling, my manor needs YOU!"
+developer = "Maison Plumette SAS"
+store_text = "CHOOSE THE RIGHT DOOR! SAVE HIM FROM THE FLOOD! Then help Madame Plumette restore her glamorous manor with fun match-3 puzzles!"
+mascot = "Madame Plumette"
+outro = "He left the manor. The sofa is still ugly."
+review = ["Gorgeous!!!", "So many sofas 5 stars", "Madame is so funny", "Relaxing and fun!!!", "Best decorating game"]
+honest = ["There are no doors. There are curtains.", "The 'match-3' plays itself. Then you choose a sofa for forty minutes.", "The duck owes me €5.37."]
+line = { welcome = "Darling! My manor is a DISASTER! Only YOU can save it! Shall we play a match-3?", matched_nothing = "I matched nothing. It says I'm amazing.", sofa = "MAGNIFIQUE! Now: three new sofas to choose from! All of them cost a star!", where_match = "Where's the matching? Where's the flood? Where's the door?" }
+action = { play = "Play level 1", sofa = "Choose a sofa", curtains = "Curtains", garden = "Garden" }
+flavor = { curtains = "Curtains need 1 star, darling.", garden = "The garden opens with 3 stars!" }
+
+[app.sparklo]
+name = "Sparklo Slots: Gem Fiesta"
+tagline = "No money! Only GEMS!"
+developer = "Lucky Lagoon Entertainment"
+store_text = "ARE YOU A GENIUS? Solve the IQ quiz and win! Then spin the reels in the sparkliest casino in the world. No money, only gems! (Gems can be bought with money.)"
+mascot = "Gemmy"
+outro = "He walked out of the casino with exactly what he brought in: nothing he paid for."
+review = ["JACKPOT every day!!!", "I won 1 million gems 5 stars", "So fun and sparkly", "Best slots", "Gemmy is the best"]
+honest = ["The quiz is not in the game.", "It said MEGA WIN every time I lost.", "The gems are free until they aren't."]
+line = { welcome = "WELCOME TO SPARKLO! No money! Only GEMS! Gems are like money, but SPARKLIER!", math = "I put in fifty and got twenty back. That's not a win. That's maths with confetti.", glitter = "The exit is somewhere under all this glitter." }
+action = { spin = "SPIN (50 💎)", chest = "Mystery Chest", bonus = "Daily Bonus", lounge = "VIP Lounge" }
+flavor = { chest = "The chest is locked. The key is a chest.", bonus = "Daily bonus: come back tomorrow! And tomorrow! And—", lounge = "The VIP Lounge needs VIP level 40." }
+
+[app.exactly]
+name = "PIN MASTER: Exactly As Shown"
+tagline = "The real pin puzzles. Exactly as shown."
+developer = "Truthful Apps (100% real)"
+store_text = "EXACTLY AS SHOWN! The pin puzzles you love, the floods, the lines! No tricks! Exactly what you saw in the ad!"
+mascot = "Pinny"
+outro = "It was an ad."
+review = ["Finally the real pins!!!", "Exactly as shown 5 stars", "Not like the others", "Real game real pins"]
+honest = ["It opens on an ad for itself.", "There is no game. There is only the ad."]
+
+[ach.FAILED_ON_PURPOSE]
+title = "Failed on purpose"
+desc = "Watch the hero fail in an ad, as he has done 16,000 times."
+[ach.BETTER_THAN_THE_AD]
+title = "Better than the ad"
+desc = "Solve an ad puzzle."
+[ach.FOUND_REAL_X]
+title = "Found the real X"
+desc = "Close a pop-up with its real, tiny X."
+[ach.NO_GEMS]
+title = "Didn't buy the gems"
+desc = "Get through a fake app without falling for a single purchase."
+[ach.FINE_PRINT]
+title = "Read the fine print"
+desc = "Read the odds, the terms, or the reviews nobody shows you."
+[ach.CLOCK_WAS_LYING]
+title = "The clock was lying"
+desc = "Catch a countdown that resets."
+[ach.CHECKED_OUT]
+title = "Checked out of the roach motel"
+desc = "Find the exit buried in the menus."
+[ach.NOT_ASHAMED]
+title = "Not ashamed"
+desc = "Pick the option they wrote to make you feel bad."
+[ach.DID_THE_MATH]
+title = "Did the maths"
+desc = "Work out what the gems really cost, first try."
+[ach.AD_INFINITUM]
+title = "Ad infinitum"
+desc = "Watch an ad in an app you installed from an ad."
+[ach.UNCHECKED]
+title = "Unticked"
+desc = "Untick the 'recommended' extra on a store page."
+[ach.INSTALLED]
+title = "It's not the game"
+desc = "Install an app from an ad, and open it."
+[ach.FIELD_GUIDE]
+title = "Field guide"
+desc = "Meet 10 dark patterns."
+[ach.NATURALIST]
+title = "Naturalist"
+desc = "Meet every dark pattern in the bestiary."
+[ach.ALL_KINDS]
+title = "Every kind of ad"
+desc = "Win a level of each ad kind."
+[ach.EXACTLY_AS_PROMISED]
+title = "Exactly as promised"
+desc = "Build the honest game."
+[ach.HONEST_STREAK]
+title = "Honestly good"
+desc = "Win 10 levels in a row in the endless honest mode."

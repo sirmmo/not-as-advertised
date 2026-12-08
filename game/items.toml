@@ -1,0 +1,64 @@
+# The items of the merge levels and the quiz pictures, and the recipes. Each item's look is a
+# glyph in game/art/items.svg (a <symbol id="item-<id>">); its name is text item.<id> in i18n.
+
+items = ["stick", "stone", "leaf", "vine", "feather", "plank", "raft", "rope", "ladder", "axe", "flint", "torch", "sail", "boat", "umbrella", "wing", "glider", "coconut", "seawater", "anvil", "gem", "coin", "phone", "crown"]
+
+[[recipe]]
+a = "stick"
+b = "stick"
+out = "plank"
+
+[[recipe]]
+a = "plank"
+b = "plank"
+out = "raft"
+
+[[recipe]]
+a = "vine"
+b = "vine"
+out = "rope"
+
+[[recipe]]
+a = "rope"
+b = "plank"
+out = "ladder"
+
+[[recipe]]
+a = "stone"
+b = "stick"
+out = "axe"
+
+[[recipe]]
+a = "stone"
+b = "stone"
+out = "flint"
+
+[[recipe]]
+a = "flint"
+b = "stick"
+out = "torch"
+
+[[recipe]]
+a = "leaf"
+b = "leaf"
+out = "sail"
+
+[[recipe]]
+a = "sail"
+b = "raft"
+out = "boat"
+
+[[recipe]]
+a = "leaf"
+b = "stick"
+out = "umbrella"
+
+[[recipe]]
+a = "feather"
+b = "feather"
+out = "wing"
+
+[[recipe]]
+a = "wing"
+b = "plank"
+out = "glider"

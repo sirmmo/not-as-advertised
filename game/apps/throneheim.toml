@@ -1,0 +1,165 @@
+# THRONEHEIM: Siege Forever. The medieval "4X" that the pin-pulling ad was for: fourteen
+# currencies, upgrades measured in days, a mascot who counts them all. Invented from nothing: any
+# likeness to a real game is the genre's, not a copy.
+id = "throneheim"
+style = "royal"
+icon = "app-throneheim"
+mascot = "mascot-tallyman"
+scene = "castle"
+
+[store]
+stars = 4.9
+ratings = "2.4M"
+downloads = "50M+"
+size = "1.9 GB"
+age = "12+"
+reviews = 5
+honest_reviews = 3
+addon = true
+shots = ["pins", "pins", "doors"]
+unlock = ["misleading-ads", "fake-social-proof", "sneaking"]
+
+[[currencies]]
+id = "gold"
+start = 120
+[[currencies]]
+id = "wood"
+start = 40
+[[currencies]]
+id = "stone"
+start = 35
+[[currencies]]
+id = "iron"
+start = 3
+[[currencies]]
+id = "grain"
+start = 75
+[[currencies]]
+id = "crowns"
+start = 0
+[[currencies]]
+id = "scrolls"
+start = 2
+[[currencies]]
+id = "banners"
+start = 1
+[[currencies]]
+id = "horses"
+start = 0
+[[currencies]]
+id = "glory"
+start = 7
+[[currencies]]
+id = "moonstones"
+start = 0
+[[currencies]]
+id = "tokens"
+start = 12
+[[currencies]]
+id = "vip"
+start = 0
+[[currencies]]
+id = "gems"
+start = 0
+
+[[action]]
+id = "collect"
+gives = { gold = 50, wood = 20, glory = 1 }
+
+[[action]]
+id = "upgrade"
+costs = { gold = 150, wood = 60 }
+time = "3d 14h 22m"
+
+[[action]]
+id = "train"
+costs = { grain = 30 }
+gives = { banners = 1 }
+time = "9h 40m"
+
+[[action]]
+id = "events"
+
+[[action]]
+id = "shop"
+
+[[beat]]
+who = "mascot"
+line = "welcome"
+
+[[beat]]
+who = "hero"
+line = "where_pins"
+
+[[beat]]
+tap = "collect"
+
+[[beat]]
+who = "hero"
+line = "fourteen"
+
+[[beat]]
+tap = "upgrade"
+
+[[beat]]
+who = "mascot"
+line = "three_days"
+
+[[beat]]
+encounter = "throne_speedup"
+
+[[beat]]
+who = "hero"
+line = "a_wall"
+
+[[beat]]
+encounter = "throne_bundle"
+
+[[beat]]
+encounter = "throne_countdown"
+
+[[beat]]
+who = "hero"
+line = "settings"
+
+[[beat]]
+encounter = "throne_menu"
+
+[[beat]]
+exit = true
+
+[encounter.throne_speedup]
+type = "currency"
+price = 340
+bundles = [[100, 199], [500, 499], [1200, 999]]
+unlock = ["currency-confusion", "pay-to-skip"]
+
+[encounter.throne_bundle]
+type = "fake_close"
+optional = false
+closes = [{ pos = "tr", size = "big", leads = "store" }, { pos = "tl", size = "medium", leads = "another" }, { pos = "bl", size = "tiny", real = true }]
+unlock = ["disguised-ads", "visual-interference"]
+
+[encounter.throne_countdown]
+type = "countdown"
+seconds = 8
+optional = true
+unlock = ["fake-urgency"]
+
+[encounter.throne_menu]
+type = "menu"
+unlock = ["hard-to-cancel"]
+menu = [
+  { id = "profile", children = [{ id = "avatar", trap = "avatar" }, { id = "titles", trap = "titles" }] },
+  { id = "settings", children = [
+    { id = "sound", trap = "sound" },
+    { id = "account", children = [
+      { id = "link", trap = "link" },
+      { id = "more", children = [
+        { id = "pause", trap = "pause" },
+        { id = "advanced", children = [{ id = "discount", trap = "discount" }, { id = "leave", exit = true }] },
+      ] },
+    ] },
+  ] },
+  { id = "help", children = [{ id = "faq", trap = "faq" }, { id = "chat", trap = "chat" }] },
+]

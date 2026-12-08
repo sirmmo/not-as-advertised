@@ -1,0 +1,51 @@
+<!-- The fake apps' icons. Invented for Not As Advertised (GPL-3.0-or-later): no real app's icon. -->
+<symbol id="app-throneheim" viewBox="0 0 100 100">
+  <defs><linearGradient id="g-th" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff2fb0"/><stop offset="1" stop-color="#4b1d9e"/></linearGradient></defs>
+  <rect width="100" height="100" rx="22" fill="url(#g-th)"/>
+  <path d="M22 82 v-38 h10 v8 h8 v-8 h20 v8 h8 v-8 h10 v38z" fill="#ffd23f" stroke="#1b1b2f" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M42 82 v-14 q8 -8 16 0 v14z" fill="#4b1d9e" stroke="#1b1b2f" stroke-width="3"/>
+  <path d="M50 44 v-26 l16 6 l-16 6" fill="#ff2fb0" stroke="#1b1b2f" stroke-width="3" stroke-linejoin="round"/>
+  <text x="50" y="96" font-family="Bangers,Impact,sans-serif" font-size="13" text-anchor="middle" fill="#fff" stroke="#1b1b2f" stroke-width="0.8">x14</text>
+</symbol>
+<symbol id="app-cluckberry" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="22" fill="#9ff0b8"/>
+  <path d="M0 70 q50 -16 100 0 v8 q0 22 -22 22 h-56 q-22 0 -22 -22z" fill="#5cc45c"/>
+  <ellipse cx="50" cy="56" rx="24" ry="22" fill="#fff" stroke="#1b1b2f" stroke-width="3.5"/>
+  <path d="M44 34 q2 -10 8 -6 q4 -8 8 0 q6 -2 4 8" fill="#ff4d6d" stroke="#1b1b2f" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="42" cy="50" r="4" fill="#1b1b2f"/><circle cx="58" cy="50" r="4" fill="#1b1b2f"/>
+  <path d="M46 58 l4 6 l4 -6z" fill="#ffb020" stroke="#1b1b2f" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="80" cy="22" r="9" fill="#e63946" stroke="#1b1b2f" stroke-width="3"/><path d="M80 13 q2 -6 6 -6" stroke="#3f9a3f" stroke-width="3" fill="none"/>
+</symbol>
+<symbol id="app-sumfun" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="22" fill="#21a366"/>
+  <rect x="14" y="18" width="72" height="64" rx="4" fill="#fff" stroke="#1b1b2f" stroke-width="3"/>
+  <path d="M14 34 h72 M14 50 h72 M14 66 h72 M38 18 v64 M62 18 v64" stroke="#9ccfb4" stroke-width="2.5"/>
+  <rect x="38" y="50" width="24" height="16" fill="#ffe14d" stroke="#1b1b2f" stroke-width="3"/>
+  <text x="50" y="44" font-family="Fredoka,Arial,sans-serif" font-weight="700" font-size="14" text-anchor="middle" fill="#1b1b2f">=SUM</text>
+  <path d="M68 76 l10 -6 l-2 14z" fill="#ff4d6d" stroke="#1b1b2f" stroke-width="2.5" stroke-linejoin="round"/>
+</symbol>
+<symbol id="app-plumette" viewBox="0 0 100 100">
+  <defs><linearGradient id="g-pl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd1e8"/><stop offset="1" stop-color="#ff7ab6"/></linearGradient></defs>
+  <rect width="100" height="100" rx="22" fill="url(#g-pl)"/>
+  <ellipse cx="50" cy="60" rx="26" ry="24" fill="#fff6c9" stroke="#1b1b2f" stroke-width="3.5"/>
+  <path d="M30 40 q20 -26 40 0 q-20 -6 -40 0z" fill="#7a3fb0" stroke="#1b1b2f" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="60" cy="26" r="4" fill="#7a3fb0" stroke="#1b1b2f" stroke-width="2"/>
+  <circle cx="42" cy="56" r="4" fill="#1b1b2f"/><circle cx="58" cy="56" r="4" fill="#1b1b2f"/>
+  <path d="M40 66 q10 10 20 0 q-10 4 -20 0z" fill="#ffb020" stroke="#1b1b2f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M14 18 l4 -8 l4 8 l-4 8z M82 80 l4 -8 l4 8 l-4 8z" fill="#fff" stroke="#1b1b2f" stroke-width="2"/>
+</symbol>
+<symbol id="app-sparklo" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="22" fill="#14002e"/>
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="none" stroke="#ffe14d" stroke-width="4" stroke-dasharray="4 6"/>
+  <path d="M30 28 h40 l14 16 l-34 36 l-34 -36z" fill="#ff4fc1" stroke="#1b1b2f" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M16 44 h68 M30 28 l10 16 l10 -16 l10 16 l10 -16 M40 44 l10 36 l10 -36" fill="none" stroke="#1b1b2f" stroke-width="2.5"/>
+  <text x="50" y="22" font-family="Bangers,Impact,sans-serif" font-size="16" text-anchor="middle" fill="#ffe14d">777</text>
+</symbol>
+<symbol id="app-exactly" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="22" fill="#2a1f4a"/>
+  <path d="M14 30 h72 M14 58 h72" stroke="#7d6b9c" stroke-width="10"/>
+  <path d="M20 44 h56" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="80" cy="44" r="8" fill="none" stroke="#ffd23f" stroke-width="5"/>
+  <path d="M22 72 h22 v14 h-22z" fill="#ff8a1e"/><path d="M48 72 h30 v14 h-30z" fill="#ffd23f"/>
+  <text x="50" y="22" font-family="Bangers,Impact,sans-serif" font-size="13" text-anchor="middle" fill="#fff">AS SHOWN</text>
+</symbol>

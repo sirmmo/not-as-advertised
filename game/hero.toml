@@ -1,0 +1,12 @@
+# The hero: the guy from the ads. His look is game/art/hero.svg (one drawing, with faces and props
+# shown by class: f-calm, f-worried, f-fed, f-happy, f-dead; with-crown, with-soot, with-wet). His
+# lines are i18n arrays hero.<situation> (one is picked, by the game's seeded generator, each time).
+# The shell uses exactly these situations; the tests check both languages have them all.
+
+name = "pino"
+situations = [
+  "ad_fail", "breakout", "your_turn", "win",
+  "lose_burnt", "lose_wet", "lose_caught", "lose_nogold", "lose_buried", "lose_door", "lose_merge", "lose_quiz", "lose_stuck",
+  "monster_gone", "install", "store", "download", "opened", "unchecked", "honest_reviews", "escaped", "exit", "ad_again",
+  "reveal_1", "reveal_2", "reveal_3", "build",
+]

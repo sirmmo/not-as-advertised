@@ -1,0 +1,323 @@
+# The Dark Patterns bestiary. Each entry unlocks when the player meets the trick; its texts are
+# best.<id>.name, .short (one line), .spot (how to spot it), .long (the longer explanation) and
+# .met (where you met it), in each language. `sources` name entries of [source] below: real,
+# public pages, each link checked by hand when it was added (8 December 2026); the game cites
+# them, it does not copy them. `type` is the name the source uses for the pattern, if any.
+#
+# The ASA rulings are about real advertisers; on screen the game describes each ruling without
+# naming the company or its game (the links name them, as the ASA publishes them).
+
+[[entry]]
+id = "misleading-ads"
+type = "Misleading advertising"
+sources = ["asa-2020-pins", "asa-2022-goblins", "asa-2024-barrels", "asa-2026-fail", "asa-advice-games", "ec-ucpd-2021"]
+
+[[entry]]
+id = "fake-social-proof"
+type = "Fake social proof"
+sources = ["dd-fake-social-proof", "mathur-2019", "ftc-2022"]
+
+[[entry]]
+id = "sneaking"
+type = "Sneaking"
+sources = ["dd-sneaking", "mathur-2019", "ftc-2022"]
+
+[[entry]]
+id = "preselection"
+type = "Preselection"
+sources = ["dd-preselection", "ec-ucpd-2021", "ftc-2022"]
+
+[[entry]]
+id = "disguised-ads"
+type = "Disguised ads"
+sources = ["dd-disguised-ads", "ftc-2022"]
+
+[[entry]]
+id = "visual-interference"
+type = "Visual interference"
+sources = ["dd-visual-interference", "eu-dsa-25", "ec-ucpd-2021"]
+
+[[entry]]
+id = "confirmshaming"
+type = "Confirmshaming"
+sources = ["dd-confirmshaming", "mathur-2019", "confirmshaming-tumblr"]
+
+[[entry]]
+id = "fake-urgency"
+type = "Fake urgency (countdown timers)"
+sources = ["dd-fake-urgency", "mathur-2019", "ftc-2022"]
+
+[[entry]]
+id = "fake-scarcity"
+type = "Fake scarcity"
+sources = ["dd-fake-scarcity", "mathur-2019"]
+
+[[entry]]
+id = "hard-to-cancel"
+type = "Hard to cancel (roach motel)"
+sources = ["dd-hard-to-cancel", "eu-dsa-25", "ftc-2022"]
+
+[[entry]]
+id = "currency-confusion"
+type = "Currency confusion (intermediate currency)"
+sources = ["dd-currency-confusion", "cpc-2025-currencies", "ftc-2022", "ec-ucpd-2021"]
+
+[[entry]]
+id = "pay-to-skip"
+type = "Pay to skip"
+sources = ["zagal-2013", "cpc-2025-currencies", "ec-ucpd-2021"]
+
+[[entry]]
+id = "playing-by-appointment"
+type = "Playing by appointment"
+sources = ["zagal-2013", "ftc-2022"]
+
+[[entry]]
+id = "forced-action"
+type = "Forced action"
+sources = ["dd-forced-action", "oecd-2022"]
+
+[[entry]]
+id = "nagging"
+type = "Nagging"
+sources = ["dd-nagging", "eu-dsa-25", "ec-ucpd-2021"]
+
+[[entry]]
+id = "trick-wording"
+type = "Trick wording"
+sources = ["dd-trick-wording", "ec-ucpd-2021"]
+
+[[entry]]
+id = "hidden-costs"
+type = "Hidden costs (drip pricing)"
+sources = ["dd-hidden-costs", "ftc-2022", "ec-ucpd-2021"]
+
+[[entry]]
+id = "hidden-subscription"
+type = "Hidden subscription"
+sources = ["dd-hidden-subscription", "ftc-2022"]
+
+[[entry]]
+id = "loot-boxes"
+type = "Paid random rewards (loot boxes)"
+sources = ["ncc-2022-insert-coin", "ec-ucpd-2021"]
+
+[[entry]]
+id = "losses-disguised-as-wins"
+type = "Losses disguised as wins"
+sources = ["dixon-2010", "harrigan-2014"]
+
+# ---- Sources ----------------------------------------------------------------------------------
+
+[source.dd-types]
+title = "Types of deceptive pattern"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/"
+
+[source.dd-fake-social-proof]
+title = "Fake social proof"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/fake-social-proof/"
+
+[source.dd-sneaking]
+title = "Sneaking"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/sneaking/"
+
+[source.dd-preselection]
+title = "Preselection"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/preselection/"
+
+[source.dd-disguised-ads]
+title = "Disguised ads"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/disguised-ads/"
+
+[source.dd-visual-interference]
+title = "Visual interference"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/visual-interference/"
+
+[source.dd-confirmshaming]
+title = "Confirmshaming"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/confirmshaming/"
+
+[source.dd-fake-urgency]
+title = "Fake urgency"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/fake-urgency/"
+
+[source.dd-fake-scarcity]
+title = "Fake scarcity"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/fake-scarcity/"
+
+[source.dd-hard-to-cancel]
+title = "Hard to cancel (aka Roach Motel)"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/hard-to-cancel/"
+
+[source.dd-currency-confusion]
+title = "Currency confusion"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/currency-confusion/"
+
+[source.dd-forced-action]
+title = "Forced action"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/forced-action/"
+
+[source.dd-nagging]
+title = "Nagging"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/nagging/"
+
+[source.dd-trick-wording]
+title = "Trick wording"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/trick-wording/"
+
+[source.dd-hidden-costs]
+title = "Hidden costs"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/hidden-costs/"
+
+[source.dd-hidden-subscription]
+title = "Hidden subscription"
+by = "Harry Brignull and contributors"
+where = "Deceptive Patterns (deceptive.design)"
+url = "https://deceptive.design/types/hidden-subscription/"
+
+[source.mathur-2019]
+title = "Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites"
+by = "Arunesh Mathur, Gunes Acar, Michael J. Friedman, Elena Lucherini, Jonathan Mayer, Marshini Chetty, Arvind Narayanan"
+where = "Proceedings of the ACM on Human-Computer Interaction 3 (CSCW), article 81"
+year = 2019
+url = "https://arxiv.org/abs/1907.07032"
+doi = "10.1145/3359183"
+
+[source.ftc-2022]
+title = "Bringing Dark Patterns to Light"
+by = "US Federal Trade Commission, Bureau of Consumer Protection (staff report)"
+where = "ftc.gov"
+year = 2022
+url = "https://www.ftc.gov/reports/bringing-dark-patterns-light"
+
+[source.ec-ucpd-2021]
+title = "Guidance on the interpretation and application of Directive 2005/29/EC (Unfair Commercial Practices Directive), Commission Notice 2021/C 526/01: sections 4.2.7 (dark patterns), 4.2.8 (pricing) and 4.2.9 (gaming)"
+by = "European Commission"
+where = "Official Journal of the EU, C 526, 29 December 2021"
+year = 2021
+url = "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021XC1229(05)"
+
+[source.eu-dsa-25]
+title = "Regulation (EU) 2022/2065 (Digital Services Act), Article 25: Online interface design and organisation"
+by = "European Parliament and Council of the EU"
+where = "Official Journal of the EU, L 277, 27 October 2022"
+year = 2022
+url = "https://eur-lex.europa.eu/eli/reg/2022/2065/oj"
+
+[source.cpc-2025-currencies]
+title = "Key principles on in-game virtual currencies"
+by = "European Commission and the Consumer Protection Cooperation (CPC) Network"
+where = "commission.europa.eu"
+year = 2025
+url = "https://commission.europa.eu/document/download/8af13e88-6540-436c-b137-9853e7fe866a_en?filename=Key+principles+on+in-game+virtual+currencies.pdf"
+
+[source.zagal-2013]
+title = "Dark Patterns in the Design of Games"
+by = "José P. Zagal, Staffan Björk, Chris Lewis"
+where = "Foundations of Digital Games (FDG 2013), Chania, pp. 39–46"
+year = 2013
+url = "https://gup.ub.gu.se/file/101018"
+
+[source.oecd-2022]
+title = "Dark commercial patterns (OECD Digital Economy Papers, No. 336)"
+by = "OECD"
+where = "OECD Publishing, Paris"
+year = 2022
+url = "https://doi.org/10.1787/44f5e846-en"
+
+[source.ncc-2022-insert-coin]
+title = "Insert Coin: How the gaming industry exploits consumers using loot boxes"
+by = "Forbrukerrådet (Norwegian Consumer Council)"
+where = "forbrukerradet.no"
+year = 2022
+url = "https://www.forbrukerradet.no/report-on-loot-boxes-insert-coin"
+
+[source.dixon-2010]
+title = "Losses disguised as wins in modern multi-line video slot machines"
+by = "Mike J. Dixon, Kevin A. Harrigan, Rajwant Sandhu, Karen Collins, Jonathan A. Fugelsang"
+where = "Addiction 105 (10), pp. 1819–1824"
+year = 2010
+url = "https://doi.org/10.1111/j.1360-0443.2010.03050.x"
+
+[source.harrigan-2014]
+title = "Modern Multi-line Slot Machine Games: The Effect of Lines Wagered on Winners, Losers, Bonuses, and Losses Disguised as Wins"
+by = "Kevin A. Harrigan, Mike J. Dixon, Daniel Brown"
+where = "Journal of Gambling Studies"
+year = 2014
+url = "https://doi.org/10.1007/s10899-013-9436-z"
+
+[source.confirmshaming-tumblr]
+title = "confirmshaming (a collection of examples)"
+by = "anonymous"
+where = "tumblr"
+url = "https://confirmshaming.tumblr.com/"
+
+# The UK Advertising Standards Authority's rulings and advice. Shown without the advertisers' names.
+[source.asa-2020-pins]
+title = "ASA ruling, 30 September 2020: ads with pin-pulling puzzles for games that were mostly home renovation and match-three (upheld)"
+by = "Advertising Standards Authority (UK)"
+where = "asa.org.uk"
+year = 2020
+url = "https://www.asa.org.uk/rulings/plr-worldwide-sales-ltd-g20-1061644-plr-worldwide-sales-ltd.html"
+anonymised = true
+
+[source.asa-2022-goblins]
+title = "ASA ruling, 13 April 2022: an ad showing free-roaming gameplay that never happens in the game (upheld)"
+by = "Advertising Standards Authority (UK)"
+where = "asa.org.uk"
+year = 2022
+url = "https://www.asa.org.uk/rulings/appquantum-publishing-ltd-a21-1128337-appquantum-publishing-ltd.html"
+anonymised = true
+
+[source.asa-2024-barrels]
+title = "ASA ruling, 3 April 2024: a puzzle ad for a game whose core is city-building (upheld)"
+by = "Advertising Standards Authority (UK)"
+where = "asa.org.uk"
+year = 2024
+url = "https://www.asa.org.uk/rulings/top-games-inc-a23-1213924-top-games-inc.html"
+anonymised = true
+
+[source.asa-2026-fail]
+title = "ASA ruling, 4 November 2026: a 'FAIL' puzzle ad for a puzzle not in the game (upheld in part)"
+by = "Advertising Standards Authority (UK)"
+where = "asa.org.uk"
+year = 2026
+url = "https://www.asa.org.uk/rulings/king-com-ltd.html"
+anonymised = true
+
+[source.asa-advice-games]
+title = "Entertainment: Mobile/app games (advice: ads must represent the gameplay; disclaimers are unlikely to fix a misleading ad)"
+by = "CAP / Advertising Standards Authority (UK)"
+where = "asa.org.uk, AdviceOnline"
+year = 2025
+url = "https://www.asa.org.uk/advice-online/entertainment-mobile-app-games.html"

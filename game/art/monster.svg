@@ -1,0 +1,13 @@
+<!-- Grumbo, the monster of the pin ads. Original drawing for Not As Advertised (GPL-3.0-or-later). -->
+<symbol id="monster" viewBox="0 0 100 100">
+  <ellipse cx="50" cy="96" rx="36" ry="4" fill="#000" opacity="0.25"/>
+  <path d="M18 92 q-10 -40 14 -62 q18 -14 36 0 q24 22 14 62z" fill="#8b4fd8" stroke="#1b1b2f" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M58 24 l10 -22 l4 26z" fill="#f4e3c1" stroke="#1b1b2f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M26 70 q-14 -2 -12 12 M74 70 q14 -2 12 12" fill="none" stroke="#1b1b2f" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="50" cy="44" r="14" fill="#fff" stroke="#1b1b2f" stroke-width="3"/>
+  <circle cx="53" cy="46" r="6" fill="#1b1b2f"/><circle cx="55" cy="44" r="2" fill="#fff"/>
+  <path d="M34 34 l14 4 M66 34 l-10 4" stroke="#1b1b2f" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M28 68 q22 14 44 0 q-22 4 -44 0z" fill="#3a0f2e" stroke="#1b1b2f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 69 l3 6 l3 -5 l3 6 l3 -5 l3 6 l3 -5 l3 6 l3 -5 l3 6 l3 -6 l3 5 l3 -6" fill="#fff" stroke="#1b1b2f" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="30" cy="56" r="4" fill="#c49af0"/><circle cx="70" cy="58" r="3" fill="#c49af0"/>
+</symbol>

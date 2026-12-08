@@ -1,0 +1,80 @@
+# The "only geniuses can answer" quiz levels (mechanic "quiz"). Each question: an id (its texts are
+# quiz.<id>.q, .a1, .a2..., .why), a picture (an item glyph, optional), and its answers, exactly
+# one of them right. `iq` is the made-up score the ad pins on each answer: it is the joke, and it
+# lies (the tests check nothing about it).
+
+[[level]]
+id = "quiz-1"
+kind = "quiz"
+mechanic = "quiz"
+fail = [1]
+
+[[level.question]]
+id = "thirst"
+picture = "coconut"
+answers = [{ icon = "seawater", iq = 160 }, { icon = "coconut", right = true, iq = 12 }, { icon = "gem", iq = 140 }]
+
+[[level.question]]
+id = "kilo"
+picture = "feather"
+answers = [{ icon = "feather", iq = 99 }, { icon = "stone", iq = 145 }, { right = true, iq = 7 }]
+
+[[level.question]]
+id = "old_lava"
+answers = [{ iq = 150 }, { right = true, iq = 3 }, { iq = 120 }]
+
+[[level]]
+id = "quiz-2"
+kind = "quiz"
+mechanic = "quiz"
+fail = [0]
+
+[[level.question]]
+id = "real_x"
+answers = [{ iq = 180 }, { iq = 140 }, { right = true, iq = 9 }]
+
+[[level.question]]
+id = "one_percent"
+answers = [{ iq = 200 }, { right = true, iq = 1 }, { iq = 150 }]
+
+[[level.question]]
+id = "energy"
+picture = "phone"
+answers = [{ icon = "gem", iq = 170 }, { iq = 130 }, { right = true, iq = 4 }]
+
+[[level]]
+id = "quiz-3"
+kind = "quiz"
+mechanic = "quiz"
+fail = [2]
+
+[[level.question]]
+id = "rain"
+answers = [{ icon = "anvil", iq = 190 }, { icon = "umbrella", right = true, iq = 8 }, { icon = "sail", iq = 150 }]
+
+[[level.question]]
+id = "tower"
+picture = "crown"
+answers = [{ iq = 175 }, { right = true, iq = 6 }, { iq = 130 }]
+
+[[level.question]]
+id = "asterisk"
+answers = [{ iq = 140 }, { iq = 160 }, { right = true, iq = 2 }]
+
+[[level]]
+id = "quiz-4"
+kind = "quiz"
+mechanic = "quiz"
+fail = [0]
+
+[[level.question]]
+id = "pin_order"
+answers = [{ icon = "coin", iq = 210 }, { icon = "seawater", right = true, iq = 11 }, { iq = 170 }]
+
+[[level.question]]
+id = "tuesday"
+answers = [{ iq = 190 }, { iq = 150 }, { right = true, iq = 5 }]
+
+[[level.question]]
+id = "which_game"
+answers = [{ iq = 220 }, { iq = 180 }, { right = true, iq = 1 }]

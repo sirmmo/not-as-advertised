@@ -1,0 +1,23 @@
+# Not As Advertised (Non come in pubblicità): the game folder. This file names every other file;
+# FORMAT.md describes each, and format.schema.json is their schema (the tests validate them).
+id = "not-as-advertised"
+version = "0.1.0"
+languages = ["it", "en"]
+default_language = "en"
+seed = "pino"
+
+[files]
+levels = ["levels/pins.toml", "levels/flood.toml", "levels/draw.toml", "levels/doors.toml", "levels/merge.toml", "levels/quiz.toml"]
+kinds = "kinds.toml"
+apps = ["apps/throneheim.toml", "apps/cluckberry.toml", "apps/sumfun.toml", "apps/plumette.toml", "apps/sparklo.toml", "apps/exactly.toml"]
+chapters = "chapters.toml"
+bestiary = "bestiary.toml"
+items = "items.toml"
+settings = "settings.toml"
+hero = "hero.toml"
+art = ["art/hero.svg", "art/monster.svg", "art/items.svg", "art/apps.svg", "art/mascots.svg", "art/dangers.svg"]
+
+# The honest mode, unlocked at the end: every ad level without the ad, then shuffled remixes.
+[honest]
+endless = true
+streak_bonus = 10

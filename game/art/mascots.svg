@@ -1,0 +1,65 @@
+<!-- The fake apps' mascots. Invented for Not As Advertised (GPL-3.0-or-later). -->
+<symbol id="mascot-tallyman" viewBox="0 0 100 120">
+  <path d="M20 118 q-4 -40 30 -44 q34 4 30 44z" fill="#7a2fd0" stroke="#1b1b2f" stroke-width="3.5"/>
+  <path d="M36 80 l14 22 l14 -22" fill="#ffd23f" stroke="#1b1b2f" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="50" cy="46" r="24" fill="#f6c9a0" stroke="#1b1b2f" stroke-width="3.5"/>
+  <path d="M28 52 q0 34 22 34 q22 0 22 -34 q-6 10 -22 10 q-16 0 -22 -10z" fill="#e8e8f0" stroke="#1b1b2f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M26 30 l4 -18 l10 10 l10 -14 l10 14 l10 -10 l4 18z" fill="#ffd23f" stroke="#1b1b2f" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="41" cy="42" r="3.5" fill="#1b1b2f"/><circle cx="59" cy="42" r="3.5" fill="#1b1b2f"/>
+  <path d="M34 35 l10 2 M66 35 l-10 2" stroke="#1b1b2f" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="50" cy="60" rx="7" ry="5" fill="#7a1f2b" stroke="#1b1b2f" stroke-width="2.5"/>
+  <rect x="68" y="70" width="26" height="36" rx="3" fill="#fff6c9" stroke="#1b1b2f" stroke-width="3" transform="rotate(12 80 88)"/>
+  <path d="M72 80 h16 M72 86 h14 M72 92 h16 M72 98 h10" stroke="#a0662b" stroke-width="2" transform="rotate(12 80 88)"/>
+</symbol>
+<symbol id="mascot-clucky" viewBox="0 0 100 120">
+  <path d="M30 112 l-4 6 M70 112 l4 6" stroke="#ffb020" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="50" cy="80" rx="34" ry="32" fill="#fff" stroke="#1b1b2f" stroke-width="3.5"/>
+  <path d="M74 70 q18 -4 16 14 q-8 -4 -16 2z" fill="#fff" stroke="#1b1b2f" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="50" cy="40" r="22" fill="#fff" stroke="#1b1b2f" stroke-width="3.5"/>
+  <path d="M40 20 q2 -14 10 -8 q6 -10 10 0 q8 -2 6 10" fill="#ff4d6d" stroke="#1b1b2f" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="42" cy="38" rx="4" ry="6" fill="#1b1b2f"/><ellipse cx="58" cy="38" rx="4" ry="6" fill="#1b1b2f"/>
+  <circle cx="43" cy="36" r="1.5" fill="#fff"/><circle cx="59" cy="36" r="1.5" fill="#fff"/>
+  <path d="M44 48 l6 10 l6 -10z" fill="#ffb020" stroke="#1b1b2f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M48 58 q2 8 -2 10" fill="none" stroke="#ff4d6d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="30" cy="46" r="5" fill="#ffb3c6"/><circle cx="70" cy="46" r="5" fill="#ffb3c6"/>
+</symbol>
+<symbol id="mascot-tally" viewBox="0 0 100 120">
+  <rect x="18" y="16" width="64" height="92" rx="10" fill="#21a366" stroke="#1b1b2f" stroke-width="3.5"/>
+  <rect x="26" y="24" width="48" height="24" rx="4" fill="#cfe9d9" stroke="#1b1b2f" stroke-width="3"/>
+  <circle cx="40" cy="34" r="4" fill="#1b1b2f"/><circle cx="60" cy="34" r="4" fill="#1b1b2f"/>
+  <path d="M42 42 q8 6 16 0" fill="none" stroke="#1b1b2f" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#fff" stroke="#1b1b2f" stroke-width="2.5"><rect x="26" y="56" width="12" height="10" rx="2"/><rect x="44" y="56" width="12" height="10" rx="2"/><rect x="62" y="56" width="12" height="10" rx="2"/><rect x="26" y="72" width="12" height="10" rx="2"/><rect x="44" y="72" width="12" height="10" rx="2"/><rect x="26" y="88" width="12" height="10" rx="2"/><rect x="44" y="88" width="12" height="10" rx="2"/></g>
+  <rect x="62" y="72" width="12" height="26" rx="2" fill="#ffe14d" stroke="#1b1b2f" stroke-width="2.5"/>
+  <path d="M8 60 q-6 -14 10 -16 M92 60 q6 -14 -10 -16" fill="none" stroke="#1b1b2f" stroke-width="4" stroke-linecap="round"/>
+</symbol>
+<symbol id="mascot-plumette" viewBox="0 0 100 120">
+  <ellipse cx="50" cy="88" rx="32" ry="28" fill="#fff6c9" stroke="#1b1b2f" stroke-width="3.5"/>
+  <path d="M30 90 q20 18 40 0" fill="none" stroke="#ff7ab6" stroke-width="6"/>
+  <circle cx="50" cy="44" r="24" fill="#fff6c9" stroke="#1b1b2f" stroke-width="3.5"/>
+  <path d="M24 30 q26 -30 52 0 q-26 -8 -52 0z" fill="#7a3fb0" stroke="#1b1b2f" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="62" cy="12" r="5" fill="#7a3fb0" stroke="#1b1b2f" stroke-width="2.5"/>
+  <path d="M36 40 q4 -6 8 0 M56 40 q4 -6 8 0" fill="none" stroke="#1b1b2f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M34 38 l-4 -3 M66 38 l4 -3" stroke="#1b1b2f" stroke-width="2"/>
+  <path d="M36 52 q14 14 28 0 q-14 4 -28 0z" fill="#ffb020" stroke="#1b1b2f" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="34" cy="50" r="4" fill="#ffb3c6"/><circle cx="66" cy="50" r="4" fill="#ffb3c6"/>
+  <path d="M80 70 l12 -20" stroke="#1b1b2f" stroke-width="3"/><rect x="86" y="38" width="12" height="14" rx="2" fill="#ff7ab6" stroke="#1b1b2f" stroke-width="2.5"/>
+</symbol>
+<symbol id="mascot-gemmy" viewBox="0 0 100 120">
+  <path d="M22 50 h56 l16 18 l-44 46 l-44 -46z" fill="#ff4fc1" stroke="#1b1b2f" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M6 68 h88" stroke="#1b1b2f" stroke-width="2.5"/>
+  <rect x="34" y="14" width="32" height="30" rx="3" fill="#1b1b2f"/><rect x="26" y="40" width="48" height="8" rx="3" fill="#1b1b2f"/>
+  <rect x="34" y="34" width="32" height="5" fill="#ffe14d"/>
+  <circle cx="40" cy="76" r="6" fill="#fff" stroke="#1b1b2f" stroke-width="2.5"/><circle cx="60" cy="76" r="6" fill="#fff" stroke="#1b1b2f" stroke-width="2.5"/>
+  <circle cx="41" cy="77" r="3" fill="#1b1b2f"/><circle cx="61" cy="77" r="3" fill="#1b1b2f"/>
+  <path d="M34 88 q16 14 32 0z" fill="#fff" stroke="#1b1b2f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M38 89 v6 M44 90 v8 M50 91 v8 M56 90 v8 M62 89 v6" stroke="#1b1b2f" stroke-width="1.5"/>
+  <path d="M14 30 l3 -8 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3z M82 22 l2 -5 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2z" fill="#ffe14d"/>
+</symbol>
+<symbol id="mascot-pinny" viewBox="0 0 100 120">
+  <path d="M10 70 h62" stroke="#1b1b2f" stroke-width="14" stroke-linecap="round"/>
+  <path d="M10 70 h62" stroke="#ffd23f" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="82" cy="70" r="14" fill="none" stroke="#1b1b2f" stroke-width="12"/>
+  <circle cx="82" cy="70" r="14" fill="none" stroke="#ffd23f" stroke-width="6"/>
+  <circle cx="30" cy="62" r="3.5" fill="#1b1b2f"/><circle cx="44" cy="62" r="3.5" fill="#1b1b2f"/>
+  <path d="M30 72 q7 6 14 0" fill="none" stroke="#1b1b2f" stroke-width="2.5" stroke-linecap="round"/>
+</symbol>

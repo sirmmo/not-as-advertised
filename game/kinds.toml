@@ -1,0 +1,40 @@
+# The ad kinds: what each fake ad looks like. `mechanic` is the engine's (grid, doors, merge,
+# quiz); the rest is how the ad dresses it: its colours, its stamp, and the texts kind.<id>.name,
+# .headline (the screaming line at the top) and .goal (what the player must do). `palette` names
+# the grid's colours (background and walls) for grid kinds.
+
+[[kind]]
+id = "pins"
+mechanic = "grid"
+palette = { sky = "#2a1f4a", wall = "#7d6b9c", wall_dark = "#4a3d66", accent = "#ffd23f" }
+stamp = "pull"
+
+[[kind]]
+id = "flood"
+mechanic = "grid"
+palette = { sky = "#123a52", wall = "#8a7a5c", wall_dark = "#5a4c36", accent = "#4fd1ff" }
+stamp = "save"
+
+[[kind]]
+id = "draw"
+mechanic = "grid"
+palette = { sky = "#1d3b2a", wall = "#6c8a6a", wall_dark = "#3e5a3c", accent = "#ff7ab6" }
+stamp = "draw"
+
+[[kind]]
+id = "doors"
+mechanic = "doors"
+palette = { sky = "#3a1630", wall = "#a05a7a", wall_dark = "#5e2a46", accent = "#ffe066" }
+stamp = "choose"
+
+[[kind]]
+id = "merge"
+mechanic = "merge"
+palette = { sky = "#14334a", wall = "#3f7aa0", wall_dark = "#1f4a66", accent = "#9dff6a" }
+stamp = "merge"
+
+[[kind]]
+id = "quiz"
+mechanic = "quiz"
+palette = { sky = "#3c2a10", wall = "#c08a2a", wall_dark = "#7a5410", accent = "#ff4d6d" }
+stamp = "iq"

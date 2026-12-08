@@ -1,0 +1,58 @@
+# "Merge to survive" levels (mechanic "merge"). The items and recipes are in game/items.toml. A
+# level: the board, the item to make, the moves before the threat arrives, and a solution as item
+# pairs; the tests check the solution wins, the solver agrees, and some first merges lose.
+
+[[level]]
+id = "merge-1"
+kind = "merge"
+mechanic = "merge"
+threat = "flood"
+board = ["stick", "stone", "stick", "stick", "stick"]
+target = "raft"
+moves = 3
+solution = [["stick", "stick"], ["stick", "stick"], ["plank", "plank"]]
+fail = [["stone", "stick"]]
+
+[[level]]
+id = "merge-2"
+kind = "merge"
+mechanic = "merge"
+threat = "pit"
+board = ["vine", "leaf", "stick", "vine", "stone", "stick"]
+target = "ladder"
+moves = 3
+solution = [["vine", "vine"], ["stick", "stick"], ["rope", "plank"]]
+fail = [["leaf", "stick"]]
+
+[[level]]
+id = "merge-3"
+kind = "merge"
+mechanic = "merge"
+threat = "beast"
+board = ["stone", "stick", "leaf", "stone", "vine"]
+target = "torch"
+moves = 2
+solution = [["stone", "stone"], ["flint", "stick"]]
+fail = [["stone", "stick"]]
+
+[[level]]
+id = "merge-4"
+kind = "merge"
+mechanic = "merge"
+threat = "flood"
+board = ["stick", "leaf", "stick", "stone", "stick", "leaf", "vine", "stick"]
+target = "boat"
+moves = 5
+solution = [["stick", "stick"], ["stick", "stick"], ["plank", "plank"], ["leaf", "leaf"], ["sail", "raft"]]
+fail = [["leaf", "stick"]]
+
+[[level]]
+id = "merge-5"
+kind = "merge"
+mechanic = "merge"
+threat = "cliff"
+board = ["feather", "vine", "stick", "feather", "stone", "vine", "stick", "leaf"]
+target = "glider"
+moves = 3
+solution = [["feather", "feather"], ["stick", "stick"], ["wing", "plank"]]
+fail = [["vine", "vine"]]

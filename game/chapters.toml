@@ -1,0 +1,42 @@
+# The chapters, in order. Each: the ad levels (played as an ad, then for real), the fake app the
+# ad was for, and its phases: ad (the hero fails on purpose, then walks out of the loop), levels
+# (the player plays them), install (INSTALL NOW), store (the store page), download, app (the
+# "real game" and its dark patterns), and for the finale reveal (the promised app is another ad),
+# build (the hero makes the honest game) and credits. Texts: chapter.<id>.title and .intro.
+
+[[chapter]]
+id = "ch1"
+app = "throneheim"
+levels = ["pins-1", "pins-2", "doors-1", "pins-3", "quiz-1"]
+phases = ["ad", "levels", "install", "store", "download", "app"]
+
+[[chapter]]
+id = "ch2"
+app = "cluckberry"
+levels = ["flood-1", "merge-1", "pins-4", "flood-2", "doors-2"]
+phases = ["ad", "levels", "install", "store", "download", "app"]
+
+[[chapter]]
+id = "ch3"
+app = "sumfun"
+levels = ["draw-1", "quiz-2", "pins-5", "draw-2", "merge-2"]
+phases = ["ad", "levels", "install", "store", "download", "app"]
+
+[[chapter]]
+id = "ch4"
+app = "plumette"
+levels = ["flood-3", "doors-3", "draw-3", "merge-3", "pins-6"]
+phases = ["ad", "levels", "install", "store", "download", "app"]
+
+[[chapter]]
+id = "ch5"
+app = "sparklo"
+levels = ["quiz-3", "flood-4", "draw-4", "doors-4", "merge-4"]
+phases = ["ad", "levels", "install", "store", "download", "app"]
+
+[[chapter]]
+id = "finale"
+app = "exactly"
+levels = ["pins-7", "flood-5", "draw-5", "doors-5", "merge-5", "quiz-4", "pins-8"]
+phases = ["ad", "levels", "install", "store", "download", "reveal", "build", "credits"]
+finale = true

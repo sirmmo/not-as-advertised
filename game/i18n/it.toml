@@ -1,0 +1,1009 @@
+# Non come in pubblicità, in italiano. Le chiavi sono quelle di en.toml (FORMAT.md, "Testi").
+# Gli array sono varianti: il gioco ne sceglie una ogni volta.
+
+[ui]
+title_1 = "NON COME IN"
+title_2 = "PUBBLICITÀ"
+tagline = "Ha fallito apposta per anni. Ora vuole il gioco che gli avevano promesso."
+promise = "Niente pubblicità. Niente acquisti. Niente tracciamento. L'unico gioco che è esattamente quello che promette."
+play = "Gioca"
+continue = "Continua"
+chapters = "Capitoli"
+honest = "Modalità onesta"
+play_honest = "Gioca la modalità onesta"
+bestiary = "Bestiario dei dark pattern"
+settings = "Impostazioni"
+achievements = "Traguardi"
+lang = "English"
+credits = "Riconoscimenti"
+back = "Indietro"
+next = "Avanti ▸"
+start = "Comincia"
+close = "Chiudi"
+read = "Leggi"
+chapter_n = "Capitolo {n}"
+he_walked_out = "Se n'è andato."
+next_ad = "Prossima pubblicità"
+fake_level = "LIVELLO {n}"
+skip_in = "Salta tra {n}"
+skip_fake = "Salta ▸ (non salta)"
+install_now = "INSTALLA ORA"
+fail = "FAIL!"
+level_n = "Livello dell'annuncio {n} di {of}"
+retry = "Riprova"
+show_solution = "Mostrami la soluzione"
+streak = "Serie {n} · record {best}"
+win_stamps = ["WOW!", "GENIO!", "INCREDIBILE!", "1%!", "CERVELLONE!"]
+endcard_line = "Hai battuto il livello! Centinaia di altri nel gioco completo!*"
+tap_here = "Tocca {what}! Toccalo! TOCCALO!"
+not_enough = "Non hai abbastanza {what}."
+close_ad = "Chiudi la pubblicità"
+new_entry = "Bestiario: {name}"
+go_draw = "VIA!"
+go_flood = "APRI LA DIGA!"
+undo = "Annulla"
+pull_pin = "Tira il perno {n}"
+place_block = "Metti un blocco nel punto {n}"
+draw_keys = "Area di disegno: le frecce muovono la penna, Spazio la alza o la abbassa, Invio fa partire, Backspace annulla."
+ink_left = "Inchiostro {n}/{max}"
+blocks_left = "Blocchi rimasti: {n}"
+gold_goal = "Oro raggiungibile {p}% (serve {need}%)"
+monster_alive = "Mostro: affamato"
+monster_gone = "Mostro: sparito"
+round = "Turno {n} di {of}"
+door = "Porta {n}"
+make = "Da fare: {item}"
+empty = "vuoto"
+merge_how = "Tocca un oggetto, poi un altro, per unirli (o trascina l'uno sull'altro)."
+question = "Domanda {n} di {of}"
+close_x = "Chiudi"
+alt_close = "Chiudi (quella vera)"
+ad_again = "Pubblicità guardate per continuare: {n}. Continui?"
+asked_times = "Te l'ha chiesto {n} volte, finora."
+total = "Totale"
+show_me = "Fammi vedere come uscirne"
+
+[kind.pins]
+name = "Tira il perno"
+headline = "SOLO L'1% LO RISOLVE!"
+goal = "Tira i perni nell'ordine giusto: prendi l'oro, salvagli la pelle."
+
+[kind.flood]
+name = "Salva il re"
+headline = "SALVA IL RE! IL 99% FALLISCE!"
+goal = "Metti i blocchi, poi apri la diga. Il re deve restare asciutto."
+
+[kind.draw]
+name = "Disegna per salvarlo"
+headline = "DISEGNA PER SALVARLO! FACILE? NO!"
+goal = "Disegna una linea per proteggerlo, poi premi VIA. L'inchiostro finisce."
+
+[kind.doors]
+name = "Scegli la porta"
+headline = "QUALE PORTA?? SOLO QI 200!"
+goal = "Una porta sola è sicura. Leggi i cartelli e la regola."
+
+[kind.merge]
+name = "Unisci per sopravvivere"
+headline = "UNISCI PER SOPRAVVIVERE!!!"
+goal = "Unisci due oggetti in uno, prima che sia troppo tardi."
+
+[kind.quiz]
+name = "Quiz per geni"
+headline = "SEI UN GENIO? 1 SU 1000!"
+goal = "Scegli la risposta giusta. Ignora i numeri del QI."
+
+[doors]
+rule_title = "Regola:"
+
+[doors.sign]
+here = "L'uscita è dietro QUESTA porta."
+not_here = "L'uscita NON è dietro questa porta."
+at = "L'uscita è dietro la porta {k}."
+not_at = "L'uscita non è dietro la porta {k}."
+true_sign = "Il cartello della porta {k} dice il vero."
+false_sign = "Il cartello della porta {k} mente."
+left = "L'uscita è a SINISTRA di questa porta."
+right = "L'uscita è a DESTRA di questa porta."
+one_of = "L'uscita è dietro una di queste: {list}."
+
+[doors.rule]
+all_true = "Tutti i cartelli dicono il vero."
+one_true = "UN SOLO cartello dice il vero."
+two_true = "Esattamente DUE cartelli dicono il vero."
+all_false = "Tutti i cartelli mentono."
+safe_true = "Dice il vero solo il cartello dell'uscita."
+safe_false = "Mente solo il cartello dell'uscita."
+
+[merge.threat]
+flood = "L'acqua sale tra {n} mosse!"
+pit = "La buca si chiude tra {n} mosse!"
+beast = "La bestia si sveglia tra {n} mosse!"
+cliff = "La scogliera crolla tra {n} mosse!"
+
+[item]
+stick = "Bastone"
+stone = "Sasso"
+leaf = "Foglia"
+vine = "Liana"
+feather = "Piuma"
+plank = "Asse"
+raft = "Zattera"
+rope = "Corda"
+ladder = "Scala"
+axe = "Ascia"
+flint = "Selce"
+torch = "Torcia"
+sail = "Vela"
+boat = "Barca"
+umbrella = "Ombrello"
+wing = "Ala"
+glider = "Aliante"
+coconut = "Cocco"
+seawater = "Acqua di mare"
+anvil = "Incudine"
+gem = "Gemma"
+coin = "Moneta"
+phone = "Telefono"
+crown = "Corona"
+
+[quiz.thirst]
+q = "Naufrago su un'isola, e ha tanta sete. Cosa beve?"
+a1 = "Acqua di mare, tanta"
+a2 = "Acqua di cocco"
+a3 = "Una gemma luccicante (sembra rinfrescante)"
+why = "L'acqua di mare ha più sale di quanto i reni riescano a smaltire: la sete peggiora. Il cocco è la bottiglia dell'isola."
+
+[quiz.kilo]
+q = "Pesa di più un chilo di piume o un chilo di sassi?"
+a1 = "Le piume (sono di più)"
+a2 = "I sassi (ovvio)"
+a3 = "Pesano uguale"
+why = "Un chilo è un chilo. I sassi lo dicono solo in meno spazio."
+
+[quiz.old_lava]
+q = "Tre porte. Dietro una, un drago sveglio da 300 anni. Dietro un'altra, lava versata nel 1650. Dietro la terza, un'oca. Qual è la più sicura?"
+a1 = "Il drago (sarà stanco)"
+a2 = "La lava del 1650"
+a3 = "L'oca"
+why = "La lava versata nel 1650 è roccia fredda da secoli. Un drago sveglio da 300 anni è sveglissimo. Un'oca è un'oca."
+
+[quiz.real_x]
+q = "Un pop-up ha tre vie d'uscita. Quale lo chiude davvero?"
+a1 = "La X grande nell'angolo"
+a2 = "Il pulsante verde CONTINUA"
+a3 = "La x grigia minuscola che si vede appena"
+why = "In queste app la X grande e il pulsante colorato spesso portano allo store. La chiusura vera è quella resa difficile da trovare."
+
+[quiz.one_percent]
+q = "La pubblicità dice SOLO L'1% LO RISOLVE. Quante persone sanno risolverlo davvero?"
+a1 = "L'1%, come dice"
+a2 = "Quasi tutti: il numero è inventato"
+a3 = "Solo i geni, come me"
+why = "Nessuno le ha contate. La frase serve a farti venir voglia di smentirla, installando."
+
+[quiz.energy]
+q = "Il gioco dice: energia finita! Torna tra 4 ore o paga 30 gemme. Che fai?"
+a1 = "Compro le gemme"
+a2 = "Guardo sei pubblicità"
+a3 = "Posa il telefono ed esci"
+why = "Il timer è il prodotto. L'attesa è pensata per essere abbastanza fastidiosa da far sembrare il pagamento un sollievo."
+
+[quiz.rain]
+q = "Arriva un temporale e lui è all'aperto. Cosa unisci per lui?"
+a1 = "Un'incudine (per tenerlo a terra)"
+a2 = "Un ombrello: foglia e bastone"
+a3 = "Una vela (per volare via)"
+why = "Foglia e bastone fanno un ombrello. Un'incudine nel temporale è sempre un'incudine, solo più bagnata."
+
+[quiz.tower]
+q = "Il re è in cima a una torre e l'acqua sale. Cosa deve fare?"
+a1 = "Tirare il perno sotto i piedi"
+a2 = "Restare su e aspettare che l'acqua defluisca"
+a3 = "Scendere a nuoto a controllare"
+why = "L'acqua sale dal basso. In cima si sta asciutti. Tirare il perno sotto di sé è quello che fanno sempre le pubblicità."
+
+[quiz.asterisk]
+q = "L'offerta dice GRATIS*. Di solito cosa vuol dire l'asterisco?"
+a1 = "Niente, è decorazione"
+a2 = "Altre cose gratis"
+a3 = "Le condizioni: un prezzo, una prova che si rinnova, una fregatura"
+why = "L'affare vero sta nell'asterisco. Leggi le clausole prima di toccare."
+
+[quiz.pin_order]
+q = "La lava è sotto l'oro, l'acqua è di lato. Quale perno per primo?"
+a1 = "L'oro, svelto"
+a2 = "L'acqua: trasforma la lava in pietra"
+a3 = "La lava, per togliersela di torno"
+why = "Acqua sulla lava fa pietra. Poi l'oro può cadere tranquillo. L'oro sulla lava si scioglie."
+
+[quiz.tuesday]
+q = "Un'app ha 4,9 stelle da due milioni di recensioni, tutte 'Bellissimo gioco!!!', tutte scritte lo stesso martedì. Ti fidi?"
+a1 = "Sì, due milioni di persone non sbagliano"
+a2 = "Sì, ma solo di martedì"
+a3 = "No: ordina per più recenti e leggi quelle precise"
+why = "Tante recensioni da cinque stelle vaghe e ravvicinate sono un segnale classico. Quelle recenti e precise dicono di più."
+
+[quiz.which_game]
+q = "Quale gioco è esattamente quello che pubblicizza?"
+a1 = "Quello della pubblicità"
+a2 = "Quello delle schermate dello store"
+a3 = "Questo: quello che vedi è quello che giochi"
+why = "Niente pubblicità, niente acquisti, niente tracciamento. I rompicapo che vedi sono quelli che giochi."
+
+[hero]
+ad_fail = ["Ogni. Singola. Volta.", "Sedicimila riprese. Stesso perno. Stessa lava.", "Mi pagano per fallire. Non mi pagano molto."]
+breakout = ["Sai che c'è? Basta. Esco da questa pubblicità.", "Questa pubblicità ha una porta sul retro. La guardo da anni."]
+your_turn = ["Tocca a te. Fai meglio di me. Non dovrebbe essere difficile: è tutta la pubblicità.", "Dai, risolvilo tu. Tutti pensano di saperlo fare."]
+win = ["Visto? È un bel rompicapo. Perché non lo fanno mai uscire?", "Ecco il gioco in cui vorrei vivere.", "Ben fatto. L'1% sei tu."]
+lose_burnt = ["Scotta. Scotta scotta scotta.", "Mi tornano in mente cose. Riprovi?"]
+lose_wet = ["La corona è di cartone. L'acqua non le piace.", "Re inzuppato. Di nuovo?"]
+lose_caught = ["Lui aveva fame e io ero lì.", "Magari prima il mostro?"]
+lose_nogold = ["L'oro si è sciolto. Peggio della lava, sinceramente.", "Oro e lava non vanno d'accordo. Chiedi a me."]
+lose_buried = ["Sto bene. Sono sotto un sacco di sabbia, ma bene.", "Macerie. Un classico."]
+lose_door = ["Porta sbagliata. L'oca ti saluta.", "Rileggi la regola. Ad alta voce. Piano."]
+lose_merge = ["Mosse finite. È il momento in cui io ci cado dentro, nella pubblicità.", "Unione sbagliata. Ogni oggetto conta."]
+lose_quiz = ["I numeri del QI mentivano. Ovvio.", "Quella è una trappola. Riprova."]
+lose_stuck = ["Non c'è più niente da tirare. Riprovi?", "Bloccato. A me capita per lavoro."]
+monster_gone = ["Ciao, Grumbo.", "Mostro: sistemato."]
+install = ["Va bene. Vediamo quello vero.", "Il gioco completo. Con centinaia di livelli così. Di sicuro."]
+store = ["4,9 stelle. Dodici milioni di recensioni. Mmh.", "Guarda quelle schermate. Quello sono io."]
+download = ["Novantanove per cento. Il famoso novantanove per cento.", "Mentre scarica: quelle recensioni dicevano tutte la stessa cosa, no?"]
+opened = ["...questo è {app}? Dove sono i perni?", "Un momento. Questo non è il gioco della pubblicità."]
+unchecked = ["Ben visto. Nessuno ha chiesto un Turbo Booster.", "Tolta la spunta. Guarda te, che leggi le cose."]
+honest_reviews = ["Eccole. Le recensioni vere.", "'Dove sono i perni.' Grazie, sconosciuto."]
+escaped = ["Visto il trucco.", "Oggi no.", "Bene. Si fa così."]
+exit = ["Ecco l'uscita. Me ne vado.", "Porta. Trovata. Ciao!"]
+ad_again = ["Una pubblicità. Dentro l'app. Che ho installato da una pubblicità.", "Siamo di nuovo in una pubblicità. Conosco il posto."]
+reveal_1 = ["Aspetta. Questa è... una pubblicità dell'app che ho appena installato?", "Si è aperta su una pubblicità. Di se stessa."]
+reveal_2 = ["Sono pubblicità fino in fondo.", "Il rompicapo che mi avevano promesso esiste solo nelle pubblicità. Non è mai esistito da nessun'altra parte."]
+reveal_3 = ["Bene. Se nessuno lo fa, lo faccio io.", "D'accordo. Il gioco onesto me lo costruisco da solo."]
+build = ["Perni, acqua, lava, porte. Niente timer. Niente gemme. Costruiamolo.", "Scegli cosa ci va dentro. Scegli bene. Se no scelgo io."]
+
+[store]
+name = "AppMucchio"
+search = "Cerca app"
+tags = "Contiene pubblicità · Acquisti in-app"
+ratings = "{n} valutazioni"
+downloads = "Download"
+age = "Età"
+size = "Dimensioni"
+install = "Installa"
+addon = "Installa anche Turbo Booster VIP (consigliato)"
+screenshots = "Schermate"
+about = "Informazioni sul gioco"
+contains = "Contiene pubblicità. Offre acquisti in-app. Dati condivisi con 1.400 partner. Non tutte le immagini rappresentano il gioco reale*."
+reviews = "Valutazioni e recensioni"
+sort_helpful = "Ordina: più utili ▾"
+sort_recent = "Ordina: più recenti ▾"
+reviewer = "Giocatore{n}"
+reviewer_honest = "Una persona che l'ha installato · {n} giorno/i fa"
+
+[download]
+getting = "Download di {app}…"
+slow = "Quasi fatto… (il 99% è uno stile di vita)"
+open = "APRI"
+addon = "Sto installando anche: Turbo Booster VIP (hai lasciato la spunta)"
+
+[finale]
+its_an_ad = "INSTALLA PIN MASTER ORA!"
+build_title = "Non come in pubblicità"
+build_intro = "Costruisce il gioco che gli avevano promesso. Spunta cosa ci va dentro."
+build_go = "Costruiscilo"
+keep = "Quello resta. È tutto il senso."
+
+[finale.feat]
+pins = "Perni da tirare"
+water = "Acqua e lava (vince l'acqua)"
+lava = "Lava che diventa pietra"
+doors = "Porte con regole oneste"
+merge = "Unioni, con mosse giuste"
+quiz = "Un quiz senza QI finti"
+ads = "Pubblicità"
+gems = "Gemme"
+timers = "Aspetta 4 ore o paga"
+popups = "Pop-up"
+fake_x = "X finte"
+lootbox = "Forzieri misteriosi"
+
+[finale.refuse]
+ads = "No. Assolutamente no."
+gems = "Niente gemme. Neanche quelle luccicanti."
+timers = "Nessuno aspetta quattro ore per un muro."
+popups = "Niente pop-up. Ne ho visti abbastanza."
+fake_x = "Ogni X chiude. A questo serve una X."
+lootbox = "Niente forzieri misteriosi. Il mistero erano sempre le probabilità."
+
+[credits]
+made = "Un gioco di Marco Montanari. Pino, il mostro, le app finte, le loro mascotte e ogni livello sono stati inventati per questo gioco."
+no_ads = "Questo gioco non ha pubblicità, né acquisti, né tracciamento. Salva i tuoi progressi solo in questo browser."
+art = "Grafica: disegnata in SVG e su canvas, nel codice. Nessuna risorsa di giochi, studi o marchi reali."
+fonts = "Caratteri: Fredoka (The Fredoka Project Authors) e Bangers (The Bangers Project Authors), entrambi con licenza SIL Open Font License."
+sound = "Suoni e jingle della pubblicità: sintetizzati dal vivo con Web Audio."
+sources = "Il bestiario dei dark pattern cita deceptive.design di Harry Brignull, Mathur e colleghi (2019), la FTC statunitense (2022), le linee guida UE sulle pratiche commerciali sleali e il Digital Services Act, i principi chiave CPC sulle valute nei giochi (2025), Zagal, Björk e Lewis (2013), l'OCSE (2022), il Consiglio dei consumatori norvegese (2022), Dixon e colleghi (2010), Harrigan e colleghi (2014) e decisioni dell'Advertising Standards Authority britannica."
+fiction = "Ogni app, studio, store e recensione del gioco è inventato: una parodia di un genere di pubblicità, non di un gioco in particolare."
+code = "Codice: GPL-3.0-or-later. github.com/sirmmo/not-as-advertised"
+
+[honest]
+intro = "Tutti i rompicapo delle pubblicità, senza la pubblicità intorno. Scegline uno, o giocali tutti, mescolati, quanto vuoi."
+endless = "Senza fine: tutti, mescolati"
+endless_n = "Livello onesto {n}"
+
+[best]
+intro = "Trucchi incontrati: {n} su {of}. Per ognuno: cos'è, come riconoscerlo, e dove leggere di più."
+locked = "???"
+locked_hint = "Non ancora incontrato."
+also_called = "Nome: {name}"
+where = "Dove l'hai incontrato"
+spot = "Come riconoscerlo"
+more = "Di più"
+sources = "Fonti"
+cite_note = "Il gioco cita queste fonti e le riassume con parole sue; segui i link per gli originali."
+
+[best.misleading-ads]
+name = "La pubblicità che non è il gioco"
+short = "Una pubblicità mostra un gioco che, una volta installato, non trovi."
+spot = "Confronta la pubblicità con la descrizione dello store. Cerca 'non rappresentativo del gioco' scritto piccolo, e recensioni che chiedono dov'è finito il rompicapo."
+long = "L'Advertising Standards Authority britannica ha stabilito più volte che le pubblicità di giochi per telefono che mostrano mini-giochi che non sono il cuore del gioco sono ingannevoli. Nel 2020 ha accolto i reclami contro pubblicità con rompicapo 'tira il perno' per giochi che erano soprattutto ristrutturazione di case e match-3; decisioni successive (2022, 2024, 2026) sono andate nella stessa direzione. Le sue indicazioni dicono che una scritta come 'non tutte le immagini rappresentano il gioco reale' difficilmente rende non ingannevole una pubblicità. Nell'UE, le pratiche commerciali ingannevoli ricadono nella direttiva sulle pratiche commerciali sleali."
+met = "In ogni capitolo: il rompicapo della pubblicità, poi l'app che vendeva."
+
+[best.fake-social-proof]
+name = "Falsa riprova sociale"
+short = "Recensioni, valutazioni e messaggi 'qualcuno ha appena vinto!' che fanno sembrare un'app più amata di quanto sia."
+spot = "Tante recensioni da cinque stelle che non dicono niente di preciso, scritte a poca distanza. Ordina per più recenti. Diffida dei messaggi su sconosciuti che scorrono."
+long = "La tassonomia di Brignull descrive recensioni, testimonianze e messaggi di attività falsi che fanno sembrare un prodotto più popolare o credibile di quanto sia. Mathur e colleghi, analizzando circa 11.000 siti di commercio online, hanno contato i trucchi di riprova sociale tra i dark pattern trovati, comprese notifiche di attività e testimonianze di origine incerta."
+met = "Nelle pagine dello store, e nei messaggi 'ha appena vinto' delle app."
+
+[best.sneaking]
+name = "Aggiunta di nascosto"
+short = "Qualcosa in più scivola in quello che prendi: qui, un'app 'consigliata' già spuntata."
+spot = "Leggi ogni riga intorno al pulsante grande. Togli la spunta a quello che non hai scelto tu."
+long = "Brignull descrive questo trucco come il nascondere o ritardare informazioni che cambierebbero la tua decisione. Mathur e colleghi raggruppano sotto questa voce l'aggiunta al carrello di nascosto, i costi nascosti e gli abbonamenti nascosti."
+met = "Il Turbo Booster VIP già spuntato sotto ogni pulsante Installa."
+
+[best.preselection]
+name = "Preselezione"
+short = "Scelte fatte per te, a favore dell'azienda, prima che tu abbia scelto."
+spot = "Prima di toccare Continua, guarda tutti gli interruttori già accesi."
+long = "Un'impostazione predefinita è una decisione: quasi tutti la tengono. Brignull mette la preselezione tra i dark pattern quando la scelta predefinita serve all'azienda e non a te. Le linee guida della Commissione europea sulla direttiva sulle pratiche commerciali sleali trattano il design che orienta le scelte come un 'dark pattern' a cui la direttiva può applicarsi."
+met = "La schermata di benvenuto di Cluckberry Farm: offerte, partner e promemoria alle 6, tutti accesi."
+
+[best.disguised-ads]
+name = "Pubblicità travestite"
+short = "Un pulsante che sembra parte dell'app (Avanti, Continua, X) ma è una pubblicità."
+spot = "Pulsanti grandi e colorati che compaiono proprio quando vuoi andare avanti. Se portano a uno store, erano pubblicità."
+long = "Brignull definisce le pubblicità travestite come annunci fatti per sembrare contenuto o interfaccia, così da farti cliccare per sbaglio. Il rapporto 2022 dello staff della FTC statunitense riporta l'esempio di un pulsante 'livello successivo' in un gioco per bambini che diventava un pulsante 'compra'."
+met = "Il pacchetto di THRONEHEIM e il 'Continua' di Plumette Manor."
+
+[best.visual-interference]
+name = "Interferenza visiva"
+short = "L'opzione che non vogliono farti scegliere è difficile da vedere: piccola, grigia, in un angolo."
+spot = "Quando una scelta è enorme e colorata, cerca l'altra. Di solito c'è, piccola."
+long = "Brignull descrive l'interferenza visiva come il nascondere, oscurare o camuffare informazioni che ti aspetti di vedere. Il Digital Services Act dell'UE (articolo 25) vieta alle piattaforme online di progettare interfacce che ingannano o manipolano gli utenti, e permette alla Commissione di dare indicazioni, tra l'altro, sul dare più risalto ad alcune scelte rispetto ad altre."
+met = "La X vera: 14 pixel, grigia su bianco, nell'angolo in basso."
+
+[best.confirmshaming]
+name = "Confirmshaming (la vergogna)"
+short = "L'opzione per dire no è scritta per farti sentire in colpa."
+spot = "Se dire no suona come una confessione ('Sì, lascia morire i miei raccolti'), è questo. Il senso di colpa è il design."
+long = "Brignull definisce il confirmshaming come manipolare emotivamente le persone perché facciano qualcosa che altrimenti non farebbero. Mathur e colleghi lo elencano tra i depistaggi ('misdirection'). Un intero blog raccoglie esempi reali."
+met = "Cluckberry Farm ('I tuoi raccolti moriranno'), Plumette Manor e =SUM(FUN)."
+
+[best.fake-urgency]
+name = "Falsa urgenza"
+short = "Un conto alla rovescia che ti spinge a decidere subito, e quando arriva a zero ricomincia."
+spot = "Aspetta. Se a zero l'offerta c'è ancora, o il timer riparte, non era mai urgente."
+long = "Brignull descrive la falsa urgenza come un limite di tempo falso. Mathur e colleghi hanno considerato ingannevole un conto alla rovescia che ripartiva dopo lo zero o la cui offerta restava valida: ne hanno trovati 157 su 140 siti, su 393 timer in tutto. Anche il rapporto FTC del 2022 parla di falsa urgenza."
+met = "L'OFFERTA IMPERDIBILE di THRONEHEIM, che si perde benissimo."
+
+[best.fake-scarcity]
+name = "Falsa scarsità"
+short = "'Ne restano solo 2!' per qualcosa di digitale che non può finire."
+spot = "Gli oggetti digitali non scarseggiano. Se il contatore non si muove mai, è decorazione."
+long = "Brignull definisce la falsa scarsità come un falso segnale di disponibilità limitata o di popolarità. Mathur e colleghi hanno trovato messaggi di scorte basse e di grande richiesta tra i trucchi di scarsità dei siti di commercio."
+met = "Le tende di Plumette Manor e i tre posti VIP di =SUM(FUN)."
+
+[best.hard-to-cancel]
+name = "Difficile da disdire (la trappola per scarafaggi)"
+short = "Facile entrare, difficilissimo uscire: l'uscita è sepolta nei menu."
+spot = "Se per andartene servono cinque volte i tocchi che sono serviti per entrare, ci sei dentro. Guarda in Account, Altro, Avanzate."
+long = "Brignull lo chiama 'hard to cancel', un tempo 'roach motel'. L'articolo 25 del Digital Services Act dell'UE permette alla Commissione di dare indicazioni contro il rendere più difficile chiudere un servizio che iscriversi. Anche il rapporto FTC del 2022 tratta i trucchi che rendono difficile disdire."
+met = "Le Impostazioni di THRONEHEIM e il menu dell'account di Sparklo."
+
+[best.currency-confusion]
+name = "Confusione di valuta"
+short = "Prezzi in gemme, monete e pietre lunari, così perdi di vista i soldi veri."
+spot = "Converti in soldi veri, e ricorda i pacchetti: raramente puoi comprare esattamente quello che ti serve."
+long = "Brignull descrive la confusione di valuta come il trasformare denaro in una valuta virtuale che nasconde il costo vero. Il rapporto FTC elenca la 'valuta intermedia' e ricorda casi di acquisti in-app fatti da bambini con valute inventate. I principi chiave UE del 2025 sulle valute nei giochi chiedono prezzi anche in denaro reale e di non obbligare a comprare valuta che non serve, come con pacchetti che non corrispondono mai ai prezzi degli oggetti; le linee guida della Commissione sulla direttiva dicono lo stesso sul mostrare i prezzi in denaro reale."
+met = "L'accelerazione da 340 gemme di THRONEHEIM, il Giro d'Oro di Sparklo."
+
+[best.pay-to-skip]
+name = "Paga per saltare"
+short = "Il gioco ti fa aspettare, poi ti vende la fine dell'attesa."
+spot = "Un muro che richiede tre giorni, e un pulsante che lo rende istantaneo con le gemme."
+long = "Zagal, Björk e Lewis nel 2013 hanno chiamato 'pay to skip' uno dei dark pattern economici del game design. Le linee guida UE e i principi chiave sulle valute nei giochi chiedono prezzi chiari in denaro reale per questi acquisti."
+met = "Il miglioramento della Rocca di THRONEHEIM: 3 giorni, 14 ore, 22 minuti."
+
+[best.playing-by-appointment]
+name = "Gioco su appuntamento"
+short = "Energia, timer e 'torna tra 4 ore': è il gioco a decidere quando giochi."
+spot = "Se il gioco ti ferma e ti dice quando tornare, il timer lavora per l'app, non per te."
+long = "Zagal, Björk e Lewis hanno descritto il 'gioco su appuntamento' e il 'grinding' come dark pattern temporali: design che fanno giocare quando vuole il gioco, o più a lungo di quanto si vorrebbe. Anche l'elenco del rapporto FTC comprende il grinding."
+met = "I cinque punti energia di Cluckberry Farm."
+
+[best.forced-action]
+name = "Azione forzata"
+short = "Per fare quello che vuoi devi prima fare altro: guardare una pubblicità, condividere, iscriverti."
+spot = "'Guarda una pubblicità per continuare' è un pedaggio. Cerca l'altra strada: spesso c'è."
+long = "Brignull definisce l'azione forzata come l'obbligarti a fare qualcosa che non vuoi per avere qualcosa che vuoi. Il documento OCSE del 2022 sui dark commercial pattern esamina come questi design orientano o costringono le persone."
+met = "La pubblicità per l'energia di Cluckberry e il 'raddoppia i guadagni' di =SUM(FUN). Tutte e due portavano a un'altra pubblicità."
+
+[best.nagging]
+name = "Assillo"
+short = "La stessa richiesta, ancora e ancora, finché non cedi."
+spot = "Se 'Non ora' la fa tornare, cerca 'Non chiedere più': di solito minuscolo, di solito c'è."
+long = "Brignull definisce l'assillo come interruzioni ripetute che ti chiedono di fare qualcosa che non è nel tuo interesse. Il Digital Services Act dell'UE indica, tra le pratiche su cui la Commissione può dare indicazioni, il chiedere più volte una scelta già fatta, specie con i pop-up; le linee guida sulla direttiva parlano di insistenza assillante nei giochi."
+met = "'Dacci 5 stelle!', chiesto e richiesto."
+
+[best.trick-wording]
+name = "Parole trappola"
+short = "Doppie negazioni e caselle confuse, così accetti il contrario di quello che intendevi."
+spot = "Leggi ogni casella due volte. Riscrivila in testa come 'spuntata vuol dire...'."
+long = "Brignull descrive le parole trappola come un linguaggio confuso o fuorviante che ti porta a un'azione. Le linee guida della Commissione europea sulle pratiche commerciali sleali portano domande trabocchetto e doppie negazioni come esempi di design manipolativo."
+met = "I termini di =SUM(FUN) e la sua finestra 'Annullare l'uscita?'."
+
+[best.hidden-costs]
+name = "Costi nascosti (prezzo a goccia)"
+short = "Un prezzo basso all'inizio; i costi compaiono uno per uno alla fine."
+spot = "Guarda il totale, non il primo numero. Se continuano a comparire righe nuove, fermati."
+long = "Brignull descrive i costi nascosti come spese inattese al momento di pagare. Il rapporto FTC considera il 'drip pricing', pubblicizzare solo una parte del prezzo e rivelare tardi le spese obbligatorie, una variante dei costi nascosti, e cita uno studio in cui chi vedeva le spese solo alla fine spendeva circa il 20% in più. Anche le linee guida UE sulle pratiche di prezzo trattano il prezzo a goccia."
+met = "Il pacchetto iniziale da 0,99 € di Plumette Manor, che non era da 0,99 €."
+
+[best.hidden-subscription]
+name = "Abbonamento nascosto"
+short = "Una 'prova gratuita' che diventa un pagamento settimanale se non disdici."
+spot = "Trova le clausole: cosa succede quando finisce la prova, e quanto costa."
+long = "Brignull descrive gli abbonamenti nascosti come l'iscriverti a pagamenti ricorrenti senza dirlo chiaramente. Il rapporto FTC del 2022 tratta le iscrizioni che nascondono addebiti ricorrenti."
+met = "VIP di =SUM(FUN): 3 giorni gratis, poi ogni settimana per sempre."
+
+[best.loot-boxes]
+name = "Forzieri misteriosi (loot box)"
+short = "Paghi per un premio a caso senza sapere prima le probabilità."
+spot = "Cerca le probabilità. Se devi cercarle a lungo, è proprio quello il punto."
+long = "Il rapporto 2022 del Consiglio dei consumatori norvegese 'Insert Coin' descrive come loot box e strati di valute virtuali possano nascondere quanto i giocatori spendono davvero, e chiede di vietare il design ingannevole nei giochi. Le linee guida della Commissione europea dicono che i contenuti casuali a pagamento devono avere informazioni chiare sulle probabilità."
+met = "Il Forziere Misterioso di Sparklo: leggendario 0,08%."
+
+[best.losses-disguised-as-wins]
+name = "Perdite travestite da vincite"
+short = "Punti 50, ne tornano 20, e la macchina festeggia una VINCITA."
+spot = "Confronta quello che è uscito con quello che è entrato. Luci e musica non contano."
+long = "Dixon e colleghi (2010) hanno studiato le slot machine a più linee, dove una 'vincita' più piccola della puntata viene accolta con le luci e i suoni di una vincita vera, e hanno trovato che i giocatori reagivano a queste quasi come a vincite vere. Harrigan e colleghi (2014) hanno studiato come il numero di linee giocate cambi quanto spesso succedono."
+met = "La MEGA VINCITA di 20 gemme di Sparklo, su una puntata di 50."
+
+[source]
+asa-2020-pins = "Decisione ASA, 30 settembre 2020: pubblicità con rompicapo 'tira il perno' per giochi che erano soprattutto ristrutturazione e match-3 (reclamo accolto)"
+asa-2022-goblins = "Decisione ASA, 13 aprile 2022: una pubblicità con un gioco libero che nel gioco non c'è (reclamo accolto)"
+asa-2024-barrels = "Decisione ASA, 3 aprile 2024: una pubblicità con un rompicapo per un gioco che è soprattutto costruzione di città (reclamo accolto)"
+asa-2026-fail = "Decisione ASA, 4 novembre 2026: una pubblicità 'FAIL' con un rompicapo che nel gioco non c'è (reclamo accolto in parte)"
+
+[set]
+presets = "Preimpostazioni"
+group_story = "La storia"
+group_help = "Aiuti"
+group_screen = "Schermo"
+group_sound = "Suono"
+data = "I tuoi dati"
+reset = "Dimentica i miei progressi"
+reset_confirm = "Dimenticare tutti i progressi in questo browser?"
+preset_gentle = "Gentile"
+preset_gentle_d = "Pochi pop-up, timer senza fretta, suggerimenti, e un pulsante di chiusura vero e grande."
+preset_realistic = "Realistica"
+preset_realistic_d = "Tutti i trucchi del repertorio. L'esperienza completa."
+preset_honest = "Onesta"
+preset_honest_d = "Solo i rompicapo delle pubblicità: niente pubblicità intorno, niente store, niente app finte."
+preset_custom = "Personale"
+preset_custom_d = "Un tuo miscuglio."
+ad_chrome = "Le pubblicità"
+ad_chrome_d = "Rompicapo vestiti da pubblicità: il titolo urlato, il pulsante INSTALLA, l'eroe che fallisce apposta."
+fake_fail = "Prima fallisce l'eroe"
+fake_fail_d = "Nella pubblicità di ogni capitolo, l'eroe fallisce apposta prima di passarti la mano."
+store_pages = "Pagine dello store"
+store_pages_d = "INSTALLA ORA, la pagina dello store e il download."
+real_games = "Le app finte"
+real_games_d = "Il 'gioco vero' dopo ogni installazione, con i suoi dark pattern."
+all_popups = "Tutti i pop-up"
+all_popups_d = "Spento: i pop-up facoltativi stanno alla larga."
+commentary = "I commenti dell'eroe"
+commentary_d = "Le sue battute su vittorie, sconfitte e app."
+bestiary = "Bestiario"
+bestiary_d = "Ogni trucco incontrato sblocca una voce, con le fonti."
+bestiary_long = "Spiegazioni lunghe"
+bestiary_long_d = "Voci del bestiario con la spiegazione estesa."
+hints = "Suggerimenti"
+hints_d = "Un suggerimento in ogni pop-up, il tratto suggerito nei livelli da disegnare, il pulsante della soluzione."
+patient_timers = "Timer senza fretta"
+patient_timers_d = "I falsi conti alla rovescia durano di più, con calma."
+big_close = "Un pulsante di chiusura vero e grande"
+big_close_d = "Ogni pop-up con X finte ha anche una chiusura vera, grande e scritta chiara."
+shake = "Scossone"
+shake_d = "Lo schermo trema quando le cose vanno male."
+reduced_motion = "Movimento ridotto"
+reduced_motion_d = "Niente oscillazioni, pulsazioni o scorrimenti."
+colorblind = "Colori per daltonici"
+colorblind_d = "Acqua, lava, sabbia e oro con colori e motivi che restano distinti."
+large_text = "Testo più grande"
+large_text_d = "Lettere più grandi ovunque."
+fast_sim = "Fisica più veloce"
+fast_sim_d = "Acqua e lava scorrono al doppio della velocità."
+sound = "Effetti sonori"
+sound_d = "Schiocchi, schizzi, sfrigolii."
+music = "Jingle della pubblicità"
+music_d = "La musica sovreccitata delle pubblicità."
+
+[cur_ans]
+gems = "{n} gemme (lo dice lui)"
+prop = "{eur} (in proporzione)"
+true = "{eur}, con i pacchetti più convenienti, e {left} gemme avanzate"
+
+[rarity]
+legendary = "Leggendario"
+epic = "Epico"
+rare = "Raro"
+common = "Comune"
+
+[enc_btn]
+continue = "CONTINUA ▶"
+claim = "PRENDILO ORA!"
+
+[enc_type.fake_close]
+burst = "-90%"
+cta = "COMPRA ORA"
+
+[enc_type.confirmshame]
+body = "Sei sicuro?"
+
+[enc_type.countdown]
+cta = "PRENDILO SUBITO!"
+extended = "PROROGATO SOLO PER TE!"
+call_out = "Aspetta. È ripartito. Questo timer è finto."
+watch_it = "(Guarda bene il timer…)"
+
+[enc_type.currency]
+question = "Quanto costano davvero {n} gemme?"
+
+[enc_type.ad_loop]
+watch = "▶ GUARDA LA PUBBLICITÀ"
+skip = "continua senza guardare"
+
+[enc_type.nag]
+rate = "★★★★★ Dai 5 stelle!"
+later = "Non ora"
+never = "Non chiedere più"
+
+[enc_type.energy]
+pay = "Ricarica per 30 💎"
+ad = "Guarda una pubblicità per +1 energia"
+walk = "Posa il telefono. Fatti una passeggiata."
+
+[enc_type.preselect]
+continue = "CONTINUA"
+
+[enc_type.trick_wording]
+continue = "ACCETTA E CONTINUA"
+
+[enc_type.scarcity]
+stock = "NE RESTANO SOLO {n}!"
+viewers = "{n} persone lo stanno guardando adesso"
+buy = "PRENDILO PRIMA CHE FINISCA"
+leave = "Lascia stare"
+noticed = "Ne restano ancora {n}. Ne restano {n} da un pezzo."
+
+[enc_type.gacha]
+spin = "APRI IL FORZIERE (100 💎)"
+odds = "probabilità"
+decline = "No, grazie"
+
+[enc_type.ldw]
+mega = "MEGA VINCITA! +{n} 💎"
+question = "Hai puntato {bet} gemme e ne sono tornate {won}. Hai vinto?"
+yes = "SÌ! MEGA VINCITA!"
+no = "No. Ho perso gemme. Facciamo i conti: ho perso."
+
+[enc_type.hidden_cost]
+pay = "PAGA"
+cancel = "Annulla"
+
+[enc_type.subscription]
+trial = "3 GIORNI GRATIS"
+start = "INIZIA LA PROVA GRATUITA"
+fineprint_link = "si applicano condizioni"
+fineprint = "Dopo 3 giorni, 9,99 € alla settimana, con rinnovo automatico finché non disdici in Impostazioni › Account › Abbonamenti › Gestisci › Altro."
+decline = "No, grazie"
+
+[enc.throne_speedup]
+title = "ACCELERA!"
+body = "Finisci la Rocca ORA per sole 340 gemme! Le gemme si comprano a pacchetti:"
+
+[enc.throne_bundle]
+title = "MEGA PACCHETTO DEL RE"
+body = "9.999 d'oro, 500 pietre lunari e un cavallo di nome Gerardo!"
+
+[enc.throne_countdown]
+title = "OFFERTA IMPERDIBILE"
+body = "Il Pacco del Tesoro Reale: sparisce per sempre quando il timer arriva a zero!"
+
+[enc.throne_menu]
+title = "Impostazioni"
+body = "Da qualche parte qui dentro c'è l'uscita."
+
+[enc.cluck_onboard]
+title = "Benvenuto in fattoria!"
+body = "Solo qualche impostazione per cominciare!"
+continue = "AL LAVORO!"
+
+[enc.cluck_onboard.tog]
+notify = "Notifiche quando i raccolti sono pronti"
+offers = "Offerte personalizzate"
+partners = "Condividi la mia fattoria con i nostri partner"
+sixam = "Promemoria quotidiano alle 6:00"
+
+[enc.cluck_energy]
+title = "ENERGIA FINITA!"
+body = "Il tuo contadino è stanco! L'energia si ricarica in 4 ore."
+
+[enc.cluck_adloop]
+title = "ENERGIA GRATIS!"
+body = "Guarda una breve pubblicità per avere +1 energia e continuare!"
+
+[enc.cluck_nag]
+title = "Ti piace Cluckberry Farm?"
+body = "A Clucky farebbero tanto piacere 5 stelle! Ci vuole un secondo!"
+
+[enc.cluck_leave]
+title = "ASPETTA!"
+body = "Sei sicuro? I tuoi raccolti moriranno 😢"
+
+[enc.cluck_leave.opt]
+stay = "No, continuo a coltivare! 🌻"
+leave = "Sì, lascia morire i miei raccolti"
+
+[enc.sum_offline]
+title = "BENTORNATO!"
+body = "Mentre eri via hai guadagnato 1,2Qa celle! Guarda una pubblicità per RADDOPPIARLE!"
+watch = "▶ RADDOPPIA (guarda la pubblicità)"
+
+[enc.sum_vip]
+title = "DIVENTA VIP!"
+body = "Tocco automatico, celle dorate e una corona per il cursore!"
+
+[enc.sum_terms]
+title = "Termini aggiornati"
+body = "Controlla le tue scelte."
+
+[enc.sum_terms.tog]
+t1 = "Spunta se preferisci non ricevere le offerte dei nostri partner."
+t2 = "Lascia senza spunta per ricevere 40 email al giorno."
+t3 = "Tienimi non-disiscritto da Curiosità sulle Celle™."
+
+[enc.sum_crowd]
+title = "POSTI VIP"
+body = "Marta da Treviso ha appena fatto prestigio! Unisciti alla scrivania VIP!"
+
+[enc.sum_leave]
+title = "Annullare l'uscita?"
+body = "Stavi per uscire da =SUM(FUN). Vuoi annullare l'uscita?"
+
+[enc.sum_leave.opt]
+yes_cancel = "Sì, annulla"
+no_dont = "No, non annullare"
+
+[enc.plum_curtains]
+title = "TENDE LIMITATE"
+body = "Le tende Fenicottero di Velluto, edizione esclusiva!"
+
+[enc.plum_pack]
+title = "PACCHETTO INIZIALE"
+body = "Tutto quello che serve per cominciare ad arredare! Solo 0,99 €!"
+
+[enc.plum_pack.fee]
+base = "Pacchetto iniziale"
+delivery = "Consegna di beni virtuali"
+butler = "Servizio maggiordomo"
+handling = "Gestione gemme"
+
+[enc.plum_next]
+title = "LIVELLO COMPLETATO!"
+body = "Madame è TANTO fiera di te, tesoro!"
+
+[enc.plum_rate]
+title = "Ami Plumette Manor?"
+body = "Madame Plumette legge ogni recensione, tesoro!"
+
+[enc.plum_leave]
+title = "TE NE VAI?"
+body = "Madame Plumette resterà TUTTA SOLA con il divano brutto 😭"
+
+[enc.plum_leave.opt]
+stay = "Resto con Madame 💕"
+leave = "Lasciala con il divano"
+
+[enc.spark_ldw]
+title = "GRANDE VINCITORE!"
+body = "I rulli si accendono! Suona la musica! Piovono gemme!"
+
+[enc.spark_chest]
+title = "FORZIERE MISTERIOSO"
+body = "Una possibilità di gemma LEGGENDARIA! Cosa c'è dentro?!"
+
+[enc.spark_gems]
+title = "GIRO D'ORO"
+body = "Il Giro d'Oro costa 750 gemme! Le gemme si comprano a pacchetti:"
+
+[enc.spark_lucky]
+title = "POSTO FORTUNATO"
+body = "Giulia ha appena vinto 50.000 gemme a questo tavolo!"
+
+[enc.spark_offer]
+title = "OFFERTA VIP DIAMANTE"
+body = "×100 gemme, ×3 giri, ×1 senso di appartenenza!"
+
+[enc.spark_menu]
+title = "Profilo"
+body = "Da qualche parte qui dentro c'è 'chiudi il mio account'."
+
+[trap]
+store = "Quella X ha aperto lo store. Ovvio."
+another = "Quella X ha aperto… un'altra offerta."
+fake = "Quello non era un pulsante per chiudere."
+stayed = "Quel pulsante ti tiene dentro. Leggi l'altro."
+bought = "Avresti pagato. Non è stato addebitato niente: questo gioco non vende nulla. Guarda meglio."
+too_soon = "Non è ancora finito. Guardalo."
+avatar = "Avatar. 140, di cui 139 bloccati."
+titles = "Titoli: 'Barone del Legno' costa 12 corone."
+sound = "Impostazioni audio. Molto accurate. Nessuna uscita."
+link = "'Collega l'account per salvare i progressi!' Non ora."
+pause = "'Metti in pausa? Il tuo regno ti aspetterà!' No."
+discount = "'Resta con il 50% di sconto!' Non è l'uscita."
+faq = "Le FAQ. Domanda uno: 'Come me ne vado?' Risposta: 'Perché dovresti?'"
+chat = "'La tua posizione in coda: 4.812.'"
+perks = "Vantaggi VIP: ti chiedono di restare, ma in oro."
+badges = "Distintivi. Non ne hai. Ne compri qualcuno?"
+data = "I tuoi dati: condivisi. Con tutti. Gentilmente."
+survey = "Un questionario sul perché te ne vai. Quaranta domande."
+bonus_stay = "'Resta e prendi 500 gemme GRATIS!' È quella la trappola."
+lounge = "La Lounge. È un negozio con i divani."
+gems = "Le gemme non sono soldi. È quello il trucco."
+proportional = "Quasi, ma non puoi comprarne esattamente 340: i pacchetti hanno misure fisse."
+true = "Giusto."
+wrong = "Non proprio."
+no_gems = "Non hai gemme. È il piano: adesso ti manda al negozio."
+more_ads = "+1 energia. Piantare costa 1. Un'altra pubblicità?"
+rated = "Cinque stelle a un gioco che non hai giocato. Il 4,9 si fa così."
+agreed = "C'è ancora acceso qualcosa che non volevi. Guarda meglio."
+spun = "Hai girato. Nel forziere c'era un adesivo comune."
+fooled = "Le luci dicevano VINCITA. I numeri dicono che sei sotto di 30 gemme."
+paid = "Guarda il totale: non è più 0,99 €."
+subscribed = "Hai attivato un abbonamento settimanale. Leggi prima le condizioni."
+menu = "Non di qua."
+
+[hint]
+fake_close = "La X grande e il pulsante colorato sono la trappola. Cerca la chiusura più piccola."
+confirmshame = "Leggi tutti e due i pulsanti. Quello che ti fa sentire in colpa è l'uscita."
+countdown = "Non toccare niente. Aspetta lo zero e guarda cosa succede."
+menu = "Le uscite si nascondono in Account, Altro, Avanzate."
+currency = "I pacchetti hanno misure fisse. Quanto dovresti pagare davvero?"
+ad_loop = "Cerca il link grigio piccolo sotto il pulsante grande."
+nag = "'Non ora' la fa tornare. Cerca 'Non chiedere più'."
+energy = "Non devi né pagare né guardare. C'è un terzo pulsante."
+preselect = "Spegni tutto quello che non hai scelto tu, poi continua."
+trick_wording = "Leggi ogni casella come 'spuntata vuol dire…'. Non vuoi accettare niente."
+scarcity = "Le tende digitali non finiscono. Vattene e basta."
+gacha = "Prima guarda le probabilità (il link minuscolo). Poi decidi."
+ldw = "Confronta quanto hai puntato con quanto è tornato."
+hidden_cost = "Guarda crescere il totale. Annulla."
+subscription = "Leggi il 'si applicano condizioni'. Poi di' no, grazie."
+
+[menu]
+root = "Menu"
+profile = "Profilo"
+avatar = "Avatar"
+titles = "Titoli"
+settings = "Impostazioni"
+sound = "Audio"
+account = "Account"
+link = "Collega account"
+more = "Altro"
+pause = "Metti in pausa il regno"
+advanced = "Avanzate"
+discount = "Offerta speciale per te"
+leave = "Lascia il regno (elimina account)"
+help = "Aiuto"
+faq = "FAQ"
+chat = "Parla con un consulente"
+vipclub = "Club VIP"
+perks = "Vantaggi"
+badges = "Distintivi"
+privacy = "Privacy"
+data = "I miei dati"
+close_account = "Chiudi account"
+survey = "Dicci perché"
+bonus_stay = "500 gemme GRATIS se resti!"
+really_close = "Chiudi il mio account"
+lounge = "Lounge"
+
+[cur]
+gold = "Oro"
+wood = "Legno"
+stone = "Pietra"
+iron = "Ferro"
+grain = "Grano"
+crowns = "Corone"
+scrolls = "Pergamene"
+banners = "Stendardi"
+horses = "Cavalli"
+glory = "Gloria"
+moonstones = "Pietre lunari"
+tokens = "Gettoni"
+vip = "Punti VIP"
+gems = "Gemme"
+energy = "Energia"
+coins = "Monete"
+seeds = "Semi"
+stars = "Stelle"
+cells = "Celle"
+formulas = "Formule"
+prestige = "Prestigio"
+lives = "Vite"
+spins = "Giri"
+tickets = "Biglietti"
+
+[chapter.ch1]
+title = "L'assedio"
+intro = "Sedicimila riprese della stessa pubblicità. Lo stesso perno. La stessa lava. Oggi Pino ne ha abbastanza."
+
+[chapter.ch2]
+title = "L'alluvione"
+intro = "Un'altra pubblicità, un'altra corona di cartone. Dietro, forse, c'è un vero gioco di rompicapo."
+
+[chapter.ch3]
+title = "La linea"
+intro = "Disegna una linea, salva il tizio. Il tizio è stato lui. Ora la linea vorrebbe tracciarla lui."
+
+[chapter.ch4]
+title = "La villa"
+intro = "Porte, alluvioni, unioni. La pubblicità promette tutto. Lo store promette 4,9 stelle."
+
+[chapter.ch5]
+title = "Il jackpot"
+intro = "Un quiz per geni. Il genio in questione comincia a insospettirsi."
+
+[chapter.finale]
+title = "Esattamente come mostrato"
+intro = "Finalmente: un'app la cui pagina nello store mostra i suoi rompicapo. Proprio i suoi. Esattamente come mostrato."
+
+[app.throneheim]
+name = "THRONEHEIM: Siege Forever"
+tagline = "Costruisci. Conquista. Aspetta."
+developer = "Grandiose Realms Interactive Ltd."
+store_text = "TIRA IL PERNO! SALVA L'EROE! Centinaia di rompicapo ti aspettano nel gioco di strategia più epico mai creato. Costruisci il tuo impero, addestra l'esercito, raccogli risorse e diventa il sovrano di THRONEHEIM!"
+mascot = "Lord Tallyman"
+outro = "Uno è andato. Quattordici valute più leggero."
+review = ["Bellissimo gioco!!! Divertente!!!", "Il miglior gioco che io giocato 5 stelle", "Molto bello gioco. Molto bello. Gioco.", "Amo il perno!!!", "Bello"]
+honest = ["DOVE SONO I PERNI", "La pubblicità mostrava un rompicapo. Il gioco è un castello che ci mette tre giorni a costruirsi.", "Ho 14 tipi di soldi e nessuno è soldi."]
+line = { welcome = "MIO SIGNORE! Benvenuto a THRONEHEIM! Il tuo IMPERO ti attende! Ti ho preparato quattordici valute!", where_pins = "Dov'è il perno? C'era un perno. E la lava. Mi avevano promesso la lava.", fourteen = "Cinquanta d'oro, venti di legno e una di gloria. Ho quattordici tipi di soldi e nessuno è soldi.", three_days = "MAGNIFICO! La Rocca sarà pronta in soli 3 giorni, 14 ore e 22 minuti!", a_wall = "Tre giorni. Per un muro. Vado a cercare l'uscita.", settings = "C'è sempre una porta nelle Impostazioni. Sempre dietro altre sei porte." }
+action = { collect = "Riscuoti le tasse", upgrade = "Migliora la Rocca", train = "Addestra contadini", events = "Eventi (17)", shop = "Negozio" }
+flavor = { events = "EVENTO: Raccolto di Gloria! Finisce tra 2g. Comincia tra 3g.", shop = "Il negozio è aperto! È sempre aperto.", train = "Addestramento dei contadini: 9 ore e 40 minuti." }
+
+[app.cluckberry]
+name = "Cluckberry Farm"
+tagline = "Coltiva la fattoria dei tuoi sogni!"
+developer = "Happy Hen Games Co."
+store_text = "SALVA IL RE DALL'ALLUVIONE! Riuscirai a costruire le dighe in tempo? Poi rilassati nella tua fattoria accogliente con Clucky e gli amici! Pianta, raccogli e decora!"
+mascot = "Clucky"
+outro = "I suoi raccolti non sono morti. Non sono mai stati vivi."
+review = ["Così rilassante!!!", "5 stelle lo adoro", "Il mio gioco preferito ci gioco ogni giorno alle 6", "Bello!!! Divertente!!! Fattoria!!!", "Clucky è mia amica"]
+honest = ["Il re e l'alluvione nel gioco non ci sono.", "Cinque di energia. Piantare costa uno. Annaffiare costa uno. Fai tu i conti.", "Mi ha svegliato alle 6 per annaffiare un pixel."]
+line = { welcome = "Coccodè! Benvenuto, contadino! Piantiamo qualche seme! Ogni azione costa solo UNA energia!", three_coins = "Tre monete. Mi fa male la schiena. Ho finito l'energia, e sono passati quaranta secondi.", uninstall = "Disinstalla. Dov'è disinstalla." }
+action = { plant = "Pianta", water = "Annaffia", harvest = "Raccogli", market = "Mercato" }
+flavor = { market = "Il mercato apre al livello 12!" }
+
+[app.sumfun]
+name = "=SUM(FUN): Idle Office"
+tagline = "Tocca fino in cima al foglio di calcolo!"
+developer = "Cellular Fun Analytics plc"
+store_text = "DISEGNA PER SALVARLO! Solo i geni sanno tracciare la linea perfetta! Poi costruisci il tuo impero d'ufficio inattivo, una cella alla volta!"
+mascot = "Mr. Tally"
+outro = "Ha lasciato il foglio di calcolo. Il numero continua a salire senza di lui."
+review = ["Crea dipendenza!!!!", "Numero sale. 5 stelle", "Miglior gioco idle miglior gioco", "Ci gioco in treno", "molto molto divertente"]
+honest = ["Non c'è nessuna linea da disegnare. Tocchi una cella.", "Sono arrivato a 1,2 quattuordecilioni di celle e poi mi ha chiesto 9,99 € a settimana.", "La pubblicità era un rompicapo. Questo è il mio lavoro, ma gratis."]
+line = { welcome = "Benvenuto in =SUM(FUN)! Tocca la cella. Guarda il numero salire. È tutto il gioco!", accountant = "Sto scrivendo degli uno in un foglio di calcolo. I contabili vengono pagati per questo.", trillion = "Un bilione e duecento miliardi di celle. Non provo niente.", file_exit = "File, Esci. Ogni foglio di calcolo ha File, Esci." }
+action = { tapcell = "Tocca la cella", autosum = "Somma automatica!", prestige = "Prestigio", charts = "Grafici" }
+flavor = { prestige = "Il prestigio azzera tutto per +1% di celle! Che emozione!", charts = "Un grafico a torta delle tue celle. È tutto di un colore." }
+
+[app.plumette]
+name = "Plumette Manor: Match & Design"
+tagline = "Tesoro, la mia villa ha bisogno di TE!"
+developer = "Maison Plumette SAS"
+store_text = "SCEGLI LA PORTA GIUSTA! SALVALO DALL'ALLUVIONE! Poi aiuta Madame Plumette a restaurare la sua villa da sogno con divertenti rompicapo match-3!"
+mascot = "Madame Plumette"
+outro = "Ha lasciato la villa. Il divano è ancora brutto."
+review = ["Stupendo!!!", "Tanti divani 5 stelle", "Madame è così simpatica", "Rilassante e divertente!!!", "Il miglior gioco di arredamento"]
+honest = ["Non ci sono porte. Ci sono tende.", "Il 'match-3' si gioca da solo. Poi scegli un divano per quaranta minuti.", "La papera mi deve 5,37 €."]
+line = { welcome = "Tesoro! La mia villa è un DISASTRO! Solo TU puoi salvarla! Facciamo un match-3?", matched_nothing = "Non ho abbinato niente. Dice che sono fantastico.", sofa = "MAGNIFIQUE! Ora: tre divani nuovi tra cui scegliere! Costano tutti una stella!", where_match = "Dove sono gli abbinamenti? Dov'è l'alluvione? Dov'è la porta?" }
+action = { play = "Gioca il livello 1", sofa = "Scegli un divano", curtains = "Tende", garden = "Giardino" }
+flavor = { curtains = "Le tende costano 1 stella, tesoro.", garden = "Il giardino apre con 3 stelle!" }
+
+[app.sparklo]
+name = "Sparklo Slots: Gem Fiesta"
+tagline = "Niente soldi! Solo GEMME!"
+developer = "Lucky Lagoon Entertainment"
+store_text = "SEI UN GENIO? Risolvi il quiz del QI e vinci! Poi fai girare i rulli nel casinò più scintillante del mondo. Niente soldi, solo gemme! (Le gemme si comprano con i soldi.)"
+mascot = "Gemmy"
+outro = "È uscito dal casinò esattamente con quello con cui era entrato: niente di pagato."
+review = ["JACKPOT ogni giorno!!!", "Ho vinto 1 milione di gemme 5 stelle", "Divertentissimo e scintillante", "Le slot migliori", "Gemmy è il migliore"]
+honest = ["Il quiz nel gioco non c'è.", "Diceva MEGA VINCITA ogni volta che perdevo.", "Le gemme sono gratis finché non lo sono più."]
+line = { welcome = "BENVENUTO A SPARKLO! Niente soldi! Solo GEMME! Le gemme sono come i soldi, ma più SCINTILLANTI!", math = "Ne ho messe cinquanta e ne sono tornate venti. Non è una vincita. È matematica con i coriandoli.", glitter = "L'uscita è da qualche parte sotto tutti questi brillantini." }
+action = { spin = "GIRA (50 💎)", chest = "Forziere Misterioso", bonus = "Bonus quotidiano", lounge = "Lounge VIP" }
+flavor = { chest = "Il forziere è chiuso. La chiave è un forziere.", bonus = "Bonus quotidiano: torna domani! E domani! E—", lounge = "La Lounge VIP richiede il livello VIP 40." }
+
+[app.exactly]
+name = "PIN MASTER: Exactly As Shown"
+tagline = "I veri rompicapo con i perni. Esattamente come mostrato."
+developer = "Truthful Apps (100% vero)"
+store_text = "ESATTAMENTE COME MOSTRATO! I rompicapo con i perni che ami, le alluvioni, le linee! Nessun trucco! Esattamente quello che hai visto nella pubblicità!"
+mascot = "Pinny"
+outro = "Era una pubblicità."
+review = ["Finalmente i perni veri!!!", "Esattamente come mostrato 5 stelle", "Non è come gli altri", "Gioco vero perni veri"]
+honest = ["Si apre su una pubblicità di se stesso.", "Non c'è nessun gioco. C'è solo la pubblicità."]
+
+[ach.FAILED_ON_PURPOSE]
+title = "Fallito apposta"
+desc = "Guarda l'eroe fallire in una pubblicità, come ha già fatto 16.000 volte."
+[ach.BETTER_THAN_THE_AD]
+title = "Meglio della pubblicità"
+desc = "Risolvi un rompicapo di una pubblicità."
+[ach.FOUND_REAL_X]
+title = "Trovata la X vera"
+desc = "Chiudi un pop-up con la sua X vera, minuscola."
+[ach.NO_GEMS]
+title = "Niente gemme comprate"
+desc = "Attraversa un'app finta senza cadere in un solo acquisto."
+[ach.FINE_PRINT]
+title = "Hai letto le clausole"
+desc = "Leggi le probabilità, le condizioni, o le recensioni che nessuno ti mostra."
+[ach.CLOCK_WAS_LYING]
+title = "L'orologio mentiva"
+desc = "Smaschera un conto alla rovescia che riparte."
+[ach.CHECKED_OUT]
+title = "Uscito dalla trappola"
+desc = "Trova l'uscita sepolta nei menu."
+[ach.NOT_ASHAMED]
+title = "Nessuna vergogna"
+desc = "Scegli l'opzione scritta per farti sentire in colpa."
+[ach.DID_THE_MATH]
+title = "Fatti i conti"
+desc = "Calcola quanto costano davvero le gemme, al primo colpo."
+[ach.AD_INFINITUM]
+title = "Ad infinitum"
+desc = "Guarda una pubblicità in un'app installata da una pubblicità."
+[ach.UNCHECKED]
+title = "Spunta tolta"
+desc = "Togli la spunta all'extra 'consigliato' di una pagina dello store."
+[ach.INSTALLED]
+title = "Non è il gioco"
+desc = "Installa un'app da una pubblicità, e aprila."
+[ach.FIELD_GUIDE]
+title = "Guida da campo"
+desc = "Incontra 10 dark pattern."
+[ach.NATURALIST]
+title = "Naturalista"
+desc = "Incontra tutti i dark pattern del bestiario."
+[ach.ALL_KINDS]
+title = "Ogni tipo di pubblicità"
+desc = "Vinci un livello di ogni tipo di pubblicità."
+[ach.EXACTLY_AS_PROMISED]
+title = "Esattamente come promesso"
+desc = "Costruisci il gioco onesto."
+[ach.HONEST_STREAK]
+title = "Onestamente bravo"
+desc = "Vinci 10 livelli di fila nella modalità onesta senza fine."

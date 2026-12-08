@@ -1,0 +1,126 @@
+# Sparklo Slots: Gem Fiesta. The casino the quiz ad was for: no money, only gems (which cost money).
+# It never pays out anything real, and neither does this parody: there is nothing to buy here.
+id = "sparklo"
+style = "neon"
+icon = "app-sparklo"
+mascot = "mascot-gemmy"
+scene = "slots"
+
+[store]
+stars = 4.9
+ratings = "4.4M"
+downloads = "100M+"
+size = "640 MB"
+age = "18+"
+reviews = 5
+honest_reviews = 3
+addon = true
+shots = ["quiz", "flood", "doors"]
+unlock = ["fake-social-proof", "sneaking"]
+
+[[currencies]]
+id = "gems"
+start = 500
+[[currencies]]
+id = "spins"
+start = 3
+[[currencies]]
+id = "tickets"
+start = 0
+[[currencies]]
+id = "vip"
+start = 0
+
+[[action]]
+id = "spin"
+costs = { gems = 50 }
+gives = { gems = 20, vip = 1 }
+
+[[action]]
+id = "chest"
+
+[[action]]
+id = "bonus"
+
+[[action]]
+id = "lounge"
+
+[[beat]]
+who = "mascot"
+line = "welcome"
+
+[[beat]]
+tap = "spin"
+
+[[beat]]
+encounter = "spark_ldw"
+
+[[beat]]
+who = "hero"
+line = "math"
+
+[[beat]]
+encounter = "spark_chest"
+
+[[beat]]
+encounter = "spark_gems"
+
+[[beat]]
+encounter = "spark_lucky"
+
+[[beat]]
+who = "hero"
+line = "glitter"
+
+[[beat]]
+encounter = "spark_offer"
+
+[[beat]]
+encounter = "spark_menu"
+
+[[beat]]
+exit = true
+
+[encounter.spark_ldw]
+type = "ldw"
+bet = 50
+won = 20
+unlock = ["losses-disguised-as-wins"]
+
+[encounter.spark_chest]
+type = "gacha"
+odds = [["legendary", "0.08%"], ["epic", "1.9%"], ["rare", "12%"], ["common", "86.02%"]]
+unlock = ["loot-boxes"]
+
+[encounter.spark_gems]
+type = "currency"
+price = 750
+bundles = [[500, 499], [1200, 999], [2500, 1999]]
+unlock = ["currency-confusion"]
+
+[encounter.spark_lucky]
+type = "scarcity"
+stock = 1
+viewers = 412
+optional = true
+unlock = ["fake-social-proof"]
+
+[encounter.spark_offer]
+type = "fake_close"
+closes = [{ pos = "tr", size = "big", leads = "store" }, { pos = "tl", size = "big", leads = "another" }, { pos = "center", size = "huge", leads = "store", label = "claim" }, { pos = "bl", size = "tiny", real = true }]
+unlock = ["visual-interference"]
+
+[encounter.spark_menu]
+type = "menu"
+unlock = ["hard-to-cancel"]
+menu = [
+  { id = "vipclub", children = [{ id = "perks", trap = "perks" }] },
+  { id = "profile", children = [
+    { id = "badges", trap = "badges" },
+    { id = "account", children = [
+      { id = "privacy", children = [{ id = "data", trap = "data" }] },
+      { id = "close_account", children = [{ id = "survey", trap = "survey" }, { id = "bonus_stay", trap = "bonus_stay" }, { id = "really_close", exit = true }] },
+    ] },
+  ] },
+  { id = "lounge", trap = "lounge" },
+]

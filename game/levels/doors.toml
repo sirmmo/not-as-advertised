@@ -1,0 +1,88 @@
+# "Choose the right door" levels (mechanic "doors"). Each round: a rule about the signs, the
+# doors with their signs and what waits behind the wrong ones, and the answer (1-based), which the
+# tests check is the only door consistent with the signs and the rule. See FORMAT.md.
+
+[[level]]
+id = "doors-1"
+kind = "doors"
+mechanic = "doors"
+fail = [1]
+
+[[level.round]]
+rule = "all_true"
+answer = 2
+doors = [{ sign = { not_here = true }, danger = "lava" }, { sign = { here = true }, danger = "goose" }]
+
+[[level.round]]
+rule = "all_true"
+answer = 2
+doors = [{ sign = { at = 2 }, danger = "crab" }, { sign = { not_at = 3 }, danger = "lava" }, { sign = { left = true }, danger = "anvil" }]
+
+[[level]]
+id = "doors-2"
+kind = "doors"
+mechanic = "doors"
+fail = [3]
+
+[[level.round]]
+rule = "one_true"
+answer = 2
+doors = [{ sign = { not_at = 2 }, danger = "goose" }, { sign = { true_sign = 1 }, danger = "lava" }, { sign = { at = 2 }, danger = "popups" }]
+
+[[level.round]]
+rule = "all_false"
+answer = 1
+doors = [{ sign = { right = true }, danger = "anvil" }, { sign = { at = 3 }, danger = "crab" }, { sign = { here = true }, danger = "cactus" }]
+
+[[level]]
+id = "doors-3"
+kind = "doors"
+mechanic = "doors"
+fail = [1]
+
+[[level.round]]
+rule = "safe_true"
+answer = 3
+doors = [{ sign = { here = true }, danger = "lava" }, { sign = { left = true }, danger = "goose" }, { sign = { false_sign = 2 }, danger = "crab" }]
+
+[[level.round]]
+rule = "one_true"
+answer = 1
+doors = [{ sign = { right = true }, danger = "popups" }, { sign = { not_at = 3 }, danger = "anvil" }, { sign = { at = 3 }, danger = "lava" }]
+
+[[level]]
+id = "doors-4"
+kind = "doors"
+mechanic = "doors"
+fail = [3]
+
+[[level.round]]
+rule = "one_true"
+answer = 1
+doors = [{ sign = { right = true }, danger = "goose" }, { sign = { left = true }, danger = "lava" }, { sign = { here = true }, danger = "cactus" }, { sign = { false_sign = 2 }, danger = "anvil" }]
+
+[[level.round]]
+rule = "two_true"
+answer = 3
+doors = [{ sign = { not_here = true }, danger = "crab" }, { sign = { right = true }, danger = "popups" }, { sign = { at = 4 }, danger = "lava" }, { sign = { here = true }, danger = "goose" }]
+
+[[level]]
+id = "doors-5"
+kind = "doors"
+mechanic = "doors"
+fail = [2]
+
+[[level.round]]
+rule = "safe_false"
+answer = 4
+doors = [{ sign = { not_here = true }, danger = "lava" }, { sign = { right = true }, danger = "goose" }, { sign = { not_at = 2 }, danger = "anvil" }, { sign = { left = true }, danger = "crab" }]
+
+[[level.round]]
+rule = "all_false"
+answer = 3
+doors = [{ sign = { true_sign = 2 }, danger = "popups" }, { sign = { at = 1 }, danger = "cactus" }, { sign = { left = true }, danger = "lava" }]
+
+[[level.round]]
+rule = "two_true"
+answer = 4
+doors = [{ sign = { at = 3 }, danger = "goose" }, { sign = { right = true }, danger = "anvil" }, { sign = { true_sign = 2 }, danger = "crab" }, { sign = { not_at = 4 }, danger = "lava" }]

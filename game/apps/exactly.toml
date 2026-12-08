@@ -1,0 +1,26 @@
+# PIN MASTER: Exactly As Shown. The finale's app: the store page shows exactly his puzzles. He
+# installs it. It opens on an ad for itself (phase "reveal"). It has no game of its own.
+id = "exactly"
+style = "promise"
+icon = "app-exactly"
+mascot = "mascot-pinny"
+scene = "promise"
+
+[store]
+stars = 5.0
+ratings = "12"
+downloads = "1M+"
+size = "48 MB"
+age = "3+"
+reviews = 4
+honest_reviews = 2
+addon = false
+shots = ["pins", "flood", "draw"]
+unlock = ["fake-social-proof"]
+
+[[currencies]]
+id = "gems"
+start = 0
+
+[[beat]]
+exit = true
