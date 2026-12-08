@@ -3,7 +3,7 @@
 ## What is real and what is invented
 
 **Invented:** every app (THRONEHEIM, Cluckberry Farm, =SUM(FUN), Plumette Manor, Sparklo Slots,
-PIN MASTER), every studio and developer name, the store (AppHeap / AppMucchio), the reviews, the
+TRUPIN), every studio and developer name, the store (AppHeap / AppMucchio), the reviews, the
 mascots, Pino and Grumbo, every level and every ad. The fake apps parody genres (4X strategy,
 energy-based farming, idle clickers, "match-3" decorating games, social casinos), not any one game.
 The game's tests reject a list of real game, studio and brand names in anything shown on screen.

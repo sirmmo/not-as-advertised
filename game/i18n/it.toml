@@ -286,7 +286,7 @@ open = "APRI"
 addon = "Sto installando anche: Turbo Booster VIP (hai lasciato la spunta)"
 
 [finale]
-its_an_ad = "INSTALLA PIN MASTER ORA!"
+its_an_ad = "INSTALLA TRUPIN ORA!"
 build_title = "Non come in pubblicità"
 build_intro = "Costruisce il gioco che gli avevano promesso. Spunta cosa ci va dentro."
 build_go = "Costruiscilo"
@@ -947,7 +947,7 @@ action = { spin = "GIRA (50 💎)", chest = "Forziere Misterioso", bonus = "Bonu
 flavor = { chest = "Il forziere è chiuso. La chiave è un forziere.", bonus = "Bonus quotidiano: torna domani! E domani! E—", lounge = "La Lounge VIP richiede il livello VIP 40." }
 
 [app.exactly]
-name = "PIN MASTER: Exactly As Shown"
+name = "TRUPIN: Exactly As Shown"
 tagline = "I veri rompicapo con i perni. Esattamente come mostrato."
 developer = "Truthful Apps (100% vero)"
 store_text = "ESATTAMENTE COME MOSTRATO! I rompicapo con i perni che ami, le alluvioni, le linee! Nessun trucco! Esattamente quello che hai visto nella pubblicità!"

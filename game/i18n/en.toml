@@ -286,7 +286,7 @@ open = "OPEN"
 addon = "Also installing: Turbo Booster VIP (you left it ticked)"
 
 [finale]
-its_an_ad = "INSTALL PIN MASTER NOW!"
+its_an_ad = "INSTALL TRUPIN NOW!"
 build_title = "Not As Advertised"
 build_intro = "He builds the game he was promised. Tick what goes in."
 build_go = "Build it"
@@ -947,7 +947,7 @@ action = { spin = "SPIN (50 💎)", chest = "Mystery Chest", bonus = "Daily Bonu
 flavor = { chest = "The chest is locked. The key is a chest.", bonus = "Daily bonus: come back tomorrow! And tomorrow! And—", lounge = "The VIP Lounge needs VIP level 40." }
 
 [app.exactly]
-name = "PIN MASTER: Exactly As Shown"
+name = "TRUPIN: Exactly As Shown"
 tagline = "The real pin puzzles. Exactly as shown."
 developer = "Truthful Apps (100% real)"
 store_text = "EXACTLY AS SHOWN! The pin puzzles you love, the floods, the lines! No tricks! Exactly what you saw in the ad!"
