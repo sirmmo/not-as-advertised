@@ -132,7 +132,7 @@ async function cover(file, w, h, big) {
   await page.setContent(`<html><head>${font}</head><body><div class="bg"></div>
   <div style="position:absolute;left:${w * 0.05}px;top:${h * 0.5}px;transform:translateY(-50%);width:${w * (big ? 0.5 : 0.56)}px">
     <div class="logo" style="font-size:${Math.round(h * (big ? 0.15 : 0.13))}px">NOT AS<b>ADVERTISED</b></div>
-    <p style="font-size:${Math.round(h * (big ? 0.04 : 0.045))}px;color:#1b1b2f;margin:${h * 0.04}px 0 0;max-width:95%">${big ? 'He failed on purpose in the ads for years. Now he wants the game he was promised.' : 'He wants the game he was promised.'}</p>
+    <p style="font-size:${Math.round(h * (big ? 0.04 : 0.045))}px;color:#1b1b2f;margin:${h * 0.09}px 0 0;max-width:95%">${big ? 'He failed on purpose in the ads for years. Now he wants the game he was promised.' : 'He wants the game he was promised.'}</p>
   </div>
   <img src="data:image/png;base64,${shots.fail}" style="position:absolute;right:${w * (big ? 0.2 : 0.2)}px;top:${(h - ph) / 2}px;height:${ph}px;border-radius:${h * 0.03}px;border:${Math.max(3, h * 0.008)}px solid #1b1b2f;transform:rotate(-5deg);box-shadow:0 20px 50px #0007">
   <img src="data:image/png;base64,${shots.bundle}" style="position:absolute;right:${w * 0.03}px;top:${(h - ph) / 2 + h * 0.03}px;height:${ph}px;border-radius:${h * 0.03}px;border:${Math.max(3, h * 0.008)}px solid #1b1b2f;transform:rotate(6deg);box-shadow:0 20px 50px #0007">
