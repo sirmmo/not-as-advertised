@@ -536,7 +536,7 @@ export function startShell(G, root) {
     }
     const ectx = {
       t: app.t, settings: app.settings, unlock, shake, say: (k) => say(k, { face: 'fed' }),
-      showMe: app.settings.f.hints,
+      showMe: true, // the view offers it at once with hints on, and after three wrong moves without
       playAd: (def) => adBreak(def, s),
       onTrap: (def, note) => { if (['bought', 'paid', 'spun', 'subscribed', 'no_gems', 'agreed', 'rated'].includes(note)) traps++; },
       onEscape: (def, est) => {

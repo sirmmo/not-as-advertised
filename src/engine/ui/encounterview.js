@@ -18,14 +18,14 @@ export function runEncounter(layer, def, ctx) {
   return new Promise((resolve) => {
     const wrap = h('div.enc-layer', { role: 'dialog', 'aria-modal': 'true', 'aria-label': t(`enc.${def.id}.title`) });
     layer.append(wrap);
-    let timer = 0; let note = ''; let busy = false; let first = true;
+    let timer = 0; let note = ''; let busy = false; let first = true; let fails = 0;
     const done = () => { clearInterval(timer); play('escape'); ctx.onEscape?.(def, st); wrap.classList.add('leaving'); setTimeout(() => { wrap.remove(); resolve(st); }, 260); };
     const send = async (a) => {
       if (busy) return;
       const r = actEncounter(st, a);
       if (!r) return;
       if (r.escaped) { ctx.onAction?.(def, a, st); done(); return; }
-      if (r.trapped) { play('trap'); ctx.onTrap?.(def, r.note, st); note = r.note; ctx.say?.(`trap.${r.note}`); ctx.shake?.(); }
+      if (r.trapped) { fails++; play('trap'); ctx.onTrap?.(def, r.note, st); note = r.note; ctx.say?.(`trap.${r.note}`); ctx.shake?.(); }
       if (r.ad) {
         busy = true; wrap.hidden = true;
         await ctx.playAd(def);
@@ -52,7 +52,7 @@ export function runEncounter(layer, def, ctx) {
         card.append(h('div.offer-burst', { text: E('burst') }));
         card.append(big(E('cta'), { t: 'close', i: def.closes.findIndex((c) => !c.real) }, '.buy'));
         def.closes.forEach((c, i) => {
-          const b = h(`button.x-btn.x-${c.size}.at-${c.pos}`, { type: 'button', 'aria-label': c.label ? t(`enc_btn.${c.label}`) : t('ui.close_x'), onclick: () => send({ t: 'close', i }) }, c.label ? t(`enc_btn.${c.label}`) : '×');
+          const b = h(`button.x-btn.x-${c.size}.at-${c.pos}${c.real && fails >= 2 ? '.nudge' : ''}`, { type: 'button', 'aria-label': c.label ? t(`enc_btn.${c.label}`) : t('ui.close_x'), onclick: () => send({ t: 'close', i }) }, c.label ? t(`enc_btn.${c.label}`) : '×');
           card.append(b);
         });
         if (f.big_close) card.append(h('button.enc-btn.alt-close', { type: 'button', onclick: () => send({ t: 'alt_close' }) }, t('ui.alt_close')));
@@ -135,8 +135,10 @@ export function runEncounter(layer, def, ctx) {
         card.append(small(E('decline'), { t: 'decline' }));
       }
       if (note && t.has(`trap.${note}`)) card.append(h('p.trap-note', { role: 'status', text: t(`trap.${note}`) }));
-      if (f.hints) card.append(h('p.hint-note', { text: t(`hint.${T}`) }));
-      if (ctx.showMe && !showing) card.append(h('button.enc-btn.showme', { type: 'button', onclick: () => showMe() }, t('ui.show_me')));
+      // Hints on: help from the start. Hints off: it comes anyway once the player is stuck, so no
+      // pop-up is ever a dead end (a tiny real X nobody found once was).
+      if (f.hints || fails >= 2) card.append(h('p.hint-note', { text: t(`hint.${T}`) }));
+      if (ctx.showMe && (f.hints || fails >= 3) && !showing) card.append(h('button.enc-btn.showme', { type: 'button', onclick: () => showMe() }, t('ui.show_me')));
       wrap.append(card);
       card.querySelector('button')?.focus?.({ preventScroll: true });
     }

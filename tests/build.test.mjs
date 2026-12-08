@@ -83,3 +83,15 @@ test('no class or id looks like an ad to an ad blocker (an `.ad-frame` once hid 
   const adLike = /^(ads?|adv|advert\w*|sponsor\w*|banner\w*|ad[-_]\w+|\w+[-_]ads?|\w+[-_]ad[-_]\w+|adsbox|adbox|adunit|adslot)$/i;
   assert.deepEqual([...names].filter((n) => adLike.test(n)), []);
 });
+
+test('no pop-up is a dead end: help comes after wrong moves even with hints off; the real tiny X is findable', () => {
+  const view = readFileSync(join(root, 'src/engine/ui/encounterview.js'), 'utf8');
+  assert.match(view, /f\.hints \|\| fails >= 2/);
+  assert.match(view, /f\.hints \|\| fails >= 3/);
+  const shell = readFileSync(join(root, 'src/engine/ui/shell.js'), 'utf8');
+  assert.match(shell, /showMe: true/);
+  const css = readFileSync(join(root, 'style.css'), 'utf8');
+  const tiny = /\.x-tiny \{([^}]*)\}/.exec(css)[1];
+  assert.ok(Number(/width: (\d+)px/.exec(tiny)[1]) >= 18, 'the tiny X can be seen');
+  assert.match(css, /\.x-tiny::before \{[^}]*inset: -13px/, 'and has a finger-sized target');
+});
