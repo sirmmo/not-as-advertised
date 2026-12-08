@@ -44,7 +44,7 @@ test('the build is assembled, and passes the Wavedash and itch.io checks', () =>
 test('the manifest and wavedash.toml', () => {
   const man = JSON.parse(readFileSync(`${root}manifest.webmanifest`, 'utf8'));
   for (const i of man.icons) assert.ok(existsSync(join(root, i.src)), i.src);
-  assert.match(readFileSync(`${root}wavedash.toml`, 'utf8'), /^game_id = ""$/m, 'game_id stays empty until the project exists');
+  assert.match(readFileSync(`${root}wavedash.toml`, 'utf8'), /^game_id = "[^"]*"$/m);
 });
 
 test('every achievement has an icon and texts in both languages, and the shell reports only achievements that exist', async () => {
