@@ -1,0 +1,44 @@
+# The extraction descriptor: what to take to make the engine a project of its own, and what stays
+# behind as this game's content. Nothing outside these lists is needed to run a game folder.
+# FORMAT.md documents the game folder; format.schema.json is its schema.
+
+name = "openad"            # a working name only: no separate engine repository exists
+licence = "GPL-3.0-or-later"
+
+[engine]
+# Pure logic: runs in Node and in the browser, no DOM, no content.
+core = [
+  "src/engine/toml.js", "src/engine/rng.js", "src/engine/schema.js", "src/engine/i18n.js",
+  "src/engine/load.js", "src/engine/settings.js", "src/engine/patterns.js", "src/engine/app.js",
+  "src/engine/kinds/grid.js", "src/engine/kinds/doors.js", "src/engine/kinds/merge.js", "src/engine/kinds/quiz.js",
+]
+# The browser shell: screens, views of each mechanic and encounter, sound. Generic: every word and
+# picture it shows comes from the game folder.
+ui = [
+  "src/engine/ui/shell.js", "src/engine/ui/dom.js", "src/engine/ui/sound.js", "src/engine/ui/achievements.js",
+  "src/engine/ui/gridview.js", "src/engine/ui/logicviews.js", "src/engine/ui/encounterview.js",
+]
+# Platform glue, shared with the author's other games.
+platform = ["src/platform/wavedash.js", "src/platform/install.js", "vendor/openachievements/"]
+boot = "src/main.js"         # fetches game/ and starts the shell; a new game copies it unchanged
+schema = "format.schema.json"
+docs = "FORMAT.md"
+tools = ["tools/levels.mjs", "tools/try.mjs", "tools/fingerprints.mjs"]
+# Tests that are about the engine and the format, valid for any game folder.
+tests = ["tests/load.mjs", "tests/levels.test.mjs", "tests/determinism.test.mjs", "tests/patterns.test.mjs", "tests/format.test.mjs", "tests/settings.test.mjs"]
+
+[game]
+# This game's content: a new game replaces all of it.
+folder = "game/"
+page = ["index.html", "style.css", "manifest.webmanifest", "achievements.json", "icons/", "fonts/"]
+store = ["store/", "tools/store/"]
+build = ["sw.js", "tools/assemble.sh", "tools/wavedash.sh", "tools/itch.sh", "tools/build-icons.mjs", "wavedash.toml", ".github/workflows/"]
+
+[contract]
+# What the engine expects of a page and a game folder.
+page_root = "#stage"                      # the element the shell fills
+game_entry = "game/game.toml"
+mechanics = ["grid", "doors", "merge", "quiz"]
+phases = ["ad", "levels", "install", "store", "download", "app", "reveal", "build", "credits"]
+encounters = ["fake_close", "confirmshame", "countdown", "menu", "currency", "ad_loop", "nag", "energy", "preselect", "scarcity", "gacha", "ldw", "trick_wording", "hidden_cost", "subscription"]
+style_hooks = ["app-<style>", "scene-<scene>", "art.hero.f-<face>", "enc-<type>", "ad-frame", "pz-<mechanic>"]
