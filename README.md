@@ -92,6 +92,8 @@ docker run --rm -u $(id -u):$(id -g) -v $PWD:/w -w /w node:22-slim npm test
 node tools/levels.mjs pins           # solve grid levels by brute force while designing them
 node tools/try.mjs pins-3 '["a","b"]'   # play one and draw the world in characters
 npm run fingerprints                 # after a deliberate change to the physics or a level
+URL=http://127.0.0.1:8000/ node tools/playthrough.mjs 0-5 phone   # play every chapter (Playwright); fails on
+                                     # page errors or a notification covering a control
 ```
 
 Builds: `sh tools/assemble.sh <folder>` (the site), `tools/wavedash.sh` (Wavedash; `game_id` in

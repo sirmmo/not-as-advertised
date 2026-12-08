@@ -18,7 +18,7 @@
 <script>
   window.OpenAchievements && OpenAchievements.start({ manifest: 'achievements.json', wasm: 'vendor/openachievements/openachievements.wasm',
     listTitle: (navigator.language || '').startsWith('it') ? 'Traguardi' : 'Achievements', unlockedText: (navigator.language || '').startsWith('it') ? 'Traguardo sbloccato' : 'Achievement unlocked',
-    toastPosition: matchMedia('(max-width: 760px)').matches ? 'bottom' : 'top-right',
+    toasts: false, // the game shows unlocks itself, where they cover nothing (src/engine/ui/shell.js)
     localize: (v) => (window.achText ? window.achText(v) : null) });
 </script>
 <link rel="stylesheet" href="style.css">

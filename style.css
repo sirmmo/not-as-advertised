@@ -111,11 +111,15 @@ h2, h3 { margin: 6px 0 2px; }
 @keyframes pop { from { transform: scale(0.85); opacity: 0; } }
 .reduced .bubble, .reduced .walking, .reduced .title-hero .art.hero { animation: none !important; }
 
-.toasts { position: absolute; top: 8px; left: 8px; right: 8px; z-index: 60; display: flex; flex-direction: column; gap: 6px; pointer-events: none; }
-.toast { pointer-events: none; display: flex; align-items: center; gap: 8px; background: var(--ink); color: #fff; border-radius: 12px; padding: 8px 10px; font-weight: 700; box-shadow: 0 6px 20px #0006; transition: opacity 0.4s, transform 0.4s; }
-.toast .linkish { color: var(--sun); margin-left: auto; pointer-events: auto; }
-.toast-icon { width: 24px; height: 24px; flex: none; }
-.toast.out { opacity: 0; transform: translateY(-10px); }
+.note-strip { position: absolute; top: 0; left: 0; right: 0; z-index: 60; pointer-events: none; display: flex; justify-content: center; }
+.side-notes { position: fixed; top: 16px; right: 16px; width: 280px; z-index: 70; display: flex; flex-direction: column; gap: 8px; pointer-events: none; }
+.note { pointer-events: none; display: flex; align-items: center; gap: 8px; background: var(--ink); color: #fff; font-weight: 700; box-shadow: 0 4px 14px #0006; transition: opacity 0.3s; font-size: 0.85em; }
+.note-strip .note { width: 100%; min-height: 30px; max-height: 34px; padding: 3px 10px; border-radius: 0 0 12px 12px; overflow: hidden; }
+.note-strip .note span { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.side-notes .note { border-radius: 12px; padding: 8px 10px; }
+.note .note-read { pointer-events: auto; color: var(--sun); min-height: 28px; padding: 0 4px; }
+.note-icon { width: 20px; height: 20px; flex: none; }
+.note.out { opacity: 0; }
 
 /* ---- The ads ---------------------------------------------------------------------------------- */
 .ad-screen { padding: 0; background: #000; }

@@ -32,10 +32,12 @@ export function startShell(G, root) {
   const phone = h('div.phone#phone');
   const screen = h('div.screen#screen');
   const layer = h('div.layer#layer');
-  const toasts = h('div.toasts', { 'aria-live': 'polite' });
+  const strip = h('div.note-strip', { 'aria-live': 'polite' });
+  const side = h('div.side-notes', { 'aria-live': 'polite' });
   const bubble = h('div.bubble-wrap', { hidden: true });
-  phone.append(screen, layer, bubble, toasts);
+  phone.append(screen, layer, bubble, strip);
   root.append(phone);
+  document.body.append(side);
   function applyFlags() {
     const f = app.settings.f;
     document.body.classList.toggle('reduced', !!f.reduced_motion);
@@ -48,13 +50,66 @@ export function startShell(G, root) {
   document.addEventListener('keydown', unlockAudio);
 
   function shake() { if (!app.settings.f.shake || app.settings.f.reduced_motion) return; phone.classList.remove('shake'); void phone.offsetWidth; phone.classList.add('shake'); }
-  function toast(text, opts = {}) {
-    const el = h('div.toast', {}, opts.icon || '', h('span', { text }));
-    if (opts.action) el.append(h('button.linkish', { type: 'button', onclick: () => { opts.action(); el.remove(); } }, opts.actionLabel));
-    toasts.append(el);
-    while (toasts.children.length > 2) toasts.firstChild.remove();
-    setTimeout(() => el.classList.add('out'), opts.ms || 2600); setTimeout(() => el.remove(), (opts.ms || 2600) + 400);
+  // ---- Notifications (new bestiary entries, achievements) -------------------------------------------
+  // They never cover a control or the hero's bubble. With room beside the phone (a desktop), they
+  // stack at the page's top right, outside the frame. Otherwise one at a time, in a thin strip at
+  // the very top of the phone, shown only while nothing interactive is under the strip (else it
+  // waits); bestiary entries waiting together merge into one note. Only their own "Read" link takes taps.
+  const notes = { queue: [], busy: false };
+  function notify(item) {
+    const waiting = item.kind === 'best' && notes.queue.find((x) => x.kind === 'best');
+    if (waiting) waiting.ids.push(...item.ids); else notes.queue.push(item);
+    pump();
   }
+  const roomBeside = () => { const r = phone.getBoundingClientRect(); return innerWidth - r.right >= 300; };
+  function noteEl(item) {
+    const best = item.kind === 'best';
+    const text = best ? (item.ids.length > 1 ? t('ui.new_entries', { n: item.ids.length }) : t('ui.new_entry', { name: t(`best.${item.ids[0]}.name`) })) : `${t('ui.achievement')}: ${t(`ach.${item.id}.title`)}`;
+    const el = h('div.note', {}, art(best ? 'item-phone' : 'item-coin', 'note-icon'), h('span', { text }));
+    if (best) el.append(h('button.linkish.note-read', { type: 'button', onclick: () => { el.remove(); openEntry(item.ids[item.ids.length - 1], true); } }, t('ui.read')));
+    return el;
+  }
+  /** Is anything a player can use (or the hero's bubble) under this rectangle? */
+  function blocked(r) {
+    const hit = (e) => { const b = e.getBoundingClientRect(); return b.width && b.height && b.left < r.right && b.right > r.left && b.top < r.bottom && b.bottom > r.top; };
+    const els = [...document.querySelectorAll('button, a, input, select, .bubble-wrap:not([hidden]), .pz-over, .cur-bar')].filter((e) => !strip.contains(e) && !side.contains(e) && e.offsetParent !== null);
+    return els.some(hit);
+  }
+  function pump() {
+    if (!notes.queue.length) return;
+    if (roomBeside()) {
+      while (notes.queue.length) {
+        const el = noteEl(notes.queue.shift());
+        side.append(el);
+        while (side.children.length > 3) side.firstChild.remove();
+        setTimeout(() => el.classList.add('out'), 3800); setTimeout(() => el.remove(), 4200);
+      }
+      return;
+    }
+    if (notes.busy) return;
+    const pr = phone.getBoundingClientRect();
+    if (blocked({ left: pr.left, right: pr.right, top: pr.top, bottom: pr.top + 34 })) { setTimeout(pump, 400); return; }
+    notes.busy = true;
+    const el = noteEl(notes.queue.shift());
+    strip.replaceChildren(el);
+    const area = () => { const r = phone.getBoundingClientRect(); return { left: r.left, right: r.right, top: r.top, bottom: r.top + 34 }; };
+    // If something to use slides under it (a new screen, a pop-up), it goes at once.
+    const watch = setInterval(() => { if (blocked(area())) done(); }, 100);
+    const timer = setTimeout(() => el.classList.add('out'), 2200);
+    const end = setTimeout(() => done(), 2500);
+    function done() { clearInterval(watch); clearTimeout(timer); clearTimeout(end); el.remove(); notes.busy = false; setTimeout(pump, 300); }
+    notes.clear = done;
+  }
+  addEventListener('resize', pump);
+  // Achievements: the library's own toasts are off (index.html); its unlocks come here.
+  let achHooked = false;
+  function hookAchievements() {
+    const oa = window.openachievements;
+    if (achHooked || !oa?.on) return;
+    achHooked = true;
+    oa.on('unlock', (v) => { if (v?.id) notify({ kind: 'ach', id: v.id }); });
+  }
+  hookAchievements();
 
   // ---- The hero's commentary ----------------------------------------------------------------------
   let bubbleTimer = 0;
@@ -92,7 +147,7 @@ export function startShell(G, root) {
     for (const id of [].concat(ids || [])) {
       if (!G.entry[id] || app.save.bestiary.includes(id)) continue;
       app.save.bestiary.push(id); persist();
-      if (app.settings.f.bestiary) toast(t('ui.new_entry', { name: t(`best.${id}.name`) }), { icon: art('item-phone', 'toast-icon'), action: () => openEntry(id, true), actionLabel: t('ui.read') });
+      if (app.settings.f.bestiary) notify({ kind: 'best', ids: [id] });
       play('ding');
     }
     const n = app.save.bestiary.length;
@@ -101,6 +156,7 @@ export function startShell(G, root) {
     if (n >= G.bestiary.length) report({ unlock: 'NATURALIST' });
   }
   function report(r) {
+    hookAchievements();
     if (r.unlock) ach.unlock(r.unlock);
     for (const [k, v] of Object.entries(r.add || {})) ach.add(k, v);
     for (const [k, v] of Object.entries(r.set || {})) ach.set(k, v);
@@ -117,6 +173,7 @@ export function startShell(G, root) {
   // ---- Screens ------------------------------------------------------------------------------------
   function show(cls, ...kids) {
     app.view?.destroy?.(); app.view = null;
+    if (notes.busy) notes.clear?.();
     layer.replaceChildren(); quiet(); jingle(false);
     screen.replaceChildren();
     const s = h('div.scr', { class: cls }, ...kids);

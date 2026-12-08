@@ -68,3 +68,9 @@ test('the engine holds no game content', () => {
   const engine = walk(`${root}src/engine`).map((f) => readFileSync(`${root}src/engine/${f}`, 'utf8')).join('\n');
   for (const word of ['THRONEHEIM', 'Cluckberry', 'Sparklo', 'Plumette', 'Pino', 'Grumbo', 'Clucky', 'pins-1', 'throne_']) assert.ok(!engine.includes(word), word);
 });
+
+test("notifications never use the achievement library's own toasts, which cover the page's controls", () => {
+  assert.match(readFileSync(`${root}index.html`, 'utf8'), /toasts: false/);
+  const shell = readFileSync(`${root}src/engine/ui/shell.js`, 'utf8');
+  assert.ok(shell.includes('function blocked(') && shell.includes('roomBeside'), 'notes wait while a control is under the strip, and go beside the phone when there is room');
+});
