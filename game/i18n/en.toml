@@ -607,7 +607,7 @@ decline = "No thanks"
 mega = "MEGA WIN! +{n} 💎"
 question = "You bet {bet} gems and got {won} back. Did you win?"
 yes = "YES! MEGA WIN!"
-no = "No. I lost {n} gems. Let's see: I lost."
+no = "No. I bet more than I got back. I lost."
 
 [enc_type.hidden_cost]
 pay = "PAY"

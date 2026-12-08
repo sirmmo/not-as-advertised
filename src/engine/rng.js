@@ -1,6 +1,6 @@
 // A small seeded random number generator (mulberry32) whose whole state is one number, so it can
 // live in a state object and be saved with it. Every random draw in the engine comes from here:
-// nothing calls Math.random, so a seed replays identically.
+// nothing uses the platform's random numbers, so a seed replays identically.
 
 /** A 32-bit seed from any string or number (FNV-1a). */
 export function seedFrom(x) {

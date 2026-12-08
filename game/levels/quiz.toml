@@ -7,7 +7,7 @@
 id = "quiz-1"
 kind = "quiz"
 mechanic = "quiz"
-fail = [1]
+fail = [0]
 
 [[level.question]]
 id = "thirst"
