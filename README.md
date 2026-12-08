@@ -94,10 +94,19 @@ node tools/try.mjs pins-3 '["a","b"]'   # play one and draw the world in charact
 npm run fingerprints                 # after a deliberate change to the physics or a level
 URL=http://127.0.0.1:8000/ node tools/playthrough.mjs 0-5 phone   # play every chapter (Playwright); fails on
                                      # page errors or a notification covering a control
+sh tools/blocklists.sh /tmp/bl && BLOCKLIST=/tmp/bl/blocklist-selectors.txt URL=… node tools/playthrough.mjs 0-5 phone
+                                     # also fails if a real ad blocker would hide part of the game
 ```
 
+**Ad blockers.** A game made of fake ads looks like ads to an ad blocker too: an early `.ad-frame`
+made uBlock Origin and AdGuard hide the whole ad screen, leaving the phone dark. So no class, id or
+file name may look like an ad (`ad-…`, `…-ad`, `ads`, `advert…`, `banner…`, `sponsor…`; a test checks
+the stylesheet), the fake ads' classes start with `spot-`, and the playthrough can check every
+screen against the generic hiding rules of EasyList, EasyList Italy, Fanboy's Annoyance, AdGuard
+Base and Annoyances, and uBlock's own filters (`tools/blocklists.sh`, not committed).
+
 Builds: `sh tools/assemble.sh <folder>` (the site), `tools/wavedash.sh` (Wavedash; `game_id` in
-`wavedash.toml` is empty until the project exists), `tools/itch.sh` (itch.io, page
+`wavedash.toml`), `tools/itch.sh` (itch.io, page
 `sirmmo/not-as-advertised`). The workflows in `.github/workflows` test and deploy to GitHub Pages
 on every push to main, and upload to Wavedash and itch.io by hand. Icons: `tools/build-icons.mjs`;
 store art: `tools/store/art.mjs` (see [store/README.md](store/README.md)).

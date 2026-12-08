@@ -74,3 +74,12 @@ test("notifications never use the achievement library's own toasts, which cover 
   const shell = readFileSync(`${root}src/engine/ui/shell.js`, 'utf8');
   assert.ok(shell.includes('function blocked(') && shell.includes('roomBeside'), 'notes wait while a control is under the strip, and go beside the phone when there is room');
 });
+
+test('no class or id looks like an ad to an ad blocker (an `.ad-frame` once hid the whole ad screen)', () => {
+  // The generic shapes of ad blockers' hiding rules; tools/blocklists.sh + tools/playthrough.mjs
+  // (BLOCKLIST=…) check the game against the real lists.
+  const css = readFileSync(join(root, 'style.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+  const names = new Set([...css.matchAll(/[.#](-?[A-Za-z_][\w-]*)/g)].map((m) => m[1]));
+  const adLike = /^(ads?|adv|advert\w*|sponsor\w*|banner\w*|ad[-_]\w+|\w+[-_]ads?|\w+[-_]ad[-_]\w+|adsbox|adbox|adunit|adslot)$/i;
+  assert.deepEqual([...names].filter((n) => adLike.test(n)), []);
+});

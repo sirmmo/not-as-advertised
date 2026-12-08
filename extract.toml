@@ -41,4 +41,4 @@ game_entry = "game/game.toml"
 mechanics = ["grid", "doors", "merge", "quiz"]
 phases = ["ad", "levels", "install", "store", "download", "app", "reveal", "build", "credits"]
 encounters = ["fake_close", "confirmshame", "countdown", "menu", "currency", "ad_loop", "nag", "energy", "preselect", "scarcity", "gacha", "ldw", "trick_wording", "hidden_cost", "subscription"]
-style_hooks = ["app-<style>", "scene-<scene>", "art.hero.f-<face>", "enc-<type>", "ad-frame", "pz-<mechanic>"]
+style_hooks = ["app-<style>", "scene-<scene>", "art.hero.f-<face>", "enc-<type>", "spot-frame", "pz-<mechanic>"]

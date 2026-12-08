@@ -27,7 +27,7 @@
    "id": "BETTER_THAN_THE_AD",
    "title": "Better than the ad",
    "description": "Solve an ad puzzle.",
-   "icon": "icons/achievements/better-than-the-ad.png"
+   "icon": "icons/achievements/better-than-promised.png"
   },
   {
    "id": "FOUND_REAL_X",
@@ -75,7 +75,7 @@
    "id": "AD_INFINITUM",
    "title": "Ad infinitum",
    "description": "Watch an ad in an app you installed from an ad.",
-   "icon": "icons/achievements/ad-infinitum.png"
+   "icon": "icons/achievements/infinite-loop.png"
   },
   {
    "id": "UNCHECKED",

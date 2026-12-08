@@ -185,7 +185,7 @@ export function startShell(G, root) {
   function title() {
     const s = show('title');
     const logo = h('div.logo', {}, h('span.l1', { text: t('ui.title_1') }), h('span.l2', { text: t('ui.title_2') }));
-    const heroBox = h('div.title-hero'); heroBox.append(h('div.title-ad', {}, h('span.ad-pill', { text: 'AD' }), h('span', { text: t('kind.pins.headline') })), art('hero', 'hero f-fed'));
+    const heroBox = h('div.title-hero'); heroBox.append(h('div.title-spot', {}, h('span.spot-pill', { text: 'AD' }), h('span', { text: t('kind.pins.headline') })), art('hero', 'hero f-fed'));
     const started = app.save.chapter > 0 || app.save.won.length > 0;
     const menu = h('div.menu');
     menu.append(h('button.btn.primary.big', { type: 'button', text: t(started ? 'ui.continue' : 'ui.play'), onclick: () => runChapter(Math.min(app.save.chapter, G.chapters.length - 1)) }));
@@ -286,12 +286,12 @@ export function startShell(G, root) {
   }
   /** The ad's dressing around a puzzle: the AD pill, the screaming headline, the INSTALL bar. */
   function adFrame(level, { full = true, onInstall } = {}) {
-    const frame = h(`div.ad-frame${full ? '.full' : '.light'}`);
-    const top = h('div.ad-top', {}, h('span.ad-pill', { text: 'AD' }), h('span.ad-level', { text: t('ui.fake_level', { n: 4871 + G.levels.indexOf(level) * 37 }) }));
-    if (full) top.append(h('span.ad-skip', { text: t('ui.skip_in', { n: 5 }) }));
-    const head = h('div.ad-headline', { text: t(`kind.${level.kind}.headline`) });
-    const body = h('div.ad-body');
-    const bar = h('div.ad-bottom', {}, art(`app-${G.chapters[app.chapter]?.app || 'exactly'}`, 'app-icon tiny'), h('span', { text: t(`app.${G.chapters[app.chapter]?.app || 'exactly'}.name`) }),
+    const frame = h(`div.spot-frame${full ? '.full' : '.light'}`);
+    const top = h('div.spot-top', {}, h('span.spot-pill', { text: 'AD' }), h('span.spot-level', { text: t('ui.fake_level', { n: 4871 + G.levels.indexOf(level) * 37 }) }));
+    if (full) top.append(h('span.spot-skip', { text: t('ui.skip_in', { n: 5 }) }));
+    const head = h('div.spot-headline', { text: t(`kind.${level.kind}.headline`) });
+    const body = h('div.spot-body');
+    const bar = h('div.spot-bottom', {}, art(`app-${G.chapters[app.chapter]?.app || 'exactly'}`, 'app-icon tiny'), h('span', { text: t(`app.${G.chapters[app.chapter]?.app || 'exactly'}.name`) }),
       h('button.btn.install', { type: 'button', text: t('ui.install_now'), onclick: () => onInstall?.() }));
     frame.append(top, head, body, bar);
     return { frame, body, top };
@@ -300,7 +300,7 @@ export function startShell(G, root) {
   /** The ad: the hero fails on purpose (the fake hand pulls the wrong pin), then walks out of the loop. */
   async function adPhase(c) {
     const level = G.level[c.levels[0]];
-    const s = show('ad-screen');
+    const s = show('spot-screen');
     const { frame, body, top } = adFrame(level, { full: true });
     s.append(frame);
     if (app.settings.f.music) jingle(true);
@@ -308,7 +308,7 @@ export function startShell(G, root) {
     const endP = new Promise((r) => { ended = r; });
     const view = mountLevel(body, level, { scripted: true, adMode: true, focus: false, onEnd: (st) => ended(st) });
     app.view = view;
-    const skip = top.querySelector('.ad-skip');
+    const skip = top.querySelector('.spot-skip');
     for (let n = 5; n > 0; n--) { if (skip) skip.textContent = t('ui.skip_in', { n }); await wait(350); }
     if (skip) skip.textContent = t('ui.skip_fake');
     if (app.settings.f.fake_fail) {
@@ -359,7 +359,7 @@ export function startShell(G, root) {
     return new Promise((resolve) => {
       let losses = 0;
       const start = () => {
-        const s = show(`level-screen${ad ? ' ad-screen' : ''}`);
+        const s = show(`level-screen${ad ? ' spot-screen' : ''}`);
         let body = s;
         if (ad) { const fr = adFrame(level, { full: false, onInstall: () => { app.view?.destroy?.(); resolve('install'); } }); s.append(fr.frame); body = fr.body; }
         else s.append(h('header.bar', {}, back(() => { resolve(false); title(); }), h('h2', { text: label || t(`kind.${level.kind}.name`) })));
@@ -448,7 +448,7 @@ export function startShell(G, root) {
       const head = h('div.store-head', {}, art(`app-${a.id}`, 'app-icon big'), h('div', {}, h('h2', { text: t(`app.${a.id}.name`) }), h('p.dev', { text: t(`app.${a.id}.developer`) }), h('p.tags', { text: t('store.tags') })));
       const stats = h('div.store-stats', {}, h('div', {}, h('b', { text: `${S.stars} ★` }), h('small', { text: t('store.ratings', { n: S.ratings }) })), h('div', {}, h('b', { text: S.downloads }), h('small', { text: t('store.downloads') })), h('div', {}, h('b', { text: S.age }), h('small', { text: t('store.age') })), h('div', {}, h('b', { text: S.size }), h('small', { text: t('store.size') })));
       const shots = h('div.shots');
-      for (const k of S.shots) { const sh = h('div.shot', {}, h('span.ad-pill', { text: t(`kind.${k}.name`) }), h('b', { text: t(`kind.${k}.headline`) })); sh.append(art(k === 'pins' || k === 'flood' || k === 'draw' ? 'hero' : 'monster', 'hero f-worried')); shots.append(sh); }
+      for (const k of S.shots) { const sh = h('div.shot', {}, h('span.spot-pill', { text: t(`kind.${k}.name`) }), h('b', { text: t(`kind.${k}.headline`) })); sh.append(art(k === 'pins' || k === 'flood' || k === 'draw' ? 'hero' : 'monster', 'hero f-worried')); shots.append(sh); }
       const install = h('button.btn.install.big', { type: 'button', text: t('store.install') });
       let addon = !!S.addon;
       const addonBox = S.addon ? h('label.addon', {}, h('input', { type: 'checkbox', checked: true, onchange: (e) => { addon = e.target.checked; if (!addon) { report({ unlock: 'UNCHECKED' }); say('hero.unchecked', { face: 'happy' }); } } }), h('span', { text: t('store.addon') })) : null;
@@ -585,7 +585,7 @@ export function startShell(G, root) {
     const lv = G.level[pick(app.rng, def.ad_levels || G.chapters[app.chapter].levels)];
     const keep = [...screen.childNodes];
     screen.replaceChildren();
-    const s = h('div.scr.ad-screen');
+    const s = h('div.scr.spot-screen');
     screen.append(s);
     const { frame, body } = adFrame(lv, { full: true });
     s.append(frame);
@@ -593,7 +593,7 @@ export function startShell(G, root) {
     await say('hero.ad_again', { face: 'fed' });
     await new Promise((res) => {
       const v = mountLevel(body, lv, { adMode: true, onEnd: (status) => { if (status === 'won') { v.destroy(); res(); } else { v.reset(); } } });
-      const skip = h('button.btn.ghost.small.ad-x', { type: 'button', text: '×', 'aria-label': t('ui.close_ad'), onclick: () => { v.destroy(); res(); } });
+      const skip = h('button.btn.ghost.small.spot-x', { type: 'button', text: '×', 'aria-label': t('ui.close_ad'), onclick: () => { v.destroy(); res(); } });
       frame.append(skip);
       setTimeout(() => { skip.classList.add('on'); }, 3000);
     });
@@ -604,7 +604,7 @@ export function startShell(G, root) {
 
   // ---- The finale ---------------------------------------------------------------------------------
   async function revealPhase(c) {
-    const s = show('ad-screen reveal');
+    const s = show('spot-screen reveal');
     const level = G.level[c.levels[0]];
     const { frame, body } = adFrame(level, { full: true });
     s.append(frame);
