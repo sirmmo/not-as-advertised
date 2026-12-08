@@ -112,8 +112,8 @@ h2, h3 { margin: 6px 0 2px; }
 .reduced .bubble, .reduced .walking, .reduced .title-hero .art.hero { animation: none !important; }
 
 .toasts { position: absolute; top: 8px; left: 8px; right: 8px; z-index: 60; display: flex; flex-direction: column; gap: 6px; pointer-events: none; }
-.toast { pointer-events: auto; display: flex; align-items: center; gap: 8px; background: var(--ink); color: #fff; border-radius: 12px; padding: 8px 10px; font-weight: 700; box-shadow: 0 6px 20px #0006; transition: opacity 0.4s, transform 0.4s; }
-.toast .linkish { color: var(--sun); margin-left: auto; }
+.toast { pointer-events: none; display: flex; align-items: center; gap: 8px; background: var(--ink); color: #fff; border-radius: 12px; padding: 8px 10px; font-weight: 700; box-shadow: 0 6px 20px #0006; transition: opacity 0.4s, transform 0.4s; }
+.toast .linkish { color: var(--sun); margin-left: auto; pointer-events: auto; }
 .toast-icon { width: 24px; height: 24px; flex: none; }
 .toast.out { opacity: 0; transform: translateY(-10px); }
 

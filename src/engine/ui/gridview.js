@@ -8,8 +8,8 @@ import { h, art } from './dom.js';
 import { play } from './sound.js';
 
 const COLORS = {
-  normal: { [MAT.WATER]: ['#3fa9f5', '#8fd8ff'], [MAT.LAVA]: ['#ff5a1e', '#ffb020'], [MAT.SAND]: ['#e6c07b', '#f3d9a4'], [MAT.GOLD]: ['#ffd23f', '#fff3a8'], [MAT.STONE]: ['#6b6f7a', '#8d919c'], [MAT.INK]: ['#1b1b2f', '#3b3b55'], [MAT.BLOCK]: ['#b5542c', '#d9774a'] },
-  colorblind: { [MAT.WATER]: ['#0072b2', '#56b4e9'], [MAT.LAVA]: ['#d55e00', '#e69f00'], [MAT.SAND]: ['#cc79a7', '#e3a8c8'], [MAT.GOLD]: ['#f0e442', '#fff8a0'], [MAT.STONE]: ['#5f5f5f', '#8a8a8a'], [MAT.INK]: ['#000000', '#333333'], [MAT.BLOCK]: ['#8a5a00', '#b07a10'] },
+  normal: { [MAT.WATER]: ['#3fa9f5', '#9fe0ff', '#1f6fd0'], [MAT.LAVA]: ['#ff5a1e', '#ffd04a', '#c8240f'], [MAT.SAND]: ['#e6c07b', '#f3d9a4', '#c99a55'], [MAT.GOLD]: ['#ffd23f', '#fff3a8', '#e0a810'], [MAT.STONE]: ['#6b6f7a', '#8d919c', '#4f525b'], [MAT.INK]: ['#1b1b2f', '#3b3b55', '#1b1b2f'], [MAT.BLOCK]: ['#b5542c', '#d9774a', '#8a3a1a'] },
+  colorblind: { [MAT.WATER]: ['#0072b2', '#56b4e9', '#004d7a'], [MAT.LAVA]: ['#d55e00', '#e69f00', '#9a4300'], [MAT.SAND]: ['#cc79a7', '#e3a8c8', '#a85a88'], [MAT.GOLD]: ['#f0e442', '#fff8a0', '#c8bc20'], [MAT.STONE]: ['#5f5f5f', '#8a8a8a', '#444444'], [MAT.INK]: ['#000000', '#333333', '#000000'], [MAT.BLOCK]: ['#8a5a00', '#b07a10', '#5a3a00'] },
 };
 
 export function mountGrid(box, ctx) {
@@ -172,9 +172,11 @@ export function mountGrid(box, ctx) {
       if (!wallAt(tx - 1, ty)) { g.fillStyle = 'rgba(255,255,255,0.18)'; g.fillRect(tx * T, ty * T, Math.max(1.5, T * 0.08), T); }
       if (!wallAt(tx + 1, ty)) { g.fillStyle = pal.wall_dark; g.fillRect(tx * T + T * 0.92, ty * T, T * 0.08, T); }
     }
-    // Particles and solids, cell by cell.
+    // Particles and solids, cell by cell; liquids lighter at the surface and darker deep down.
+    const depth = new Uint8Array(W);
     for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
       const i = x + y * W; const m = mat[i];
+      depth[x] = y > 0 && mat[i - W] === m ? Math.min(255, depth[x] + 1) : 0;
       if (m === MAT.EMPTY || m === MAT.WALL || m === MAT.PIN || m === MAT.HERO || m === MAT.MONSTER) continue;
       if (m === MAT.DRAIN) { g.fillStyle = '#1b1b2f'; g.fillRect(x * c, y * c, c + 0.5, c + 0.5); g.fillStyle = '#555a66'; if ((x + y) % 2) g.fillRect(x * c + c * 0.2, y * c + c * 0.2, c * 0.6, c * 0.6); continue; }
       const col = C[m]; if (!col) continue;
@@ -184,8 +186,11 @@ export function mountGrid(box, ctx) {
         if (shade(i) > 0.8) { g.fillStyle = col[1]; g.fillRect(x * c + c * 0.25, y * c + c * 0.2, c * 0.3, c * 0.3); }
         continue;
       }
-      g.fillStyle = top || shade(i) > 0.85 ? col[1] : col[0];
+      const liquidCell = m === MAT.WATER || m === MAT.LAVA;
+      const flick = m === MAT.LAVA ? ((i * 7 + (st.tick >> 3)) % 11 === 0) : false;
+      g.fillStyle = top || flick || shade(i) > 0.9 ? col[1] : liquidCell && depth[x] > 5 ? col[2] : col[0];
       g.fillRect(x * c, y * c, c + 0.6, c + 0.6);
+      if (top && liquidCell) { g.fillStyle = 'rgba(255,255,255,0.35)'; g.fillRect(x * c, y * c, c + 0.6, c * 0.35); }
       if (f.colorblind && m === MAT.LAVA && (x + y) % 3 === 0) { g.fillStyle = '#000'; g.fillRect(x * c + c * 0.35, y * c + c * 0.35, c * 0.3, c * 0.3); }
       if (f.colorblind && m === MAT.WATER && y % 3 === 0) { g.fillStyle = 'rgba(255,255,255,0.45)'; g.fillRect(x * c, y * c + c * 0.4, c, c * 0.2); }
     }

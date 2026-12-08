@@ -51,7 +51,9 @@ export function startShell(G, root) {
   function toast(text, opts = {}) {
     const el = h('div.toast', {}, opts.icon || '', h('span', { text }));
     if (opts.action) el.append(h('button.linkish', { type: 'button', onclick: () => { opts.action(); el.remove(); } }, opts.actionLabel));
-    toasts.append(el); setTimeout(() => el.classList.add('out'), opts.ms || 3200); setTimeout(() => el.remove(), (opts.ms || 3200) + 400);
+    toasts.append(el);
+    while (toasts.children.length > 2) toasts.firstChild.remove();
+    setTimeout(() => el.classList.add('out'), opts.ms || 2600); setTimeout(() => el.remove(), (opts.ms || 2600) + 400);
   }
 
   // ---- The hero's commentary ----------------------------------------------------------------------
