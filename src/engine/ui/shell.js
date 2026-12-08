@@ -361,7 +361,7 @@ export function startShell(G, root) {
   async function levelsPhase(c, alive) {
     for (let i = 0; i < c.levels.length; i++) {
       if (!alive()) return false;
-      const r = await playLevel(G.level[c.levels[i]], { ad: app.settings.f.ad_chrome, label: t('ui.level_n', { n: i + 1, of: c.levels.length }) });
+      const r = await playLevel(G.level[c.levels[i]], { ad: app.settings.f.ad_chrome, label: t(app.settings.f.ad_chrome ? 'ui.level_n' : 'ui.level_plain', { n: i + 1, of: c.levels.length }) });
       if (r === 'install') return true;
       if (!r) return false;
     }

@@ -85,7 +85,7 @@ test('the art has every symbol the data names', () => {
 
 // Names of real games, studios and brands that the parody must never show (a guard, not a list of
 // what the game is about: the game invents everything it shows).
-const REAL = ['Homescapes', 'Gardenscapes', 'Playrix', 'Royal Match', 'Dream Games', 'Hero Wars', 'Evony', 'Top Games', 'Clash of Clans', 'Clash Royale', 'Supercell', 'Candy Crush', 'King.com', 'Farm Heroes', 'Rise of Kingdoms', 'Lords Mobile', 'Hay Day', 'FarmVille', 'Zynga', 'Coin Master', 'Moon Active', 'Save the Doge', 'Mafia City', 'Township', 'Project Makeover', 'Gold and Goblins', 'AppQuantum', 'Scopely', 'Pixel Flow', 'Monopoly Go', 'Google Play', 'App Store', 'Apple', 'Android', 'iPhone', 'Facebook', 'Instagram', 'TikTok', 'YouTube', 'Microsoft', 'Excel', 'Clippy'];
+const REAL = ['Homescapes', 'Gardenscapes', 'Playrix', 'Royal Match', 'Dream Games', 'Hero Wars', 'Evony', 'Top Games', 'Clash of Clans', 'Clash Royale', 'Supercell', 'Candy Crush', 'King.com', 'Farm Heroes', 'Rise of Kingdoms', 'Lords Mobile', 'Hay Day', 'FarmVille', 'Zynga', 'Coin Master', 'Moon Active', 'Save the Doge', 'Mafia City', 'Township', 'Project Makeover', 'Gold and Goblins', 'AppQuantum', 'Scopely', 'Pixel Flow', 'Monopoly Go', 'Google Play', 'App Store', 'Apple', 'Android', 'iPhone', 'Facebook', 'Instagram', 'TikTok', 'YouTube', 'Microsoft', 'Excel', 'Clippy', 'Pin Master'];
 test('no real game, studio or brand on screen', () => {
   const texts = JSON.stringify([G.i18n.en, G.i18n.it, Object.values(G.apps), G.chapters]);
   for (const name of REAL) assert.ok(!texts.toLowerCase().includes(name.toLowerCase()), name);

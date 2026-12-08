@@ -194,7 +194,13 @@ export function mountGrid(box, ctx) {
       if (f.colorblind && m === MAT.LAVA && (x + y) % 3 === 0) { g.fillStyle = '#000'; g.fillRect(x * c + c * 0.35, y * c + c * 0.35, c * 0.3, c * 0.3); }
       if (f.colorblind && m === MAT.WATER && y % 3 === 0) { g.fillStyle = 'rgba(255,255,255,0.45)'; g.fillRect(x * c, y * c + c * 0.4, c, c * 0.2); }
     }
-    // Lava glows.
+    // Sources: a pipe in the ceiling, dripping its material.
+    for (const src of st.sources) {
+      const x0 = src.tx * T; const y0 = src.ty * T;
+      g.fillStyle = '#3a3f4a'; g.fillRect(x0 + T * 0.1, y0, T * 0.8, T * 0.45);
+      g.fillStyle = '#1b1b2f'; g.fillRect(x0 + T * 0.1, y0 + T * 0.4, T * 0.8, T * 0.1);
+      const col = C[src.mat]; if (col) { g.fillStyle = col[0]; g.fillRect(x0 + T * 0.3, y0 + T * 0.5, T * 0.4, T * 0.2); }
+    }
     // Pins: golden rods with a ring at the handle end, sliding out when pulled.
     const now = performance.now();
     st.pins.forEach((p) => {
