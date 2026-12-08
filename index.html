@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Not As Advertised</title>
+<meta name="description" content="The guy from the mobile-game ads has failed on purpose for years. He walks out of the ad to find the game he was promised. Real puzzles, fake apps, every dark pattern explained with sources. No ads, no purchases, no tracking.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#2a1f4a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script src="src/platform/wavedash.js"></script>
+<!-- Achievements: achievements.json, kept and reported by openachievements (vendor/openachievements). -->
+<script src="vendor/openachievements/openachievements.js"></script>
+<script>
+  window.OpenAchievements && OpenAchievements.start({ manifest: 'achievements.json', wasm: 'vendor/openachievements/openachievements.wasm',
+    listTitle: (navigator.language || '').startsWith('it') ? 'Traguardi' : 'Achievements', unlockedText: (navigator.language || '').startsWith('it') ? 'Traguardo sbloccato' : 'Achievement unlocked',
+    toastPosition: matchMedia('(max-width: 760px)').matches ? 'bottom' : 'top-right',
+    localize: (v) => (window.achText ? window.achText(v) : null) });
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <p id="boot" class="boot">Loading… (no ads, promise)</p>
+</main>
+<script type="module" src="src/platform/install.js"></script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
